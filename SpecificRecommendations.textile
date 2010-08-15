@@ -244,6 +244,7 @@ h3. Links to development tools
  * "Find Bugs":http://findbugs.sourceforge.net/
  * "Schematron":http://www.schematron.com/ to valdate XML
  * "Rapid":http://research.nesc.ac.uk/rapid to quickly build (without traditional programming) JSP servlets and JSR portlets for running back-end computing jobs
+ * "RelaxNG":http://www.relaxng.org/ keeps XML readable
  * ...
 
 h3. Acronymns
