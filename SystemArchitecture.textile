@@ -1,1 +1,3 @@
-http://farm5.static.flickr.com/4081/4822456302_83b56167a2_b_d.jpg
+Draft diagram of system components:
+
+!http://farm5.static.flickr.com/4081/4822456302_83b56167a2_b_d.jpg!
