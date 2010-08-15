@@ -243,3 +243,6 @@ h3. Links to development tools
  * "Fogel's Producing Open Source Sofware":http://producingoss.com/
  * "Find Bugs":http://findbugs.sourceforge.net/
  * ...
+
+h3. Acronymns
+ * REST Representational State Transfer "Article":http://tomayko.com/writings/rest-to-my-wife explaining REST in non-techy speak (slightly sexist) 
