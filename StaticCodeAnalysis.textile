@@ -6,7 +6,7 @@ Statistics and metrics
 
 Documentation and design extraction
 * "Doxygen":http://www.stack.nl/~dimitri/doxygen/ - Doxygen is a source code documentation, analysis, and reverse-engineering tool for several languages, and can be extremely useful when incorporated into the software development process (ie, by defining your coding style to include doxygen-style comments; can also use JaveDoc style) and incorporating your own internal docs as well.
-* "JavaDoc":http://java.sun.com/j2se/javadoc/ - JavaDoc comes for free with the JDK.  Use it if you're using Java...
+* "JavaDoc":http://java.sun.com/j2se/javadoc/ - JavaDoc comes for free with the JDK.  Use it.
 
 Software engineering and analysis
 * "Eclipse":http://www.eclipse.org - Eclipse is an all-in-one software environment for multiple languages, with plugins for pretty much everything from analysis to visualization to test and deployment.  Yes, it can get bloated, but it's also the best interface between human and code ever invented.
