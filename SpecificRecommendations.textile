@@ -15,13 +15,12 @@ Commit to a methodology:
 
 Get a clear set of prioritized requirements (user stories, gurkin, etc.) This does not preclude rapid, iterative, or test-driven development, but it requires very clear ranking - even if for short periods of time.
 
-Team management 
- * Full time manager
- * one team
- * distributed is fine
+Team management:
+ * Hire a full time IT manager with experience in FOSS development
+ * Manage as a single, distributed team
+ * Distributed is helpful - it will encourage the use of good FOSS practices
  * force good FOSS practices
  * code review (arch, code, spec)
- * someone with open source experience
 
 
 Really Open
