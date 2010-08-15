@@ -159,3 +159,34 @@ Areas of emphasis that should always be included:
 * Frequent communication among relevant project members (up, down, and sideways).
 * Use of the proper tools to understand (and document) source code.  Someone else will struggle to figure it out at some point (and it may even be you).  See the [[StaticCodeAnalysis]] page for details.
 * Don't let anyone struggle alone; hold peer reviews, assign mentors and/or partners, and make sure your co-workers aren't stuck on something or waiting for something (and don't be afraid to throw away painful code and re-implement it to get it right).
+
+
+DataSchema
+
+h1. OpenGEM Database Model Ver 1.5
+
+h2. Overview
+
+ORM mapping using Hibernate in JAVA.
+ERD Deconstruction
+Classic 3rd Normal Form
+
+DB SERVER: gemsun01.ethz.ch
+
+h3. Tools:
+
+ * Java Topology Suite
+ * QuantumGIS
+ * PgAdmin III
+ * Hibernate Tools, including Hibernate Spatial
+
+h2. Concerns
+
+ * System-level tuning (e.g. complex sharding schemes, postgres-specific DB tuning efforts, expensive hardware, etc) is not necessarily portable for software that should be also run locally.
+ * The GEM system data may be best expressed in a combination of SQL and NoSQL formats. Innovative approaches to data representation may be necessary, esp. for the (potentially large sets of) point data.
+
+
+
+h3. References
+
+ * "LTree Module":http://www.sai.msu.su/~megera/postgres/gist/ltree/
