@@ -9,7 +9,7 @@ Documentation and design extraction
 * "JavaDoc":http://java.sun.com/j2se/javadoc/ - JavaDoc comes for free with the JDK.  Use it if you're using Java...
 
 Software engineering and analysis
-* "Eclipse":http://www.eclipse.org - Eclipse is an all-in-one software environment for multiple languages, with plugins for pretty much everything from analysis to visualization to test and deployment.  Yes, it can get bloated, but it's pretty much the best interface between human and code ever invented.
+* "Eclipse":http://www.eclipse.org - Eclipse is an all-in-one software environment for multiple languages, with plugins for pretty much everything from analysis to visualization to test and deployment.  Yes, it can get bloated, but it's also the best interface between human and code ever invented.
 * Plugins - http://www.eclipseplugincentral.com
 * TOPCASED - http://www.topcased.org
 * "FindBugs":http://findbugs.sourceforge.net/ - FindBugs is tool for finding bugs in Java code.  If you write (or work with) more than 10 lines of Java code, you should really be using this tool...
