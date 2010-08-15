@@ -16,6 +16,9 @@ One Team:
  * Simplify (use the ones you set up)
  * One repo, one document store
 
+Hiring:
+ * Consider a UI/UX designer early on
+
 h2. Testing
 
 We recommend that a strong emphasis be placed on testing during subsequent development. This includes load testing (to identify potential scalability issues), regression testing (to achieve verification of scientific validity), and user testing (which will involve getting rapidly-developed prototypes in the hands of real users and collecting detailed feedback.)
@@ -74,7 +77,8 @@ h2. Portal vs. Non-Portal
  * emphasize requirements, not spec for implementation
  * doesn't seem like the requirements for front-end are well understood
  * Disagreement: majority felt portlets are not the right technology, but there were well-reasoned, strong dissenters. 
- * The rapid prototyping effort (in javascript) seemed valuable
+ * The rapid prototyping effort (in javascript) seemed valuable:
+  * Work in two directions - from built capabilities into the portal, and from UI mockups back towards functional spec.
 
 h2. Calculation Engine / HPC:
 
@@ -82,6 +86,12 @@ h2. Calculation Engine / HPC:
  * CONDOR-type, embarrassingly parallel (high-throughput) solution is appropriate, and short-term
  * Don't build a cluster for this - use cloud or existing grid / cluster solutions
   (See appendix for specific recommendations)
+
+h2. Distributed System / Standalone OpenGEM
+
+ * Defer addressing construction of lightweight client, standalone system, or federated/distributed system for 2 years
+ * However, develop calculation engines as standalone applications *now*
+ * Consider CLI interfaces to these components (as well as WS)
 
 Really Open:
  * style guide
