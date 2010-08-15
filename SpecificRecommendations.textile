@@ -30,6 +30,7 @@ h2. Commit to a methodology:
   * If SDLC, fully decompose identified use cases to a functional specification.
 
 h2. Prioritize Requirements:
+
 Get a clear set of prioritized requirements (user stories, gurkin, etc.) This does not preclude rapid, iterative, or test-driven development, but it requires very clear ranking - even if for short periods of time.
 
 h2. Community (FOSS and User Community)
@@ -43,7 +44,16 @@ h2. Community (FOSS and User Community)
    * Organizing development sprints
    * Contributing to other (external) FOSS projects
 
-Data Exchange Formats:
+h2. Licensing
+
+ * CC-zero for content (investigate open-data stamp)
+ * Statement on community-contributed content (will be public, open for ever)
+ * LGPL is good enough, revamp if necessary (be open to relicense if requested)
+ * Collect Contributor License Agreements (copyright assignment)
+ * Use PPK to sign authoritative, GEM-certified data assets
+
+h2. Data Exchange Formats:
+
  * Various appendix will include specific commentary around the data exchange formats
  * SHAML, QuakeML adoption, etc. need more prominent attention as specific IT efforts
 
