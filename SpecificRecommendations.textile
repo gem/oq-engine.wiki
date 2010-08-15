@@ -73,7 +73,8 @@ h2. Portal vs. Non-Portal
  * not as important to choose portal versus non-portal
  * emphasize requirements, not spec for implementation
  * doesn't seem like the requirements for front-end are well understood
- * disagreement: majority felt portlets are not the right technology, but there were well-reasoned, strong dissenters. 
+ * Disagreement: majority felt portlets are not the right technology, but there were well-reasoned, strong dissenters. 
+ * The rapid prototyping effort (in javascript) seemed valuable
 
 h2. Calculation Engine / HPC:
 
