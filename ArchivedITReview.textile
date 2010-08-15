@@ -63,3 +63,17 @@ Datasets, data-products, discussions, GEM portal activities. Might be useful to 
 
 For this purpose consider beside the  implementation of a professional network within the GEM portal, the adoption of well established web2.0 platforms and tools widely used by millions of users, such as iGoogle and Twitter.
 
+AndreasNotes
+
+h2. Data Storage
+
+Well established file formats for spatial data:
+ * vector: Shapefiles
+ * raster (generic): GeoTIFF
+ * raster (hazard related): AME
+
+h2. Developer Community
+
+After talking with some of the team members, it seems that most of them are not expecting to attract developers.
+
+One important thing to consider here is: setting up a FOSS style software development process is a win no matter what. And once this process is in place, accepting external contributions is not a burden, but a help.
