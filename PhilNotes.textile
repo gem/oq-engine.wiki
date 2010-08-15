@@ -1,2 +1,51 @@
-to be filled.
--
+Session 1
+Crowd sourcing but no return to hazard
+
+Session 3
+Not enough reference to outcome of Canberra meeting including recommendation that we focus on users of 
+
+Session 4
+Find a person that will use the system and get them to write the use case
+Prioritzation of users was weak
+Example was scenario earthquake estimate losses in ddd for event
+Concept of actors may add confusions. Actors were not reference later in the presentations
+Possibly develop use case for actors
+Caution that understanding requirements does not mean spending years
+
+Session 5
+Selection of OpenSHA as
+Engine development 
+Not significant discussion on exchange format
+-	Need binary represents for xml
+Prototype the connection between system and HPC
+Don’t build a cluster
+Closely evaluate use of cloud and grid computing
+Continue to have IT reviews – spike reviews, smaller more focused reviews, such as HPC, GIS, or dbms
+Centralize and simplify code repositories and use 
+Mention of semantic wiki but no follow-up
+Naming component practices simplified and standardized
+Introduce community elements now, including blogging, periodic sprints, participating in other peoples projects – 
+
+Session 6
+CC0 content
+Lgpl for software
+Signed data products
+
+Session 7 and 8
+Does community agree on database model?
+Address concerns of scientists
+Clear indications that team is using continuous integration 
+Definition of schema and objects should be more coordinated
+Minimize exchange standards
+Demonstrate scale of exchange standards prior to adoption
+Consider a binary form of exchange formats
+
+Session 9
+Prototype shows advantages of capability spike in simplest way, get feedback. Then formalize capabilities of value
+On hiring – consider UI designer early will draw users and encourage
+On standalone – create standalone applications such as hazard and risk calculators, not dependent on gem web services. Consider CLI
+
+Session 10
+Contributor tools – consider global component users could be first users. Their users stories should be first use case.
+Defer distributed database issues for at least a year
+Should use open-source tools that are proposed for larger opengem community.
