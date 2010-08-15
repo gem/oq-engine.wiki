@@ -20,3 +20,5 @@ h3. Referenced Materials
  * Rover (Exposure Database via Crowdsourcing) - Unreleased
  * Translucent LDAP Proxy - http://linux.die.net/man/5/slapo-translucent
  * XDB-IPG - http://infolab.stanford.edu/~maluf/papers/xdb_ipg_ggf03.pdf
+ * WebHooks - http://www.webhooks.org/
+ * http://code.google.com/p/pubsubhubbub/
