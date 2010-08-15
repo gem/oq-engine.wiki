@@ -1,4 +1,6 @@
 h1. Overall Architecture Review
+ * quick component review
+ * review/add to open issues/questions
 
 h1. Scale
 
