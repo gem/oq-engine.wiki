@@ -22,8 +22,11 @@ Team management:
  * force good FOSS practices
  * code review (arch, code, spec)
 
+Data Exchange Formats:
+ * Various appendix will include specific commentary around the data exchange formats
+ * SHAML, QuakeML adoption, etc. need more prominent attention as specific IT efforts
 
-Really Open
+Really Open:
  * style guide
  * plan for accepting contributions
  * don't call it FOSS until it's FOSS. 
