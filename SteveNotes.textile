@@ -10,6 +10,8 @@ Apply static code analysis tools (eg, FindBugs and PMD for Java code) to your de
 
 Use a proper license for code, data, and other artifacts, optimally one that supports the vision of open and transparent (preferably one that can enforce these things, but the specific license "philosophy" should at least be compatible with the stated GEM philosophy).
 
+If it makes sense, steal directly from NERIES, etc.
+
 Data/model validation tools are needed, ie, ensuring the "correctness" of vector topologies, etc.
 
 During the presentations, we heard about an emphasis on testing, but saw very little in the way of documented requirements (sort of shoots itself in the foot).  Must at least document some basic functional and high-level system requirements (or user stories) which should drive system test and evaluation.  The goals of scientific verification would seem to point to a more detailed approach to requirements engineering.
@@ -19,7 +21,5 @@ Multiple languages are okay, especially bindings/wrappers for the (hopefully) CL
 "Why Python?":http://www.lesher.ws/choose_python.pdf  Maybe this brief explanation will help...  Although a few of the points are (literally) inside jokes, most of this is useful if read carefully.
 
 If it wasn't for the screaming, I might even recommend Ada for the underlying processing tools.  "This guy":http://www.ddj.com/hpc-high-performance-computing/207800151 won the National Museum of Computing's Colossus Cipher Challenge using Ada, so maybe it's worth a look...
-
-If it makes sense, steal directly from NERIES, etc.
 
 Storing large data objects (eg, raster files) on disk rather than in a database is probably the best approach from an overall data management and performance standpoint.   Appropriate filesystem tuning for large/sparse files (and reasonably fast hardware disk I/O) should provide decent performance.  For modern Linux systems using extfs, check which "types" are defined (for the -T command) in mke2fs.conf and make sure sparse_super is enabled when creating the filesystems.  Loop-mounting a large sparse file for the dynamic file area should provide an additional performance boost (any data files to be archived should be moved off of this mountpoint).  In any case, make sure you have enough inodes if using an EXT filesystem.
