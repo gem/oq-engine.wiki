@@ -8,7 +8,7 @@ The primary (IT) goal of GEM is to extend the scope, but not necessarily the sta
 
 h2. 
  * [[QuantifiedUserbase]]
- * [[DataSchema]]
+ * [[dataschema]]
  * [[SocialMedia]]
  * [[OpenQuestions]]
  * [[SpecificRecommendations]]
