@@ -1,5 +1,7 @@
 User stories or other clear definition of user requirements clearly needed, including involvement of real users (both technical and non-technical).
 
+Think about design patterns and pre-existing solutions (but don't get carried away and implement every pattern under the sun.
+
 Use a proper license, optimally one that supports the vision of open and transparent.
 
 Data/model validation tools needed, ie, ensuring the "correctness" of vector topologies, etc.
