@@ -10,7 +10,7 @@ Use a proper license for code, data, and other artifacts, optimally one that sup
 
 Data/model validation tools are needed, ie, ensuring the "correctness" of vector topologies, etc.
 
-Heard about an emphasis on testing, but saw very little in the way of documented requirements (sort of shoots itself in the foot).  Must at least document some basic functional and high-level system requirements => should drive system test and evaluation.
+During the presentations, we heard about an emphasis on testing, but saw very little in the way of documented requirements (sort of shoots itself in the foot).  Must at least document some basic functional and high-level system requirements (or user stories) which should drive system test and evaluation.  The goals of scientific verification would seem to point to a more detailed approach to requirements engineering.
 
 Multiple languages are okay, especially bindings/wrappers for the (hopefully) CLI processing tools/libraries.  Python is generally a much more productive and flexible language to work in, where both Object Oriented and procedural styles are well-supported, and it becomes almost trivially easy to write useful code.  There are several good free books, a helpful developer/user community, and lots of re-usable python code, recipes, etc.  I would definitely support moving largely to Python (and away from Java) due to the many development, runtime, and deployment issues associated with the latter.  That said, as long as you're working with Java, please do define some appropriate coding guidelines, and follow the [[StaticCodeAnalysis]] suggestions (and don't forget to listen to what the tools are telling you).
 
