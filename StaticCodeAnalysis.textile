@@ -1,8 +1,21 @@
 You should always analyze your own code, including generating metrics & documentation, as well as making full use of static analysis tools.  Many great free tools are available, and most provide both GUI front-ends (e.g., an Eclipse plugin) and command-line interfaces (for backend automation).  A short list of tools will give some examples:
 
+Statistics and metrics
+* SLOCCount - http://www.dwheeler.com/sloccount/
+* CCCC - http://cccc.sourceforge.net/
+
+Documentation and design extraction
+* Doxygen http://www.stack.nl/~dimitri/doxygen/ - Doxygen is a source code documentation, analysis, and reverse-engineering tool for several languages, and can be extremely useful when incorporated into the software development process (ie, by defining your coding style to include doxygen-style comments; can also use JaveDoc style) and incorporating your own internal docs as well.
+* JavaDoc - http://java.sun.com/j2se/javadoc/ - Comes for free with the JDK.  Use it.
+
+Software engineering and analysis
+* Eclipse - http://www.eclipse.org
+* Plugins - http://www.eclipseplugincentral.com
+* TOPCASED - http://www.topcased.org
+
+Software engineering tools at tigris.org
+* Subversion, clients, plugins
+* ArgoUML (supports DoDAF notation)
+
+Other
 * Source Navigator - Source Navigator is a cross-platform software development and code analysis tool with multi-language and multiple toolchain support.
-* Doxygen doxygen - Doxygen is a source code documentation, analysis, and reverse-engineering tool for several languages, and can be extremely useful when incorporated into the software development process (ie, by defining your coding style to include doxygen-style comments; can also use JaveDoc style) and incorporating your own internal docs as well.
-* FindBugs - 
-* PMD - 
-SLOCCount - 
-CCCC - 
