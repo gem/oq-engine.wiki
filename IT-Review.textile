@@ -16,6 +16,9 @@ h3. The OpenGEM project has been attacked in the following pieces:
  * Experimental UIs
  * MapServer Stack (consumed by Portlets, currently)
 
+h2. Suggestions from one reviewer to other reviewers (to be deleted later)
+ * Jano suggests to include a short, one paragraph, introduction to the background and expertise of each reviewer. This would help understand the context in which suggestions are made. Also, it would be a reference point for any future contacts.
+
 h2. Our feedback, questions, and noted system details are below:
  * [[WednesdayAgenda]]
  * [[QuantifiedUserbase]]
