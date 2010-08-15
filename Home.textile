@@ -1,12 +1,5 @@
-
 Welcome to the opengem wiki!
+!http://www.globalquakemodel.org/system/files/images/Implementation_June2010-web-72.jpg!
+
 
 [[IT Review | it-review]] - 28-30 June, 2010
-
-
-
-
-
-
-
-!http://www.globalquakemodel.org/themes/basic/images/h1.gif!
