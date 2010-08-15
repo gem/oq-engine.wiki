@@ -20,7 +20,8 @@ h2. Testing
 
 We recommend that a strong emphasis be placed on testing during subsequent development. This includes load testing (to identify potential scalability issues), regression testing (to achieve verification of scientific validity), and user testing (which will involve getting rapidly-developed prototypes in the hands of real users and collecting detailed feedback.)
 
-Commit to a methodology:
+h2. Commit to a methodology:
+
  * Might be agile or waterfall, choose and then actually do it. 
  * Use the same methodology for the entire project.
  * Let the selected methodology inform the architecture.
@@ -28,7 +29,19 @@ Commit to a methodology:
   * If agile, perform force-ranking of captured user stories. Hold SCRUM meetings, and collect user test data at the end of every sprint.
   * If SDLC, fully decompose identified use cases to a functional specification.
 
+h2. Prioritize Requirements:
 Get a clear set of prioritized requirements (user stories, gurkin, etc.) This does not preclude rapid, iterative, or test-driven development, but it requires very clear ranking - even if for short periods of time.
+
+h2. Community (FOSS and User Community)
+
+ * Don't defer this
+ * Adopt FOSS practices internally
+ * Behave as a
+ * Regarding community management: 
+  * Each team member should be participating in the community
+   * Blogging, external participation
+   * Organizing development sprints
+   * Contributing to other (external) FOSS projects
 
 Data Exchange Formats:
  * Various appendix will include specific commentary around the data exchange formats
