@@ -242,6 +242,8 @@ h3. Links to development tools
  * "O'Reilly RESTful Web Services":http://oreilly.com/catalog/9780596529260
  * "Fogel's Producing Open Source Sofware":http://producingoss.com/
  * "Find Bugs":http://findbugs.sourceforge.net/
+ * "Schematron":http://www.schematron.com/ to valdate XML
+ * "Rapid":http://research.nesc.ac.uk/rapid to quickly build (without traditional programming) JSP servlets and JSR portlets for running back-end computing jobs
  * ...
 
 h3. Acronymns
