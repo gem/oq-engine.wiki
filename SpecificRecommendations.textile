@@ -1,17 +1,19 @@
 h1. Recommendations
 
-Testing
- * load
- * regression
- * user 
 
+h2. Testing
 
-Commit to a methodology
- * might be agile or waterfall, choose and then actually do it. 
+We recommend that a strong emphasis be placed on testing during subsequent development. This includes load testing (to identify potential scalability issues), regression testing (to achieve verification of scientific validity), and user testing (which will involve getting rapidly-developed prototypes in the hands of real users and collecting detailed feedback.)
 
+Commit to a methodology:
+ * Might be agile or waterfall, choose and then actually do it. 
+ * Use the same methodology for the entire project.
+ * Let the selected methodology inform the architecture.
+ * Follow the full set of practices. E.g:
+  * If agile, perform force-ranking of captured user stories. Hold SCRUM meetings, and collect user test data at the end of every sprint.
+  * If SDLC, fully decompose identified use cases to a functional specification.
 
-Get a clear set of requirements (user stories, gurkin, etc.)
-
+Get a clear set of prioritized requirements (user stories, gurkin, etc.) This does not preclude rapid, iterative, or test-driven development, but it requires very clear ranking - even if for short periods of time.
 
 Team management 
  * Full time manager
