@@ -245,6 +245,7 @@ h3. Links to development tools
  * "Schematron":http://www.schematron.com/ to valdate XML
  * "Rapid":http://research.nesc.ac.uk/rapid to quickly build (without traditional programming) JSP servlets and JSR portlets for running back-end computing jobs
  * "RelaxNG":http://www.relaxng.org/ keeps XML readable
+ * "JING":http://www.jingproject.com/ make screencasts to show users how it works and what they can expect and share these
  * ...
 
 h3. Acronymns
