@@ -26,9 +26,9 @@ h1. Distributed Application Questions
  * SSO - SAML, OpenID, OAuth
  * a single server with browser access?
  * include ability to run a local client?
-   * running local client on local and remote data
-   * distribute as configurable packages that can be installed and run anywhere (in theory)
-   * expose APIs and let users build custom apps/interfaces as desired
+   ** running local client on local and remote data
+   ** distribute as configurable packages that can be installed and run anywhere (in theory)
+   ** expose APIs and let users build custom apps/interfaces as desired
 
 h1. Database decisions
  * centralized, distributed and/or sharding options
@@ -38,12 +38,18 @@ h1. Front-End
  * architecture (portlets, non-portlets)
  * social media tools/focus
  * primary UI style (dashboard, user-types, etc.)
+ * user-facing features
+
+h1. API
+ * at what levels and to what services should APIs be available?
+ * what kind of consumers are expected/should be supported?
+ * does this affect architecture (eat your own dogfood)
 
 h1. Requirements Document
  * should we try to assemble one based on our understanding?
 
 h1. Actors
  * New roles
-   * Admin role
-   * Developer role?
-   * Individual/social media user
+   ** Admin role
+   ** Developer role?
+   ** Individual/social media user
