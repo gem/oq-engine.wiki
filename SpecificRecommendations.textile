@@ -239,7 +239,7 @@ h3. Links to development tools
  * Behaviour Driven Development "BDD":http://blog.dannorth.net/introducing-bdd/ a logical extension to TDD
  * "Grinder":http://grinder.sourceforge.net/ - Java Load Testing Framework
  * UI Mockup Tools: "GoMockingbird":http://gomockingbird.com and "Balsamiq Mockups":http://www.balsamiq.com/products/mockups
+ * "O'Reilly RESTful Web Services":http://oreilly.com/catalog/9780596529260
+ * "Fogel's Producing Open Source Sofware":http://producingoss.com/
+ * "Find Bugs": http://findbugs.sourceforge.net/
  * ...
-
-h3. Acronymns
- * REST Representational State Transfer "Article":http://tomayko.com/writings/rest-to-my-wife explaining REST in non-techy speak (slightly sexist) 
