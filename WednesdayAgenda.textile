@@ -1,0 +1,16 @@
+h1. Scale
+
+ * Estimates on user count, data size, concurrency and processing complexity
+ * Sharding / 
+
+h1. IT Security Concerns
+
+h1. Holy Wars
+ * JAVA and/or Python
+ * Web Service format(s): SOAP vs. REST, XML vs. JSON
+ * RDBMS and/or NoSQL / DocumentDB
+
+h1. Distributed Application Questions
+
+ * Registry - IF-MAP, others
+ * SSO - SAML, OpenID, OAuth
