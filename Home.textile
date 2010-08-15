@@ -6,6 +6,7 @@ The code review tool is here: "http://gemreview.appspot.com/1/show":http://gemre
 
 Our continuous integration environment (will be) here: "http://hudson.globalquakemodel.org":http://hudson.globalquakemodel.org
 
+And the proposed system architecture is here: [[SystemArchitecture]]
 
 
 !http://www.globalquakemodel.org/system/files/images/Implementation_June2010-web-72.jpg!
