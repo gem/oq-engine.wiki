@@ -22,7 +22,7 @@ h2. Our feedback, questions, and noted system details are below:
  * [[DataSchema]]
  * [[SocialMedia]]
  * [[OpenQuestions]]
- * [[SpecificRecommendations]]
+ * [[SpecificRecommendations]]  *start here*
  * [[JoshNotes]]
  * [[JanoNotes]]
  * [[FrankNotes]]
