@@ -45,3 +45,169 @@ Alessandro:
  * Divide the backend and frontend in discussion
  * Perhaps new python frontend, leave WS Java backend 
  * Sustainability approach
+
+Stuart Gill:
+
+ * Don't try and do this by themselves
+ * Identify existing projects, leverage them
+ * Walk through the agenda so we make sure we cover everything in our response
+ (In our presentation as well as in the report)
+
+Andreas Acheva:
+
+ * Gather developer community - the stack they have now is too strongly coupled, too complex, to make it easy for external contributors to get involved.
+ * Their WS with SOAP - reuse them with a simpler, RESTful interface
+ * Keep serverside and clientside separate
+ * They're afraid of abandoning portels, but longterm solution will definitely be to replace portlets with an existing portal solution (GeoNode or comparable)
+ * In transition, imbed portlets as iFrames (replace in the future)
+
+Chris Holmes:
+
+ * Web-centric framework for portal (python)
+ * Existing WS investment, add REST to SOAP
+ * Have an external group consuming that API, providing feedback
+ * Perhaps keep portlets around, if there are other groups that really want to use them
+ * Use pure JS widgets, wrap into portlets if needed (e.g. existing mapping components)
+ * Licensing - DB licensing, stamp for auth with key signing, make statement on openness for community-contributed DB (CC0)
+ * Software licensing - get CLAs, relicense if there's a reason to do it later, don't bother now (LGPL is good enough)
+ * Federation discussion
+ * People run it themselves but also, architecture of participation - social and tech
+ * User testing, user testing, iterative development, user testing (release early and often)
+ * Stop gathering reqs and making mocks - small, incremental releases, get actual use
+ * Open Dev sprints, open community govt
+ * Open SVN ASAP
+
+Jocelyn Guilbert:
+
+ * Would like to clearly see the needs
+ * What were the previous tech (NERIES)
+ * No clear roadmap and milestones
+ * DB - need a tool for viz., quality checks on input
+ * Normalization of inputs (different tables and overlap, builtin sources and computed product)
+ * Scientists want to see verification of DB contents
+ * Organize workshop for different kinds of users (user testing, etc).
+
+Heiner Igel:
+
+* Large scale parallel computing simulations expertise
+ * Coding close to hardware question:
+  - Orders of M away from needing GPU, etc.
+  - Exploit embarassing parallelism
+  - Don't get involved in hardware-close development (yet), remain open for that later
+ * No regression testing?
+ * Need benchmarks
+ * Need a strategy for testing (scenarios, validation)
+ * Outside IT training and documentation
+ * Reproducability of results (which models, which data was used)
+  * Italian legal case (manslaughter)
+ * Standalone is an important question (increases complexity enormously) - discuss?
+
+Jessy Cowan-Sharp:
+
+ * Participatory Elements in Architecture
+ - General Architecture: not that well understood (by the dev team)
+ - Expose regional programme, other types of risks and hazard - not well thought out yet
+ * Review of how the layers are coupled - simplify
+ * API endpoint decisions - understand the implications
+ * Incorporate this into layering, dogfood them
+  * Expose these to community - let comm. build different front ends
+  - Mobile phone apps vs. scientist interface
+* Do some UI mockups, consider some full workflows
+ * Tools for FOSS development (github, twitter)
+  - What it means to engage with the dev community
+ * Bigger emphasis on testing and benchmarking, test to fail (on different tools)
+
+Timo:
+
+ * Quantifiable and Prioritized Specs
+ * Everything was equally important (doesn't work in real life)
+ * Social networking aspect is really important, got only two minutes of discussion
+ - importance hasn't been explained
+ - reqs haven't been explained
+ - this needs specification
+
+* IT work is redundant to other european science projects
+ * Bits and pieces could be aquired for free, should be looking for these
+ * Now thinking of buying new hardware (with no users)
+ * Buy hardware when you need it
+
+Kevin Milner:
+ * DB scalability issues
+ * Spec'd out all this stuff, haven't connected any of it yet
+ * Put 4M hazard curves into DB (use fakes if needed)
+ * Needs to get used and tested
+ * Portlets concern me
+ - Scientists and insurance guys will use it no matter what
+ - engaging the broader community don't want clunky, slow, frustrating
+ * Switch tech if necessary
+
+Jano:
+ * Data scaling, distributed issues
+ * We will recommend models, might have conflicting advice
+ * Need openness of everything:
+ - SHAML schema (can email you)
+* Too many places, 
+* Bioinfo. services catalog
+ * Report on existing apps
+ * Mimick the working ones
+ * Real agile development, uses ACTUAL users
+ * Appropriate tools
+ * Quick feedback cycles
+ * Come see the experts if necessary
+ * Big fan of JAVA portal framework, lots of tools they're not using
+ * Already being used in NERIES
+ * ICT space - hire the right team manager to manage dev, and the agile process (focused goal)
+ * Look at the report, then find the right team
+(Chris agrees, its the most important thing)
+
+Steve:
+
+* Lack of specific requirements
+ - Need functional requirements, didn't see docs
+ - Have vague ideas in some areas
+* Hire someone with good free software exp., as well as managed project experience
+* ARCHITECTURE:
+ - Saying agile, did not see arch that looked like agile
+ - Ben's presentation was the best of the bunch (vis-a-vis agile)
+ * Don't need multiple volumes of reqs, but have something to test against
+ * Doing test driven dev. without something to test against
+ * Some tools and tech aren't useful without knowing how to use them
+ * Right tools would help, if they use the right process with them
+ * Understand more of what agile really means, and how to support them from mgmt side
+ * Understand reqs. 
+ * if they have JAVA people, that's not inherently wrong - flexibility is key, really understand what they're trying to do.
+
+Phil:
+
+ * Is it in trouble? (Not sure) Success is vague (in this type of project).
+ * Do you have use cases? Some said yes, some said no.
+ * Pointing to global hazard map as an end product, not sure it was produced within a single system. (Was patched together).
+ * Don't represent it as a system product if it was manually constructed.
+ * Find something that's useful, help someone, somehow. Find 1-2 things that provide value, hang project on it.
+ * Will wander otherwise.
+ * System should do verification testing, results should go to people who could confirm them. (Didn't hear this restated).
+ * Think the WS are a big mistake in this case. (Objects are too big to represent in ASCII). Esp. internally.
+ * Didn't like the comp. engine software stack. (Thread layers seems wrong.) Consider PubSub message passing instead.
+
+GOOD:
+
+Looking from the outside (us) - in a formal way.
+Putting effort to get expert involvement. (Doesn't happen in other european projects.)
+There is a will to understand the best approach.
+Good cross-section of different backgrounds.
+
+Made a lot of good decisions vis-a-vis being open. Want the code to be FOSS. Thought about licenses. Open to criticism and feedback. They're a learning org.
+Not afraid to question each other, try to do better the next time. (Vis-a-vis Ben's prototypes).
+Funding is appropriate.
+Despite having vague requirements, they *did* something relevant (without spending a year doing reqs first).
+They're WILLING to throw out the "built one to throw away".
+Future-looking at an unprecedented scale. (Great potential)
+Trying to do something great, haven't collapsed under their own ambitions.
+Hazard side really came together (around openSHA) with very little IT support. (Made good use of OpenSHA external team).
+Willing to expose themselves for criticism (very atypical). 
+What they did accomplish (SHAML spec, etc) is very impressive.
+
+JOSH:
+ Don't make arch spec part of vision statement,.
+
+(FIND POSITIVE COMMENTS)
