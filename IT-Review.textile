@@ -15,10 +15,10 @@ h2.
 
 h3. Referenced Materials
 
- * Property Lists (plist format) - http://developer.apple.com/mac/library/documentation/Darwin/Reference/ManPages/man5/plist.5.html
- * OpenCL - http://en.wikipedia.org/wiki/OpenCL
+ * "Property Lists (plist format)":http://developer.apple.com/mac/library/documentation/Darwin/Reference/ManPages/man5/plist.5.html
+ * "OpenCL":http://en.wikipedia.org/wiki/OpenCL
  * Rover (Exposure Database via Crowdsourcing) - Unreleased
- * Translucent LDAP Proxy - http://linux.die.net/man/5/slapo-translucent
- * XDB-IPG - http://infolab.stanford.edu/~maluf/papers/xdb_ipg_ggf03.pdf
- * WebHooks - http://www.webhooks.org/
- * http://code.google.com/p/pubsubhubbub/
+ * "Translucent LDAP Proxy":http://linux.die.net/man/5/slapo-translucent
+ * "XDB-IPG":http://infolab.stanford.edu/~maluf/papers/xdb_ipg_ggf03.pdf
+ * "WebHooks":http://www.webhooks.org/
+ * "PubSubHubbub":http://code.google.com/p/pubsubhubbub/
