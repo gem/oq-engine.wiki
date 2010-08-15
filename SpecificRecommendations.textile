@@ -1,67 +1,168 @@
 h1. Recommendations
 
-h2. Mgmt recommendations
+h2. What you did very well:
 
-Continue to have IT reviews (small, frequent).
+There is plenty in GEM project which is good and commendable. We have listed couple of notes, where
+be jointly agreed an above average performance.
 
+Looking help from the outside (us) - in a formal way:
+  * Putting effort to get expert involvement. (Doesn't happen in most of the other European projects.)
+  * There is a will to understand the best approaches within GEM.
+  * The GEM secretariat has managed to find a good cross-section of different backgrounds for the technical reviewers
+  * Despite having vague requirements, they GEM1 has already shown that GEM is capable of making results and not just idle talk
+  * Future-looking at an unprecedented scale. (Great potential)
+
+Openess:
+   * Made a lot of good decisions vis-a-vis being open. Want the code to be FOSS. Thought about licenses. Open to criticism and feedback.  
+   * GEM is a learning organization and it shows. Not afraid to question each other, try to do better the next time. (Vis-a-vis Ben's prototypes)
+   * WILLINGNESS to throw out the "built one to throw away"
+   * Hazard side really came together (around openSHA) with very little IT support. (Made good use of OpenSHA external team).
+   * Trying to do something great, haven't collapsed under their own ambitions.
+   * Willing to expose themselves for criticism (very atypical). 
+
+Other issues:
+   * Funding is appropriately arranged, which is rather rare in scientific related large projects. As project is not only getting funds from a single source, the probability of actually getting commonly accepted results is vastly larger.
+What they did accomplish (SHAML spec, etc) is very impressive.
+
+Productivity:
+   * Produced the global hazard map.
+   * Doing int'l distributed software dev (which ain't easy to begin with).
+   * GC and RP organization seems well defined.
+
+h2. History and Context
+
+We did not feel there was enough reference to outcome of Canberra meeting including recommendation that we focus on users that can verify and validate calculations done by system. In future IT reviews, we recommend a concerted effort be made to make explicit reference to previous reviews.
+
+We recommend making public a roadmap with specific milestones, both to guide internal development as well as an aid to coordination and collaboration with external communities. Additionally, the decision tree or review process that's guiding prioritization of development should be explicit and published as well.
+
+Ideally, both of these artifacts would be presented as a comparison against specific, existing projects and programs.
+
+h2. Management recommendations
+ 
 Team management:
  * Hire a full time IT manager with experience in FOSS development
  * Manage as a single, distributed team
  * Distributed is helpful - it will encourage the use of good FOSS practices
- * force good FOSS practices
- * code review (arch, code, spec)
+ * force good FOSS practices now (internally), before opening up project
+ * code review (arch, code, spec, continous integration)
 
-One Team:
+Unified and cohesive Team:
+ * Frequent intercommunication and meetings (face-to-face, virtual)
+ * Consider FOSS methodologies and tools to promote distributed team cohesion
  * One set of tools
- * Simplify (use the ones you set up)
+ * Simplify (use the tools you set up)
  * One repo, one document store
+ * Allow easy creation of branches and merging to allow flexibility
+ * It could be a good ideas to organize GEM workshops with scientists and ‘users’ to  be sure that the DB and software (or portal) are in good correlation with the  needs.
 
 Hiring:
  * Consider a UI/UX designer early on
+ * Technical Manager (see above)
+ * Part-time FOSS community engagement role (also see section on Community - FOSS and User  Community)
+Continue to have IT reviews (small, targeted, frequent).
 
 h2. Testing
 
 We recommend that a strong emphasis be placed on testing during subsequent development. This includes load testing (to identify potential scalability issues), regression testing (to achieve verification of scientific validity), and user testing (which will involve getting rapidly-developed prototypes in the hands of real users and collecting detailed feedback.)
 
+Establishing the Continuous Integration environment is a top-priority. Test-driven development without CI, isn't really test driven development.
+
 h2. Commit to a methodology:
 
- * Might be agile or waterfall, choose and then actually do it. 
+ * Might be agile or waterfall, choose and then stick to it. 
  * Use the same methodology for the entire project.
  * Let the selected methodology inform the architecture.
  * Follow the full set of practices. E.g:
   * If agile, perform force-ranking of captured user stories. Hold SCRUM meetings, and collect user test data at the end of every sprint.
   * If SDLC, fully decompose identified use cases to a functional specification.
 
-h2. Prioritize Requirements:
+h2. Prioritize Requirements: (Tighter Focus)
 
 Get a clear set of prioritized requirements (user stories, gurkin, etc.) This does not preclude rapid, iterative, or test-driven development, but it requires very clear ranking - even if for short periods of time.
 
 We recommend you consider the GC teams as your initial, high-priority set of system users. As well, from a management perspective, if these teams are developing software, they should be considered and coordinated as if FOSS external contributors. Use FOSS project management, team communication, peer review, etc. 
 
+The existing prioritization of users is weak. The example use case discussed in Canberra was scenario earthquake estimate losses in ddd for event.
+The concept of actors may add confusion - Actors seemed to include both end-users, decision makers, and funding organizations. More specifically, however, these Actors were not referenced in later presentations.
+If you are going to advance these as a development tool, consider developing an end-to-end use case example (scenario) for each type of actor.
+
+Again, understanding requirements does not mean spending years writing - short, iterative releases (in weeks or months) with real user testing are a highly effective tool for gathering requirements. Ensure the ICT manager has full responsibility for these use cases; he can present them in the next review, and explain why design decisions match the requirements of these cases.
+
+h2. Leverage Existing Projects More
+
+ * for difficult code, esp. where there are existing well-tested components
+ * for collaboration, community building - contribute to them, don't just use
+ * i.e. GeoNode
+ * go an visit users and ICT experts
+ * exploit userbases of other projects, e.g., NERIES mentioned the users of their operational services
+
 h2. Community (FOSS and User Community)
 
  * Don't defer this
- * Adopt FOSS practices internally
+ * Adopt FOSS practices internally (Fogel's 'Producing Open Source Software' is a great handbook for all the best FOSS practices)
  * Regarding community management: 
-  * Each team member should be participating in the community
-   * Blogging, external participation
-   * Organizing development sprints
-   * Contributing to other (external) FOSS projects
+  * Each team member should be participating in the community now, even if the source is not yet open:
+   ** a very rough estimate of time might be 3-4 hours/week for developers to engage in community activities
+   ** Build in exception notification to promote accountability for the code base
+   ** Gem Blog: Blogging about the project, interesting technical challenges, etc. 
+   ** External participation -  attend meetings and meetups. Consider a training and conferences budget for each developer to get out into the community, learn, and simultaneously increase awareness of the project. 
+   ** Organize development sprints - 
+   *** within the team, and with the broader community. 
+   *** sprints can seed projects GEM will build on 
+   ** Contribute to other (external) FOSS projects - provide patches, help out their docs, make examples for them, earn commit rights
+   ** Encourage taking ownership of tasks - by ticketing, nominating domain experts etc.
+   ** All decisions taken by the project should be done in archivable manner, on mailing lists, irc, or at least documented if decisions have to be done in person.  Even if project is not 'open source' for next 6 months then archives should be opened when it gets opened.
+ * On the question of hiring a full or half time community manager, may consider someone half time, but more important is for each member of the team to have at least 4-8 hours a week where their priority is doing the above activities.
+  * It could be a good ideas to organize GEM workshops with scientists and ‘users’ to  be sure that the DB and software (or portal) are in good correlation with the needs - these can be arranged in concert with the development sprints mentioned above.
+
+h2. FOSS Development Process:
+
+ * Use a style guide for contributing code, writing tutorials, using the collaborative space, etc.
+ * Commit to a consistent naming scheme (current naming schemes have collisions and confusions)
+ * Plan for ticketing, reviewing, accepting contributions
+ * Don't call it FOSS until it's FOSS. See http://en.wikipedia.org/wiki/Free_and_open_source_software
+ * Specify a date at which code will be released, community will become open.
+
+h2. Social Engagement and Media
+
+There was an early discussion of crowd sourcing, and the significance of the GEM work. But the review did not return to this topic of hazard and risk and how GEM can help with this during later discussion.
+ * If Crowdsourcing is a key requirement, it needs to be addresses earlier in the design
+ ** Crowd-sourced dataset generation (like of fault or exposure databases) is a role that should be supported in the system - build social tools based on those use cases, not abstract 'social' ideas.
+** Proper metadata and formats might be needed in order to have these user generated datasets interoperable and searchable.. consider the Linked Data and persistent URIs approach for no sensitive datasets
+ ** Make the "Haiti Children" aspects of "why we're doing this" a more central part of the messaging (esp. in the FOSS community side)
+ * Suggested frameworks include django (http://www.djangoproject.com/)
+ * Exploit existing social networks, how many seismologists are on LinkedIn?
+ * Regarding "semantic wikis" 
+ ** This was mentioned but not clear what the role is. Why semantic over any other kind of wiki? What does this mean? 
+ ** Efforts around ontology and semantics formalization would be good to start as a public facing, community effort now. 
+ ** With respect to GEM as a system, focusing on developing ontologies and semantics might be out of scope. 
 
 h2. Licensing
 
- * CC-zero for content (investigate open-data stamp)
+ * CC-zero for content http://creativecommons.org/choose/zero/ (PDDL is a similar option, but CC has nicer awareness)
+ * A statement on community norms, like http://www.opendatacommons.org/norms/odc-by-sa/
+ * Add to that a statement that all data contributed to GEM will be open for ever
  * Statement on community-contributed content (will be public, open for ever)
  * LGPL is good enough, revamp if necessary (be open to relicense if requested)
  * Collect Contributor License Agreements (copyright assignment)
- * Use PPK to sign authoritative, GEM-certified data assets
+ * Use PPK to sign authoritative, GEM-certified data assets. (In the future, you could extend this capability to allow any user to sign their data products, both for authenticity and data integrity).
+ * Design nice logo for GEM-certified data assets, trademark it and control its use
 
-h2. Data Schema:
+h2. Data Schema / Database:
 
  * Address the concerns from the scientific community regarding schema
  * Abandon a monolithic database
- * Consider schema-less to deal with schema churn / extension
- * Consider column-oriented or document-oriented database for some data types
+ * May need to support distributed querying
+ * Decide if it's important to optimize for the most remote, poor-connectivity regions
+ * Defer lightweight/standalone clients until primary capability exists.
+ * Develop tools for DB visualization in terms of quality of the inputs and harmonization of the different tables
+ * Be sure that the DB  embeds all the needs of users in terms of computation or inputs for the computation
+ * See a  first scheme of the organization concerning the DB management (if the DB is  distributed this point will became more and more critic)
+ * Resolve conflicts between SDLC-style data modelling, ORM-based modelling, and the necessary schema evolution (additional mapping layers may not be the ideal solution)
+ * Consider schema-less, column-oriented, and document-oriented alternatives to RDBMS
+  ** To deal with Schema extension / churn
+  ** For scale of certain data types
+
 
 h2. Data Exchange Formats:
 
@@ -70,84 +171,60 @@ h2. Data Exchange Formats:
  * Define the minimum requirement, keep to the minimum
  * Plan out extension of SHAML to cover risk and SEI
  * Be cautious regarding the level of effort involved in support of these formats
+ * Several reviews have concerns about the scalability or suitability of an XML format to the type of data exchange being proposed. Look for various viewpoints in the appendix.
 
-h2. Portal vs. Non-Portal
+h2. Front end
 
- * stop wagging the dog
- * not as important to choose portal versus non-portal
- * emphasize requirements, not spec for implementation
+* Central issue: "JSR168/286-compliant frameworks (i.e. portlets)" vs "non-JSR168/286 framworks"
+ * emphasize requirements, not implementation spec (eg. JSR168/286)
+ * not as important to choose portlet versus non-portlet; instead requirements should dictate appropriate (and help identify inappropriate) tools and technologies
  * doesn't seem like the requirements for front-end are well understood
- * Disagreement: majority felt portlets are not the right technology, but there were well-reasoned, strong dissenters. 
- * The rapid prototyping effort (in javascript) seemed valuable:
-  * Work in two directions - from built capabilities into the portal, and from UI mockups back towards functional spec.
+ * Disagreement: majority felt portlets are not the right technology, but there were dissenters. 
+ * make use of tools to build portlets, do not manually develop everything, this is too expensive and too expensive to maintain in the future
+ * The rapid prototyping effort (in javascript, python, or other high productivity languages) seemed valuable to explore potential features for implementation:
+* Front-end capabilities should be analyzed from two directions 
+  ** bottom-up analysis: portal should expose key functionalities of the system
+  ** top down: UI mockups need to be done which identify desired user-facing capabilities; those are likely to highlight additional technical functionalities which need to be added to the spec. e.g. user sharing of content, ability to edit/fork models, etc. 
+  * Understanding the front-emnd
 
-h2. Calculation Engine / HPC:
+h2. Calculation Engine / distributed computing:
 
- * CUDA / GPU processing / MPI is all total overkill
- * CONDOR-type, embarrassingly parallel (high-throughput) solution is appropriate, and short-term
- * Don't build a cluster for this - use cloud or existing grid / cluster solutions
+ *  Don’t buy or build a cluster, consider using free solutions first, e.g., clusters and Grids (EGEE, D-Grid, UK-NGS, TeraGrid, NorduGrid,  TGCC-CCRT, etc.), then move on to HPC, if you have HPC requirements ("PRACE":http://www.prace-project.eu/, DEISA2),  and  cloud vendors (Amazon EC2 and many others).
+ * CUDA / GPU processing / MPI is all premature optimization, may not fit nature of calculations
+ * Condor-type, embarrassingly parallel (high-throughput) solution is appropriate, but should not tie into one 'job submission engine'. Keep dependency on these systems as low as possible
   (See appendix for specific recommendations)
 
 h2. Distributed System / Standalone OpenGEM
 
  * Defer addressing construction of lightweight client, standalone system, or federated/distributed system for 2 years
  * However, develop calculation engines as standalone applications *now*
- * Consider CLI interfaces to these components (as well as WS)
+ * Consider CLI interfaces to these components (as well as WS/REST), many tools exist to take CLI and then wrap these into services. Also many tools exist to web-ify CLIs, including interfacing with cluster/HPC/Grid resources
+ * Keep engine, front-end and datastore loosely-coupled and independent
+ * Consider these as potentially distributed systems vs. simply distributed data sources, but defer design decisions (specific recommendations in appendix)
+ * Modular design (stand alone calculators, decoupled web applications) implicitly distributes computing resources
 
-h2. FOSS Development Process:
- * Use a style guide
- * Plan for accepting contributions and review
- * Don't call it FOSS until it's FOSS. 
- * specify a date at which code will be released, community will become open 
+h2. Deal with Scale 
+ * GEM's scale distinguishes it from similar efforts. Support for scale seems to be a critical requirement
+ * For RDBMS, generate example data sets, populate tables and evaluate usability. Modify design of database, or design of data storage if system does not support the required global scale.
+ * Scale consideration include more than just RDBMS. Consider thinking about future data-intensive needs
+ * Project management courage is required when taking decisions as future scale is difficult to assess
 
-
-Tighter Focus
-
-
-Deal with Scale 
- * not just RDBMS
- * courage (?)
-
-
-Rapid Prototyping
- * YAGNI
-
-
-Leverage Existing Projects More
- * for collaboration, community building
- * for difficult code, esp. where there are existing well-tested components
-
-
-Web Services
+h2. Rapid Prototyping
+ * Adopt YAGNI: "You ain't gonna need it"...don't add functionality until needed
+ * Release early and often, get real user feedback
+ * Look for and use appropriate tools for rapid prototyping (including pencils)
+ * don't set up tools for the sake of setting up tools. For example, GEM TRAC system is installed but does not seem to be used..if you're not going to use it, abandon it.
+ 
+h2. Web Services
  * publicly accessible, versioned service API should be included
- * consider using REST 
- * dogfooding is important (external, diff lang. etc.)
- * overuse of web services internally. 
- * the current granularity is not quite right.  
- * not clear agreement on: add REST? re-implement or preserve in Java?
+ * consider using REST - and use it to access services from web applications
+ * consider using Web Services Resource Frameworks (WSRF) as the project is exposing resources
+ * dogfooding (that is, using the tools that you create) is important (ideally done by different people, and with a different programming language. etc.)
+ ** Make sure an external (or at least distinct) user is also consuming the API, preferably in a second language (javascript is ideal, since it has lots of constraints and is likely in mashups)
+ * Current system design may overuse web services internally (only make sense internally when accessed from decoupled web applications)
+ * The current granularity of the web service does not seem quite right.  It would likely be a mistake to convert to XML format between seismic application and database, and to use only web service interfaces to access database.
 
-
-SSO
- * needs to be done right
-
-
-Database
- * will need to support distributed querying
- * decide if it's important to optimize for the most remote, poor-connectivity regions
- * defer lightweight/standalone clients until primary capability exists. 
-
-
-Distributed Systems
- * keep engine, front-end and datastore loosely-coupled and independent 
- * consider CLI-to-WS approach
-
-
-
-
-h2. Activities
-
-<Community Development>
-<Infrastructure>
-<Software Development>
-
-h2. Followup Review Activities
+h2. Single Sign On (SSO) 
+ * Most felt the existing SSO model was not quite right - too tightly coupled to portlets, did not adequately protect data sources.
+ * Adopt an existing standard mechanism, don't reinvent the wheel
+ * (Specific recommendations in appendix, many favor SAML/Shibboleth)
