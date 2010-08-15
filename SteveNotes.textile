@@ -1,0 +1,11 @@
+User stories or other clear definition of user requirements clearly needed, including involvement of real users (both technical and non-technical).
+
+Use a proper license, optimally one that supports the vision of open and transparent.
+
+Data/model validation tools needed, ie, ensuring the "correctness" of vector topologies, etc.
+
+Emphasis on testing, but very little in the way of documented requirements (sort of shoots itself in the foot).  Must at least document some basic functional and high-level system requirements => should drive system test and evaluation.
+
+Multiple languages are okay, especially bindings/wrappers for the (hopefully) CLI processing tools/libraries.
+
+If it makes sense, steal directly from NERIES, etc.
