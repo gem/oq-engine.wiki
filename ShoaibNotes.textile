@@ -1,4 +1,8 @@
-h1. Trying out the QuakeML (without XML)
+h2. Options for handling scalability and performance in large volume databases 
+
+It is important to explore creative and elegant solutions
+
+h2. Trying out the QuakeML (without XML)
 
 URL: http://www.seismicportal.eu/services/event?info
 
