@@ -18,6 +18,8 @@ Multiple languages are okay, especially bindings/wrappers for the (hopefully) CL
 
 "Why Python?":http://www.lesher.ws/choose_python.pdf  Maybe this brief explanation will help...  Although a few of the points are (literally) inside jokes, most of this is useful if read carefully.
 
+If it wasn't for the screaming, I might even recommend Ada for the underlying processing tools.  "This guy":http://www.ddj.com/hpc-high-performance-computing/207800151 won the National Museum of Computing's Colossus Cipher Challenge using Ada, so maybe it's worth a look...
+
 If it makes sense, steal directly from NERIES, etc.
 
 Storing large data objects (eg, raster files) on disk rather than in a database is probably the best approach from an overall data management and performance standpoint.   Appropriate filesystem tuning for large/sparse files (and reasonably fast hardware disk I/O) should provide decent performance.  For modern Linux systems using extfs, check which "types" are defined (for the -T command) in mke2fs.conf and make sure sparse_super is enabled when creating the filesystems.  Loop-mounting a large sparse file for the dynamic file area should provide an additional performance boost (any data files to be archived should be moved off of this mountpoint).  In any case, make sure you have enough inodes if using an EXT filesystem.
