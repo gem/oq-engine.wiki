@@ -27,6 +27,7 @@ h2. Our feedback, questions, and noted system details are below:
  * [[JanoNotes]]
  * [[FrankNotes]]
  * [[PhilNotes]]
+ * [[SteveNotes]]
 
 h3. Referenced Materials
 
