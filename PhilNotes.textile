@@ -1,4 +1,5 @@
-Recommendation for GEM IT Development (July 2010)
+Recommendations for GEM IT Development (July 2010)
+from Philip Maechling (maechlin (at) scec.org)
 
 I believe GEM wants GEM IT do SHA and risk calculations on a global scale so the following recommendations emphasize what I believe will help GEM IT do these types of rigorous scientific and engineering calculations.
 
