@@ -242,4 +242,4 @@ h3. Links to development tools
  * ...
 
 h3. Acronymns
- * REST Representational State Transfer document explaining REST in non-techy speak (slightly sexist) 
+ * REST Representational State Transfer "Article":http://tomayko.com/writings/rest-to-my-wife explaining REST in non-techy speak (slightly sexist) 
