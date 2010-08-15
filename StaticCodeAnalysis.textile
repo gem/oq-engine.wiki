@@ -14,8 +14,8 @@ Software engineering and analysis
 * TOPCASED - http://www.topcased.org
 
 Software engineering tools at tigris.org
-* Subversion, clients, plugins
-* ArgoUML (supports DoDAF notation)
+* "Subversion":http://subversion.apache.org/ - Clients, plugins, docs, etc
+* "ArgoUML":http://argouml.tigris.org/ - The best free UML editing system around (supports DoDAF notation).
 
 Other
 * Source Navigator - Source Navigator is a cross-platform software development and code analysis tool with multi-language and multiple toolchain support.
