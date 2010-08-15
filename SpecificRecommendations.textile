@@ -56,7 +56,8 @@ h2. Data Schema:
 
  * Address the concerns from the scientific community regarding schema
  * Abandon a monolithic database
- * Consider schema-less to deal with churn
+ * Consider schema-less to deal with schema churn / extension
+ * Consider column-oriented or document-oriented database for some data types
 
 h2. Data Exchange Formats:
 
@@ -64,8 +65,18 @@ h2. Data Exchange Formats:
  * SHAML, QuakeML adoption, etc. need more prominent attention as specific IT efforts
  * Define the minimum requirement, keep to the minimum
  * Plan out extension of SHAML to cover risk and SEI
+ * Be cautious regarding the level of effort involved in support of these formats
 
-Calculation Engine / HPC:
+h2. Portal vs. Non-Portal
+
+ * stop wagging the dog
+ * not as important to choose portal versus non-portal
+ * emphasize requirements, not spec for implementation
+ * doesn't seem like the requirements for front-end are well understood
+ * disagreement: majority felt portlets are not the right technology, but there were well-reasoned, strong dissenters. 
+
+h2. Calculation Engine / HPC:
+
  * CUDA / GPU processing / MPI is all total overkill
  * CONDOR-type, embarrassingly parallel (high-throughput) solution is appropriate, and short-term
  * Don't build a cluster for this - use cloud or existing grid / cluster solutions
@@ -106,14 +117,6 @@ Web Services
 
 SSO
  * needs to be done right
-
-
-Portal vs. Non-Portal
- * stop wagging the dog
- * not as important to choose portal versus non-portal
- * emphasize requirements, not spec for implementation
- * doesn't seem like the requirements for front-end are well understood
- * disagreement: majority felt portlets are not the right technology, but there were well-reasoned, strong dissenters. 
 
 
 Database
