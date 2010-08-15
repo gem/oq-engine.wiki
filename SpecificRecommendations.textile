@@ -1,5 +1,15 @@
 h1. Recommendations
 
+h2. Mgmt recommendations
+
+Continue to have IT reviews (small, frequent).
+
+Team management:
+ * Hire a full time IT manager with experience in FOSS development
+ * Manage as a single, distributed team
+ * Distributed is helpful - it will encourage the use of good FOSS practices
+ * force good FOSS practices
+ * code review (arch, code, spec)
 
 h2. Testing
 
@@ -14,13 +24,6 @@ Commit to a methodology:
   * If SDLC, fully decompose identified use cases to a functional specification.
 
 Get a clear set of prioritized requirements (user stories, gurkin, etc.) This does not preclude rapid, iterative, or test-driven development, but it requires very clear ranking - even if for short periods of time.
-
-Team management:
- * Hire a full time IT manager with experience in FOSS development
- * Manage as a single, distributed team
- * Distributed is helpful - it will encourage the use of good FOSS practices
- * force good FOSS practices
- * code review (arch, code, spec)
 
 Data Exchange Formats:
  * Various appendix will include specific commentary around the data exchange formats
