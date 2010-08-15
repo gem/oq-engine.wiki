@@ -214,3 +214,27 @@ JOSH:
  Don't make arch spec part of vision statement,.
 
 (FIND POSITIVE COMMENTS)
+
+h2. agenda review
+
+we haven't made any comments on formats 
+- pushing forward shaml, developing quakeml - good
+- some thought binary format was needed, others didn't
+
+HPC - should they consider using it?
+ - there are easy wins in focusing on the massively/embarrassingly parallel techniques
+ - not so much focus on HPC but definitely need to think about high throughput and parallelization techniques. 
+ - don't get distracted building a cluster-- use existing cloud options (EU scientific computing clouds, ec2, european grids, etc.)
+ - 
+
+Continue to have IT Reviews
+Do some smaller and more focused reviews
+
+Leverage this team and others as an IT advisory board. 
+
+Code, repos - centralize, simplify. 
+
+Naming conventions for different components is confusing. 
+gem and opengem are even confusing
+
+there were some feedback from scientists that the schema didn't accurately capture hazard objects they were using.
