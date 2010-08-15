@@ -331,3 +331,60 @@ h1. Notes on the fly
 14:00–17:00
 - More portlets. 
 - Portal framework is the typical framework used in scientific computing communities
+
+Josh Notes
+
+h1. Objective: Avoid D ^3^ - "Death, Destruction, Downtime"
+
+!http://www.google.com/trends/viz?q=django+python,+portlets&graph=weekly_img&sa=N!
+
+h2. Software / Architecture:
+ * Consider Concurrent Collections (Intel) for engine internals.
+ * Consider storing decision trees internally in B-trees (ala partial MapReduce in CouchDB)
+ * Consider KVS with MapReduce
+ * In similar fashion, invalidate computed products when new source data is available (ala Make/SCons), using hash of input files
+ * Support annotation of data, controllers, etc. (Meta-data as a first-class object).
+
+h2. Scheduling / Batch Queue
+
+ * Make sure jobs run with priority
+
+h2. Auth and Identity
+
+ * Consider SAML / OAuth / OpenID for auth and tokens, with (LDAP or another federated scheme)
+ * Define Admin as a first-class user type
+ * Require API keys for developed applications (for quota and priority enforcement, if required).
+
+h2. Open Source Community Management:
+
+ * Consider Canonical-style developer's summits (UDS)
+ * Keep community collaboration tools limited in scope to encourage rich discussion
+
+h2. Requirements and Users
+
+ * Consider a modern browser (HTML5 / WebSockets) as a minimum requirement
+ * Draw a clear line between what is "configuration" (what format should be applied for which region), and what is "code" (the parsing logic for a particular format).
+
+h2. Metadata, Attribution, and Validation
+
+ * System configuration needs to be baked into all system output. 
+ * GEM needs to "sign" validated and authoritative data products. Don't do this in the data product itself, do it in a separate metadata document (referencing the data by SHA), and sign it with PPK.
+
+h2. Nits (small comments)
+
+ * Make sure ulimit is running on all the compute nodes (limit users from crashing nodes by running out of ram)
+
+h2. Testing and Validation
+
+ * Use Grinder (or something similar) to load test, at least ad-hoc if not within a CI system.
+
+h3. Referenced Architectures
+
+ * NERIES
+ * ORCHESTRA
+ * QUAKEML
+ * GML
+
+h3. Existing Hardware
+
+ * Four - Sun Fire X4600
