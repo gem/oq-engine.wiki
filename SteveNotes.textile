@@ -16,7 +16,7 @@ During the presentations, we heard about an emphasis on testing, but saw very li
 
 Multiple languages are okay, especially bindings/wrappers for the (hopefully) CLI processing tools/libraries.  Python is generally a much more productive and flexible language to work in, where both Object Oriented and procedural styles are well-supported, and it becomes almost trivially easy to write useful code.  There are several good free books, a helpful developer/user community, and lots of re-usable python code, recipes, etc.  I would definitely support moving largely to Python (and away from Java) due to the many development, runtime, and deployment issues associated with the latter.  That said, as long as you're working with Java, please do define some appropriate coding guidelines, and follow the [[StaticCodeAnalysis]] suggestions (and don't forget to listen to what the tools are telling you).
 
-"Why Python?":http://www.lesher.ws/choose_python.pdf  Maybe this brief explanation will help...  Although a few are inside jokes, most of this is useful if read carefully.
+"Why Python?":http://www.lesher.ws/choose_python.pdf  Maybe this brief explanation will help...  Although a few of the points are (literally) inside jokes, most of this is useful if read carefully.
 
 If it makes sense, steal directly from NERIES, etc.
 
