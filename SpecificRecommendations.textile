@@ -94,10 +94,10 @@ h2. Distributed System / Standalone OpenGEM
  * However, develop calculation engines as standalone applications *now*
  * Consider CLI interfaces to these components (as well as WS)
 
-Really Open:
- * style guide
- * plan for accepting contributions
- * don't call it FOSS until it's FOSS. 
+h2. FOSS Development Process:
+ * Use a style guide
+ * Plan for accepting contributions and review
+ * Don't call it FOSS until it's FOSS. 
  * specify a date at which code will be released, community will become open 
 
 
