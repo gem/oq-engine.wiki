@@ -231,7 +231,7 @@ h2. Single Sign On (SSO)
 
 h2. Resources
 
-h3. Agile tools/
+h3. Agile tools/links
  * pivotal tracker http://www.pivotaltracker.com/
  * language for user stories: Gherkin http://wiki.github.com/aslakhellesoy/cucumber/gherkin
  * collaborative document editing: etherpad http://etherpad.com/
