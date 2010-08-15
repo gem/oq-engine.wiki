@@ -191,24 +191,32 @@ Phil:
 
 GOOD:
 
-Looking from the outside (us) - in a formal way.
-Putting effort to get expert involvement. (Doesn't happen in other european projects.)
-There is a will to understand the best approach.
-Good cross-section of different backgrounds.
+There is plenty in GEM project which is good and commendable. We have listed couple of notes, where
+be jointly agreed an above average performance.
 
-Made a lot of good decisions vis-a-vis being open. Want the code to be FOSS. Thought about licenses. Open to criticism and feedback. They're a learning org.
-Not afraid to question each other, try to do better the next time. (Vis-a-vis Ben's prototypes).
-Funding is appropriate.
-Despite having vague requirements, they *did* something relevant (without spending a year doing reqs first).
-They're WILLING to throw out the "built one to throw away".
-Future-looking at an unprecedented scale. (Great potential)
-Trying to do something great, haven't collapsed under their own ambitions.
-Hazard side really came together (around openSHA) with very little IT support. (Made good use of OpenSHA external team).
-Willing to expose themselves for criticism (very atypical). 
+Looking help from the outside (us) - in a formal way:
+  * Putting effort to get expert involvement. (Doesn't happen in most of the other European projects.)
+  * There is a will to understand the best approaches within GEM.
+  * The GEM secretariat has managed to find a good cross-section of different backgrounds for the technical reviewers
+  * Despite having vague requirements, they GEM1 has already shown that GEM is capable of making results and not just idle talk
+  * Future-looking at an unprecedented scale. (Great potential)
+
+Openess:
+   * Made a lot of good decisions vis-a-vis being open. Want the code to be FOSS. Thought about licenses. Open to criticism and feedback.  
+   * GEM is a learning organization and it shows. Not afraid to question each other, try to do better the next time. (Vis-a-vis Ben's prototypes)
+   * WILLINGNESS to throw out the "built one to throw away"
+   * Hazard side really came together (around openSHA) with very little IT support. (Made good use of OpenSHA external team).
+   * Trying to do something great, haven't collapsed under their own ambitions.
+   * Willing to expose themselves for criticism (very atypical). 
+
+Other issues:
+   * Funding is appropriately arranged, which is rather rare in scientific related large projects. As project is not only getting funds from a single source, the probability of actually getting commonly accepted results is vastly larger.
 What they did accomplish (SHAML spec, etc) is very impressive.
-Produced the global hazard map.
-Doing int'l distributed software dev.
-GC and RP organization seems well defined.
+
+Productivity:
+   * Produced the global hazard map.
+   * Doing int'l distributed software dev.
+   * GC and RP organization seems well defined.
 
 JOSH:
  Don't make arch spec part of vision statement,.
