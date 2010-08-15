@@ -1,0 +1,9 @@
+Current prototypes: XML, YAML, Ascii, Binary (ESRI) formats
+Types of data to support:
+ * Seismic Source Zones (of four types)
+ * Hazard Curves
+ * Hazard Maps
+
+Concerns:
+ * Data size
+ * Parsing libraries available
