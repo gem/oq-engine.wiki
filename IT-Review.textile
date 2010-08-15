@@ -9,3 +9,4 @@ h3. Referenced Materials
 
  * Property Lists (plist format) - http://developer.apple.com/mac/library/documentation/Darwin/Reference/ManPages/man5/plist.5.html
  * OpenCL - http://en.wikipedia.org/wiki/OpenCL
+ * Rover (Exposure Database via Crowdsourcing) - Unreleased
