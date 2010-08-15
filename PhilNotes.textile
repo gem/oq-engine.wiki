@@ -3,7 +3,7 @@ from Philip Maechling (maechlin (at) scec.org)
 
 I believe GEM wants GEM IT do SHA and risk calculations on a global scale so the following recommendations emphasize what I believe will help GEM IT do these types of rigorous scientific and engineering calculations.
 
-I recommend that GEM IT specialize in using existing scientific SHA and engineering risk codes and in integrating those codes so that they work together. I believe it is the responsibility of GEM IT to show that GEM software can perform scientifically defensible calculations. I believe GEM IT has to lead the way within GEM on scientific rigor in computing.
+I think GEM IT should specialize in using existing scientific SHA and engineering risk codes and in integrating those codes so that they work together. I believe it is the responsibility of GEM IT to show that GEM software can perform scientifically defensible calculations. I believe GEM IT has to lead the way within GEM on scientific rigor in computing.
 
 From the GEM IT review meeting, it looks to me like GEM has assembled a team with the skills needed to run rigorous scientific calculations. You have scientists, engineers, and software people. They key now is to get the three groups (SHA, risk, and IT) to work on a real science calculation. GEM IT must show that its software and hardware and data sets can produce research results in both SHA and risk.
 
