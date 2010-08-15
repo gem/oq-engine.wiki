@@ -14,11 +14,17 @@ h1. GIS Thoughts
  * options for what and how to render (polygons vs points, raster data)
 
 h1. IT Security Concerns
+ * Signing / PKI infrastructure
+ * Federated Auth / SSO approach
+ * Access layer implementations
 
 h1. Holy Wars
  * JAVA and/or Python
  * Web Service format(s): SOAP vs. REST, XML vs. JSON
  * RDBMS and/or NoSQL / DocumentDB
+ * Appropriate Development Methodology - "JAVA methodology" vs. Agile
+
+h1. RESTian interface proposals (if any)
 
 h1. Distributed Application Questions
 
