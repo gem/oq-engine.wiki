@@ -24,6 +24,7 @@ h2. Our feedback, questions, and noted system details are below:
  * [[OpenQuestions]]
  * [[SpecificRecommendations]]
  * [[JoshNotes]]
+ * [[JanoNotes]]
 
 h3. Referenced Materials
 
