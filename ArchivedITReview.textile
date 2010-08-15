@@ -202,3 +202,132 @@ Some general comments  (not directly IT related)
 
 - GEM is extremely ambitious as is with the specific goals set in connection with attenuation relations  etc.  In my view real progress  in preparing  societies  for impending earthquakes will come more and more from  time-dependent hazard analysis in all it s various forms (fault interaction, remote triggering, stress transfer, superswarms). I can not give specific recommendations on how to incorporate this somehow, but maybe GEM can over the years also develop in this direction. Some of the things I was wondering about during the meeting are now addressed in a paper just publishedi n SRL:
 Opinion: Operational Earthquake Forecasting: Some Thoughts on Why and How <http://www.seismosoc.org/publications/SRL/SRL_81/srl_81-4_op.html>(Thomas H. Jordan and Lucile M. Jones)
+
+
+JanoNotes
+
+h1. Background of Jano van Hemert
+
+Dr Jano van Hemert has a PhD in Mathematics and Physical Sciences from the Leiden University, The Netherlands (2002). Since 2007, he is a Research Fellow in the School of Informatics of the University of Edinburgh and since 2005, a visiting researcher at the Human Genetics Unit in Edinburgh of the United Kingdom's Medical Research Council. He leads the UK's "National e-Science Centre":http://www.nesc.ac.uk/, supported by an EPSRC Platform Grant.
+
+His personal research group, "Edinburgh Data-Intensive Research":http://research.nesc.ac.uk/, comprises 6 post-doctoral researchers and 5 PhD students. He currently leads 4 projects and is involved in 6 more, all of which are national and international projects, with active collaborations in seismology, brain imaging, developmental and evolutionary biology, fire safety engineering, nano-engineering, urban water management, molecular medicine and neuro-informatics, funded by the Engineering and Physical Sciences Research Council (EPSRC), the Biotechnology and Biological Sciences Research Council (BBSRC), the European Commission (EC), the Scottish Funding Council and the Joint Information Systems Council (JISC).
+
+van Hemert has held research positions at the Leiden University (NL), the Vienna University of Technology (AT) and the National Research Institute for Mathematics and Computer Science (NL). In 2004, he was awarded the Talented Young Researcher Fellowship by the Netherlands Organization for Scientific Research. In 2009, he was recognised as a promising young research leader with a Scottish Crucicible. All of his projects are interdisciplinary collaborations and many of his research projects have included partners from industry.
+
+van Hemert is an editor of five international computer science journals. In the past five years, he was the programme chair of five international conferences and workshops in computer science. In 2008, he has published a book on Recent Advances in Evolutionary Computation for Combinatorial Optimization as part of Springer's Studies in Computational Intelligence series.
+
+His research output includes over eighty published papers and software on optimisation, constraint satisfaction, evolutionary computation, data mining, scheduling, problem difficulty, dynamic optimisation, distributed computing, web portals, experiment design, e-Infrastructures and e-Science applications.
+
+Data-intensive refers to huge volumes of data, complex patterns of data integration and analysis and intricate interactions between combinations of users and systems that deal with these data. The mission of my research group is to advance methods that harness the power of data and computation in collaborative environments. The goal is to support the life cycle of data to information to knowledge in a multi-disciplinary and multi-organisational context. To achieve this we pursue research in e-Science and Informatics and apply our methods in several scientific and industrial domains.
+
+
+h1. High-level recommendations
+
+h2. JSR168/286 Portal Frameworks
+
+I am a big supporter of the JSR portal framework, it is tried and tested in many scientific communities and is already in operation in NERIES. The standard has been around since 2001. Good tools available to speed up the development, which are not used here yet. See for example this "video on producing portlets in minutes":http://research.nesc.ac.uk/node/509
+
+There are plenty of papers that describe successful use cases with JSR. Two examples, an "American-based one":http://iopscience.iop.org/1742-6596/16/1/083/pdf/jpconf5_16_083.pdf and "European-based one":http://www.springerlink.com/content/v0380u25vtj53146/ 
+
+The National e-Science Centre has much expertise in this area. They also use JSR as the preferred framework for development. The actual solution (implementation of the framework) used has changed over time, previously we used GridSphere, now we use LifeRay. Fortunately, any developed portlets can fit into any of these, so when the solution changes, no additional effort is needed. They have several projects based around scientific portals (sometimes called gateways) for instance on "Hazard forecasting":http://research.nesc.ac.uk/node/604 , "Microscopy":http://research.nesc.ac.uk/node/590 , "Genetics":http://research.nesc.ac.uk/node/469 , "Supercomputing":http://research.nesc.ac.uk/node/595 , "Seismology":http://research.nesc.ac.uk/node/423 , "Developmental Biology":http://research.nesc.ac.uk/node/400 , "Chemistry":http://research.nesc.ac.uk/node/335  and "Brain Imaging":http://research.nesc.ac.uk/node/450
+
+Modern implementations of the JSR framework offer many social networking features. Try installing "LifeRay":http://www.liferay.com (it takes less than a minute to try out). On the first page is shows many of its features; which include direct use of Facebook and Google features. 
+
+h2. Data scaling
+
+The right solutions must be chosen to address the data scaling, user demand scaling, heterogeneous user base and distributed data requirements in terms of computing models and technology. How much compute/data power is needed here? How much distribution due to politics/licenses? How many users will use the system at the same time? What processes/tasks will each user want to fulfill? We will advocate (possibly conflicting solutions), but the project must choose. Perhaps an ICT board is required to influence decision making.
+
+h3. Openness
+
+Openness of everything (not just code!) SHAML schemas, Postgress DB schema, tutorials on use, minutes, etc. in a well-organised place. (now there are multiple places, wiki, file server, svn, trac, etc.). Especially open services to the outside world. Look at Biocatalogue for inspiration
+
+h3. Working closer with the community
+
+Report on the use of existing apps in the community and working processes and decide which ones must and can realistically be supported in GEM. The final presentation was just that! "I use this Matlab toolbox regurarly to do task X and I want it supported in a web-based environment so that more people can do it".
+
+Real agile development that incorporates actual users. Build feature-light apps quickly using appropriate tools (CLIs to services, portal development tools) then keep have weekly feedback cycles; travel around! Visit users and ICT experts. Get more embedded.
+
+Identify the most important aspects to be addressed in ICT (pursuing use cases) and then hire the appropriate *dedicated* team manager to drive the development and especially the agile process
+
+
+h1. More specific recommendations
+
+Recommend to choose one computational model, now OpenSHA works with Condor/Globus, risk engine uses multithreading. What is the scaling required and what is the best model, e.g., HPC-like parallel messaging, Grid/Cloud-like distributed computing, GPGPUs, data-optimised architectures.
+
+Recommend to use "OGSA-DAI":http://www.ogsadai.org.uk/ in the systems architecture for data access (and integration)! Can solve the data size scaling problem. Also a problem exists when trying to use WS in workflows as they overwhelm the workflow engine (as they have the pattern of query/answer only). Last, a solution for a federated data model is needed, which OGSA-DAI offers in the form of distributed query processing.
+
+Recommend to look at  "Web Services Resources Framework (WSRF)":http://en.wikipedia.org/wiki/Web_Services_Resource_Framework to deal with the type of services on offer here. Many open-source solutions out there that support it (e.g., Globus, 
+
+Recommend to look at frameworks that turn command-line programs into web services. Many are around. This could speed up the production of web services. Also, make use of tools to build portlets rather than by manually programming (e.g., "Rapid":http://research.nesc.ac.uk/rapid was used for RapidSeis)
+
+Recommend to open the services to the outside. That is the academic dream of service-oriented. Look at MyGRID's "Biocatalogue":http://www.biocatalogue.org/ for example. By building a small community of developers that build modular services, they can then serve a large community of service users.
+
+Recommend to look as "Shibboleth":http://shibboleth.internet2.edu/ for federated authentication and authorisations.
+
+Recommend to use quick-win rapid-prototyping tools to build prototypes that are then evaluated by *REAL* end-users (agile programming). This requires a good definition of the these users are and a realistic view on whether these users can be drawn into the agile development process.
+
+Recommend to look into column-store databases to deal with the large amount of data from models, e.g., "MonetDB":http://monetdb.cwi.nl/ has OpenGIS included. It is unlikely Postgress can handle the amount of data expected. Building a home-grown balanced set of databases is a nightmare.
+
+Recommend a more open and coordinated effort of the development. Not only for the source code, but for all artifacts, e.g., database schema, postgress sql code, wsdl files, XML definitions of SHAML, QuakeML, etc. All these should be put somewhere that is easy to navigate by external parties to see a)  GEM is very active in certain directions and b) allow feedback on all artifiacts (e.g., the database schema misses this field).
+
+Recommend unit testing all over the project's code base. Codes (portal, portlets, DB-code, OpenSHA, OpenGEM, etc.) are now loosely coupled (even in different svn modules), so how are the processes tested of the integration of these codes?
+
+
+h1. Notes on the fly
+
+09:30–09:45 (Dominico)
+- Seismology funded by Oil exploration, nuclear detection and hazard risk (building and social).
+- Distance within the community, seismic hazard (including theoretical physics) to socio-economic impact (world bank)
+- GEM1 is the result of the first 15 month of GEM, 3 months of discussion + 12 months implementation
+- "Dealing with 1000s of databases all over the world"
+
+09:45–10:30 (Helen Crowley, Marco Pagani)
+- Model for risk and hazard should be developed and accessed via a web-based user interface (portal). Will use a number of databases
+? How are these databases accessed? Standards?
+? What does building a model mean
+- Model builders: current focus = global component and regional programmes
+- Mode users: current focus hazard and risk experts
+- Federated database model (to allow ownership)
+- IPR issues (for example when using existing software and services, e.g., Google's geocodes)
+- Regional programmes can access the computing infrastructure at GEM Model Facility
+? Who pays for this? What infrastructure will be provided?
+
+10:30–13:00 (Andrea Cerisara)
+- engine is a loop with 'listeners', listeners are communicating via 'pipes', what is a pipe?
+- Python or Java?
+- SOA useful here? Not looked at yet. Hard to decide as it is not clear how tight the components fit together.
+- Make sure to discourage WSDL and encourage OGSA standards, also mention OGC standards, implementations exist
+- computation can take longs (weeks?), so push scientific portals hard
+- service level agreements and queueing systems? What about emergency computing and violating SLAs?
+- should create service (computer) interface and web-based user interface.
+
+14:00–15:00 (? San Diego SC)
+- unclear what the system/model/comp.engine architecture is, so what would be the best ICT architecture is?
+
+15:00–16:00 (Rui Pinho)
+- IPR and responsibility
+- data and software licensing should be separately discussed (but are linked!)
+- differentiate between GEM validated data and non-validated data created with GEM tools.
+
+16:00-17: (Philipp Kästi)
+- Lots of use cases for different groups
+? Some portlets exist, but what cases do these serve?
+- SHARE project on Seismic Hazard http://www.share-eu.org/ is co-resourcing the effort in the Hazard direction
+! development of service may not be the forteit of the community!
+
+
+09:00–10:00 (Moemke)
+- http://gemwiki.ethz.ch/wiki/doku.php
+- database design
+- Is Postgres able to handle this amount of data? Why not go column-store? Problematic with GIS-aspects
+
+10:30–11:30 
+- Web service architecture
+? Why go this route if you are not planning to make these services public? Makes extra overhead and potential problems 
+
+11:30–13:00
+- Existing solutions
+
+14:00–17:00
+- More portlets. 
+- Portal framework is the typical framework used in scientific computing communities
