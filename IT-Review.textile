@@ -40,6 +40,7 @@ h3. Feedback
 
 h3. Referenced Materials
 
+ * "Personal Software Process":http://www.sei.cmu.edu/library/abstracts/reports/00tr022.cfm - PSP is a must-read.
  * "Doxygen Manual":http://www.stack.nl/~dimitri/doxygen/manual.html
  * "CCCC on Sourceforge":http://sourceforge.net/projects/cccc/  and the associated "PhD research":http://www.chs.ecu.edu.au/~tlittlef/
  * "Property Lists (plist format)":http://developer.apple.com/mac/library/documentation/Darwin/Reference/ManPages/man5/plist.5.html
