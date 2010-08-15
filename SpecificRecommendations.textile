@@ -5,10 +5,13 @@ Testing
  * regression
  * user 
 
+
 Commit to a methodology
  * might be agile or waterfall, choose and then actually do it. 
 
+
 Get a clear set of requirements (user stories, gurkin, etc.)
+
 
 Team management 
  * Full time manager
@@ -18,24 +21,30 @@ Team management
  * code review (arch, code, spec)
  * someone with open source experience
 
+
 Really Open
  * style guide
  * plan for accepting contributions
  * don't call it FOSS until it's FOSS. 
  * specify a date at which code will be released, community will become open 
 
+
 Tighter Focus
+
 
 Deal with Scale 
  * not just RDBMS
  * courage (?)
 
+
 Rapid Prototyping
  * YAGNI
+
 
 Leverage Existing Projects More
  * for collaboration, community building
  * for difficult code, esp. where there are existing well-tested components
+
 
 Web Services
  * publicly accessible, versioned service API should be included
@@ -45,8 +54,10 @@ Web Services
  * the current granularity is not quite right.  
  * not clear agreement on: add REST? re-implement or preserve in Java?
 
+
 SSO
  * needs to be done right
+
 
 Portal vs. Non-Portal
  * stop wagging the dog
@@ -55,10 +66,12 @@ Portal vs. Non-Portal
  * doesn't seem like the requirements for front-end are well understood
  * disagreement: majority felt portlets are not the right technology, but there were well-reasoned, strong dissenters. 
 
+
 Database
  * will need to support distributed querying
  * decide if it's important to optimize for the most remote, poor-connectivity regions
  * defer lightweight/standalone clients until primary capability exists. 
+
 
 Distributed Systems
  * keep engine, front-end and datastore loosely-coupled and independent 
