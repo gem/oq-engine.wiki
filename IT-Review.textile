@@ -6,6 +6,16 @@ The primary (IT) goal of GEM is to extend the scope, but not necessarily the sta
  * Pluggable (Modular, Loosely-Coupled)
  * Dynamic (Fault-tolerant, Distributed, Constantly Updated)
 
+The OpenGEM project has been attacked in the following pieces:
+ * Over-arching architecture
+ * Database Schema
+ * Application Layer (including DAC and SOAP-based Web Services)
+ * Risk Engine (TBD)
+ * Hazard Engine (including SHAML spec)
+ * Portlets
+ * Experimental UIs
+ * MapServer Stack (consumed by Portlets, currently)
+
 h2. 
  * [[WednesdayAgenda]]
  * [[QuantifiedUserbase]]
