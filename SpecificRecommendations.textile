@@ -236,5 +236,5 @@ h3. Links to development tools
  * language for user stories: "Gherkin":http://wiki.github.com/aslakhellesoy/cucumber/gherkin
  * collaborative document editing: "etherpad":http://etherpad.com/
  * Test Driven Development "TDD":http://en.wikipedia.org/wiki/Test-driven_development
- * Behaviour Driven Development "BDD":http://blog.dannorth.net/introducing-bdd/
+ * Behaviour Driven Development "BDD":http://blog.dannorth.net/introducing-bdd/ a logical extension to TDD
  * ...
