@@ -12,7 +12,7 @@ Prioritization of users was weak.
 Example use case discussed in Canberra was scenario earthquake estimate losses in ddd for event
 Concept of actors may add confusion. Actors seemed to include both end-users, decision makers, and funding organizations. Actors were not reference later in the presentations.
 Possibly develop use case for each type of actor
-Caution that understanding requirements does not mean spending years writing 
+Caution that understanding requirements does not mean spending years writing requirement documents
 
 Session 5
 Selection of OpenSHA as
