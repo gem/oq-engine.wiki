@@ -1,3 +1,5 @@
+h1. Overall Architecture Review
+
 h1. Scale
 
  * Estimates on user count, data size, concurrency and processing complexity
@@ -6,6 +8,8 @@ h1. Scale
 h1. GIS Thoughts
 
  * Breakout session with GIS experts
+ * options for what and how to store
+ * options for what and how to render (polygons vs points, raster data)
 
 h1. IT Security Concerns
 
@@ -18,3 +22,26 @@ h1. Distributed Application Questions
 
  * Registry - IF-MAP, others
  * SSO - SAML, OpenID, OAuth
+ * a single server with browser access?
+ * include ability to run a local client?
+   * running local client on local and remote data
+   * distribute as configurable packages that can be installed and run anywhere (in theory)
+   * expose APIs and let users build custom apps/interfaces as desired
+
+h1. Database decisions
+ * centralized, distributed and/or sharding options
+ * combine relational with nosql? 
+
+h1. Front-End
+ * architecture (portlets, non-portlets)
+ * social media tools/focus
+ * primary UI style (dashboard, user-types, etc.)
+
+h1. Requirements Document
+ * should we try to assemble one based on our understanding?
+
+h1. Actors
+ * New roles
+   * Admin role
+   * Developer role?
+   * Individual/social media user
