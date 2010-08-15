@@ -1,4 +1,4 @@
-You should always analyze your own code, including generating metrics & documentation and full static analysis tools.  Many great free tools are available, and most provide both GUI front-ends (e.g., an Eclipse plugin) and command-line interfaces (for backend automation).  A short list of tools will give some examples:
+You should always analyze your own code, including generating metrics & documentation, as well as making full use of static analysis tools.  Many great free tools are available, and most provide both GUI front-ends (e.g., an Eclipse plugin) and command-line interfaces (for backend automation).  A short list of tools will give some examples:
 
 * Source Navigator - Source Navigator is a cross-platform software development and code analysis tool with multi-language and multiple toolchain support.
 * Doxygen doxygen - Doxygen is a source code documentation, analysis, and reverse-engineering tool for several languages, and can be extremely useful when incorporated into the software development process (ie, by defining your coding style to include doxygen-style comments; can also use JaveDoc style) and incorporating your own internal docs as well.
