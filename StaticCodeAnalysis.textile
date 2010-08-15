@@ -12,8 +12,8 @@ Software engineering and analysis
 * "Eclipse":http://www.eclipse.org - Eclipse is an all-in-one software environment for multiple languages, with plugins for pretty much everything from analysis to visualization to test and deployment.  Yes, it can get bloated, but it's also the best interface between human and code ever invented.
 * Plugins - http://www.eclipseplugincentral.com
 * TOPCASED - http://www.topcased.org
-* "FindBugs":http://findbugs.sourceforge.net/ - FindBugs is tool for finding bugs in Java code.  If you write (or work with) more than 10 lines of Java code, you should really be using this tool...
-* "PMD":http://pmd.sourceforge.net - Another analysis tool for Java (not at all orthogonal to FindBugs).  Also highly recommended.
+* "FindBugs":http://findbugs.sourceforge.net/ - FindBugs is a tool for finding bugs in Java code.  If you write (or work with) more than 10 lines of Java, you should really be using this tool...
+* "PMD":http://pmd.sourceforge.net - PMD is another analysis tool for Java (not at all orthogonal to FindBugs).  Also highly recommended.
 
 Software engineering tools at tigris.org
 * "Subversion":http://subversion.apache.org/ - Clients, plugins, docs, etc (in the process of moving from tigris.org to apache.org).
