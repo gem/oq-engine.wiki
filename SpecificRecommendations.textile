@@ -36,11 +36,12 @@ h2. Prioritize Requirements:
 
 Get a clear set of prioritized requirements (user stories, gurkin, etc.) This does not preclude rapid, iterative, or test-driven development, but it requires very clear ranking - even if for short periods of time.
 
+We recommend you consider the GC teams as your initial, high-priority set of system users. As well, from a management perspective, if these teams are developing software, they should be considered and coordinated as if FOSS external contributors. Use FOSS project management, team communication, peer review, etc. 
+
 h2. Community (FOSS and User Community)
 
  * Don't defer this
  * Adopt FOSS practices internally
- * Behave as a
  * Regarding community management: 
   * Each team member should be participating in the community
    * Blogging, external participation
