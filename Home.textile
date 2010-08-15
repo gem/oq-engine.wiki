@@ -1,10 +1,10 @@
 Welcome to the opengem wiki!
 
-If you're a developer, your tasks are here: http://www.pivotaltracker.com/projects/100870:http://www.pivotaltracker.com/projects/100870
+If you're a developer, your tasks are here: "http://www.pivotaltracker.com/projects/100870":http://www.pivotaltracker.com/projects/100870
 
-The code review tool is here: http://gemreview.appspot.com/1/show:http://gemreview.appspot.com/1/show
+The code review tool is here: "http://gemreview.appspot.com/1/show":http://gemreview.appspot.com/1/show
 
-Our continuous integration environment (will be) here: http://hudson.globalquakemodel.org:http://hudson.globalquakemodel.org
+Our continuous integration environment (will be) here: "http://hudson.globalquakemodel.org":http://hudson.globalquakemodel.org
 
 
 
