@@ -75,7 +75,7 @@ h2. Commit to a methodology:
  * Follow the full set of practices. E.g:
   * If agile, perform force-ranking of captured user stories. Hold SCRUM meetings, and collect user test data at the end of every sprint.
   * If SDLC, fully decompose identified use cases to a functional specification.
-  * In either case, follow the recommendations in [[StaticCodeAnalysis]] and the areas of emphasis in [[AgileVsWaterfall]].
+  * In either case, consider following the recommendations in [[StaticCodeAnalysis]] and the areas of emphasis in [[AgileVsWaterfall]].
 
 h2. Prioritize Requirements: (Tighter Focus)
 
