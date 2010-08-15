@@ -14,7 +14,7 @@ Software engineering and analysis
 * TOPCASED - http://www.topcased.org
 
 Software engineering tools at tigris.org
-* "Subversion":http://subversion.apache.org/ - Clients, plugins, docs, etc
+* "Subversion":http://subversion.apache.org/ - Clients, plugins, docs, etc (in the process of moving from tigris.org to apache.org).
 * "ArgoUML":http://argouml.tigris.org/ - The best free UML editing system around (supports DoDAF notation).
 
 Other
