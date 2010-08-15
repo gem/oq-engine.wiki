@@ -7,11 +7,11 @@ The primary (IT) goal of GEM is to extend the scope, but not necessarily the sta
  * Dynamic (Fault-tolerant, Distributed, Constantly Updated)
 
 h2. 
- * [[JoshNotes]]
  * [[QuantifiedUserbase]]
  * [[SocialMedia]]
  * [[OpenQuestions]]
  * [[SpecificRecommendations]]
+ * [[JoshNotes]]
 
 h3. Referenced Materials
 
