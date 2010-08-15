@@ -1,12 +1,14 @@
 User stories or other clear definition of user requirements clearly needed, including involvement of real users (both technical and non-technical).
 
-Think about design patterns and pre-existing solutions (but don't get carried away and implement every pattern under the sun.
+Think about design patterns and pre-existing solutions (but don't get carried away and implement every pattern under the sun).
 
-Use a proper license, optimally one that supports the vision of open and transparent.
+Apply static code analysis tools (eg, FindBugs and PMD for Java code) to your development and processes (regardless of the chosen methodology) and address the important issues before you move on (including justification for *not* fixing something).  This can be done in various ways, e.g., by each developer and peer reviewer as they work, automated to run on each check-in of new code, or incorporated as part of the test & evaluation piece (or all of the above).
 
-Data/model validation tools needed, ie, ensuring the "correctness" of vector topologies, etc.
+Use a proper license for code, data, and other artifacts, optimally one that supports the vision of open and transparent (and one that can enforce these things).
 
-Emphasis on testing, but very little in the way of documented requirements (sort of shoots itself in the foot).  Must at least document some basic functional and high-level system requirements => should drive system test and evaluation.
+Data/model validation tools are needed, ie, ensuring the "correctness" of vector topologies, etc.
+
+Heard about an emphasis on testing, but saw very little in the way of documented requirements (sort of shoots itself in the foot).  Must at least document some basic functional and high-level system requirements => should drive system test and evaluation.
 
 Multiple languages are okay, especially bindings/wrappers for the (hopefully) CLI processing tools/libraries.
 
