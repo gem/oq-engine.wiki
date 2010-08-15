@@ -2,8 +2,9 @@ h1. Notes from the ongoing IT Review exercise
 
 The primary (IT) goal of GEM is to extend the scope, but not necessarily the state-of-the-art, of risk and hazard calculation, as related to earthquakes.
 
-[[JoshNotes]]
-[[QuantifiedUserbase]]
+h2. [[JoshNotes]]
+h2. [[QuantifiedUserbase]]
+h2. [[SocialMedia]]
 
 h3. Referenced Materials
 
