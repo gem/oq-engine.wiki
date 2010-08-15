@@ -23,3 +23,4 @@ h3. Referenced Materials
  * "XDB-IPG":http://infolab.stanford.edu/~maluf/papers/xdb_ipg_ggf03.pdf
  * "WebHooks":http://www.webhooks.org/
  * "PubSubHubbub":http://code.google.com/p/pubsubhubbub/
+ * "QuakeML":https://quake.ethz.ch/quakeml/Documents
