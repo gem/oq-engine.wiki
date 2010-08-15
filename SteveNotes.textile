@@ -1,4 +1,4 @@
-For specific thoughts on personal/group software processes and tools, see [[StaticCodeAnalysis]] and the areas of emphasis in [[AgileVsWaterfall]] (as well as the SlideShare thing).
+For specific thoughts on personal/group software processes and tools, see [[StaticCodeAnalysis]] and the areas of emphasis in [[AgileVsWaterfall]] (as well as the SlideShare thing).  Modern software engineering requires at least some kind of basic personal/team processes in order to be both successful and repeatable (see the Watts Humphrey reference on ).
 
 User stories or other clear definition of user requirements clearly needed, including involvement of real users (both technical and non-technical).
 
