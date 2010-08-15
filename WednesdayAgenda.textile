@@ -1,14 +1,16 @@
+h3. Breakout Session?
+ * GIS experts
+ * IT-sec
+
 h1. Overall Architecture Review
  * quick component review
  * review/add to open issues/questions
 
 h1. Scale
-
  * Estimates on user count, data size, concurrency and processing complexity
  * Sharding / 
 
 h1. GIS Thoughts
-
  * Breakout session with GIS experts
  * options for what and how to store
  * options for what and how to render (polygons vs points, raster data)
