@@ -175,7 +175,7 @@ h2. Data Exchange Formats:
 
 h2. Front end
 
-* Central issue: "JSR168/286-compliant frameworks (i.e. portlets)" vs "non-JSR168/286 framworks"
+* Central issue: "JSR168/286-compliant frameworks (i.e. portlets)" vs "non-JSR168/286 framworks", see also [[JanoNotes]] 
  * emphasize requirements, not implementation spec (eg. JSR168/286)
  * not as important to choose portlet versus non-portlet; instead requirements should dictate appropriate (and help identify inappropriate) tools and technologies
  * doesn't seem like the requirements for front-end are well understood
