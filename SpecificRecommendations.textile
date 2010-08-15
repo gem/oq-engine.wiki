@@ -52,10 +52,18 @@ h2. Licensing
  * Collect Contributor License Agreements (copyright assignment)
  * Use PPK to sign authoritative, GEM-certified data assets
 
+h2. Data Schema:
+
+ * Address the concerns from the scientific community regarding schema
+ * Abandon a monolithic database
+ * Consider schema-less to deal with churn
+
 h2. Data Exchange Formats:
 
  * Various appendix will include specific commentary around the data exchange formats
  * SHAML, QuakeML adoption, etc. need more prominent attention as specific IT efforts
+ * Define the minimum requirement, keep to the minimum
+ * Plan out extension of SHAML to cover risk and SEI
 
 Calculation Engine / HPC:
  * CUDA / GPU processing / MPI is all total overkill
