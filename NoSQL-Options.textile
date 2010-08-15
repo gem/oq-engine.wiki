@@ -1,13 +1,14 @@
+"CouchDB": http://couchdb.apache.org/
 
-CouchDB
+"MongoDB":http://www.mongodb.org/
 
-MongoDB
+ * Example of (crazy) people using it for GIS: http://www.paolocorti.net/2009/12/06/using-mongodb-to-store-geographic-data/
 
-Cassandra
+"Cassandra":http://cassandra.apache.org/
 
-Riak
+"Riak":https://wiki.basho.com/display/RIAK/Riak
 
-
+"":
 
 Is it feasible to have GEO NoSQL? 
 "Some folks say yes...":http://nosql.mypopescu.com/post/300199706/geo-nosql-couchdb-mongodb-tokyo-cabinet
