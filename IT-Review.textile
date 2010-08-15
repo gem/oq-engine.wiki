@@ -1,11 +1,16 @@
 h1. Notes from the ongoing IT Review exercise
 
-The primary (IT) goal of GEM is to extend the scope, but not necessarily the state-of-the-art, of risk and hazard calculation, as related to earthquakes.
+The primary (IT) goal of GEM is to extend the scope, but not necessarily the state-of-the-art, of risk and hazard calculation, as related to earthquakes. In order to achieve this, we expect our IT architecture to be:
+
+ * Open (Data, Source, Protocols, Standards, etc.)
+ * Pluggable (Modular, Loosely-Coupled)
+ * Dynamic (Fault-tolerant, Distributed, Constantly Updated)
 
 h2. 
  * [[JoshNotes]]
  * [[QuantifiedUserbase]]
  * [[SocialMedia]]
+ * [[OpenQuestions]]
 
 h3. Referenced Materials
 
