@@ -17,7 +17,7 @@ Caution that understanding requirements does not mean spending years writing req
 Session 5
 Selection of OpenSHA as
 Engine development 
-Not significant discussion on exchange format
+No significant discussion on exchange format
 -	Need binary represents for xml
 Prototype the connection between system and HPC
 Don’t build a cluster
@@ -35,7 +35,7 @@ Signed data products
 
 Session 7 and 8
 Does community agree on database model?
-Address concerns of scientists
+Address concerns of scientists regarding 
 Clear indications that team is using continuous integration 
 Definition of schema and objects should be more coordinated
 Minimize exchange standards
