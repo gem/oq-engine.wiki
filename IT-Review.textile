@@ -37,6 +37,7 @@ h3. Feedback
  * [[PhilNotes]]
  * [[SteveNotes]]
  * [[AndreasNotes]]
+ * [[Stu's Notes]]
 
 h3. Referenced Materials
 
