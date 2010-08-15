@@ -149,3 +149,13 @@ h2. Open Source Contribution
  * There will almost certainly be some contribution of adhoc tools for preparing, visualizing, translating and managing the various inputs and outputs of GEM.  Some should be "captured" by GEM, while others will exist in other homes (ie. GDAL/OGR) and should just be referenced as available resources.
 * Likely there will be scientists wishing to development experimental/local variations on the modelling code and configurations.  These cannot be upstreamed without great care (to avoid invalidating the global modelling code), but it would nice to be able to share these effectively. Use of a distributed source control system likeMercurial or git might be helpful in this regard. 
 * Some contributions will come as improvements to packages like GeoServer, and GDAL used by GEM. 
+
+AgileVsWaterfall
+
+This page has been started by Steve (who wants others to contribute) and is intended to capture some thoughts about agile methods vs. the more traditional "waterfall" model of software engineering, but focused on the context of the GEM requirements for both "openness" and scientific verification.  Although agile methods hold the promise of both rapid development and a way of handling evolving/unknown requirements, a more traditional approach to requirements engineering, including some form of verification and validation of the software, may lend itself better to the goals of V&V in the context of GEM.  The key from my point of view will be integrating a solid V&V effort with an appropriately "agile" project environment.
+
+Areas of emphasis that should always be included:
+
+* Frequent communication among relevant project members (up, down, and sideways).
+* Use of the proper tools to understand (and document) source code.  Someone else will struggle to figure it out at some point (and it may even be you).  See the [[StaticCodeAnalysis]] page for details.
+* Don't let anyone struggle alone; hold peer reviews, assign mentors and/or partners, and make sure your co-workers aren't stuck on something or waiting for something (and don't be afraid to throw away painful code and re-implement it to get it right).
