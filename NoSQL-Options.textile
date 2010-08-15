@@ -8,5 +8,7 @@
 
 "Riak":https://wiki.basho.com/display/RIAK/Riak
 
+"MonetDB":http://monetdb.cwi.nl/  has OpenGIS included. They are very willing to help. Jano can provide contacts,
+
 Is it feasible to have GEO NoSQL? 
 "Some folks say yes...":http://nosql.mypopescu.com/post/300199706/geo-nosql-couchdb-mongodb-tokyo-cabinet
