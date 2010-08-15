@@ -28,6 +28,8 @@ h3. Feedback
  * [[QuantifiedUserbase]]
  * [[DataSchema]]
  * [[SocialMedia]]
+ * [[StaticCodeAnalysis]]
+ * [[AgileVsWaterfall]]
  * [[OpenQuestions]]
  * [[JoshNotes]]
  * [[JanoNotes]]
