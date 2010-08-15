@@ -1,3 +1,5 @@
+For specific thoughts on personal/group software processes, see [[StaticCodeAnalysis]] and the areas of emphasis in [[AgileVsWaterfall]].
+
 User stories or other clear definition of user requirements clearly needed, including involvement of real users (both technical and non-technical).
 
 Think about design patterns and pre-existing solutions (but don't get carried away and implement every pattern under the sun).
