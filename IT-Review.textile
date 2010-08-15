@@ -16,7 +16,7 @@ h3. The OpenGEM project has been attacked in the following pieces:
  * Experimental UIs
  * MapServer Stack (consumed by Portlets, currently)
 
-h2. 
+h2. Our feedback, questions, and noted system details are below:
  * [[WednesdayAgenda]]
  * [[QuantifiedUserbase]]
  * [[DataSchema]]
