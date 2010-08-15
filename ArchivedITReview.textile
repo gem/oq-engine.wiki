@@ -77,3 +77,75 @@ h2. Developer Community
 After talking with some of the team members, it seems that most of them are not expecting to attract developers.
 
 One important thing to consider here is: setting up a FOSS style software development process is a win no matter what. And once this process is in place, accepting external contributions is not a burden, but a help.
+
+
+FrankNotes
+
+h2. Gridded Data Management.
+ * Keep gridded data products outside the database (ie. hazard maps, hazard curves).
+ * Keep gridded data products as managed raster files, with references by filename in the database.
+ * Support accessing gridded data products by WCS, including implementation of shaML support in one or both of GeoServer and MapServer, and clients like GDAL.  
+ * WCS "references" could be the primary means by which gridded data products are used from remote locations when copying is discouraged.
+
+h2. Processing Engine
+
+The existing risk processing engine does not seem to address some concerns I have:
+ * approaches to distributing the work over a cluster.  Try to avoid complexity, or deep ties into specific clustering technology.
+ * Look into an engine capability to split up large product calcuations into chunks (ie. great a global calculation into smaller tiles) 
+ * How to integrate existing processing algorithms (possibly like OpenSHA) that do not work at the same fine grained level as the processing engine.  For instance, some algorithms may not be easily broken down into stackable filters, and may not support the virtualized access to input data. 
+ * I think they need to have a distinct configuration file input format to drive the processing engine(s) so the processing engine is quite distinct from the web services.  The configuration file (referencing other input files) becomes the definition of a processing run.
+ * For local processing what they should distribute is the engine + modest tools to prepare the "run" configuration file.
+
+h2. Portal, Web Services
+
+Not my area of specialty, but I am doubtful about the use of SOAP/WSDL for the web services.  It is a heavy approach which is clumsy for clients.  I would contemplate a lighter weight ReST approach for the web services *instead* of the SOAP/WSDL approach.  
+
+Further, I would consider a portal development approach that is more organized around JavaScript client technology (as was done in the Pavia prototyping) built against the ReST API for web services rather than the Java Portlet approach.   
+
+I do think that an effort be made to avoid passing large objects (like whole hazard maps, complex logic trees, etc) between web services.  Instead identified large objects should be referenced, possibly from the database or from files on disk.
+
+h2. Data Formats
+
+ * Spend time defining, and documenting file formats to be used for import/export of data with the GEM system, including the formats used as input to the processing engine(s).  
+ * Utilize pixel interleaved GeoTIFF with specific metadata extensions (possibly parts of shaml in a tag) as a working, interchange and archive format for hazard curves and hazard maps.  Such a format is compact (binary), efficiently accessable, and already supported by many existing software packages.  I can assist. 
+ * Use of shaml as-is for  processing inputs seems ok.
+ * Try to avoid creating specific formats where a simple/specific profile of an existing format (like GML) would do (for faults, etc)
+ * Put some effort into identifying existing adhoc tools for preparing system inputs, and visualizing system output products.  
+ * Put some effort into developing additional adhoc tools for working with the data formats, possibly including development of GDAL/OGR drivers (for the C/C++ stack), and GeoTools format handlers (for the Java stack). 
+
+h2. Building Modelling
+
+Future work around capturing information on building characteristics globally was not discussed in any depth during the IT review, but I believe there needs to be some thought applied to how the information is stored, accessed, and managed. 
+
+ * Consider developing a simple GML profile for building models.
+ * Consider storing in a distinct building model database lest the volume of building models eventually collected eventually overwhelms the general purpose GEM database. 
+ * Consider offering WFS access for read and update to the building model database.
+
+h2. Strong Points
+
+ * For the most part the normalized database structure seems sensible (bulky data notwithstanding).
+ * The LDAP auth architecture with users/groups seems good.
+ * The development of shaML as a core working format for interchange, and data input/output from the calculation engine seems good.
+ * It looks like excellent work was done building on OpenSHA. 
+
+h2. Auxiliary Points
+ 
+ * LGPL is an ok license for the developed code, though a non-reciprocal license (like BSD, MIT, etc) would allow folks like insurance companies to make proprietary improvements to the modelling code without an obligation to release them. 
+ *  SVN is adequate for source control, though a distributed VCS like Git has some minor advantages.
+ * I don't see any compelling reason to move development from Java to Python with the possible exception of adopting a technology like Django.  In any event, having the processing engine in Java is fine.
+
+h2. MapServer vs. GeoServer
+
+ * Both are ok, so it would likely be best to let the team pick whichever seems like the best fit. 
+ * Be prepared to invest some effort back in support for GEM oriented file formats for whichever server technology is selected.
+ * Note that GeoServer is well suited to web based feature update vis WFS-T and a client like OpenLayers. MapServer does *not* support WFS-T (update via WFS).
+ * It is possible it will make sense to deploy both GeoServer and MapServer for particular purposes.  
+ * Ensure that service deployment is based off the product definition within the GEM DB, not having to dump all the data to disk in duplicated forms.  For instance, via some appropriate wrappers it should be possible to access any hazard map in the GEM DB without having to constantly dump the GEM DB map list out to some particular file format (MapServer .map, or GeoServer configuration file).  In MapServer this would normally be accomplished with dynamic map technology using MapServer to lookup details in the GEM DB.  Some similar mechanism no doubt exists for GeoServer. 
+
+h2. Open Source Contribution
+
+ * It is unlikely that there will be a great deal of outside contribution to the core DB and webservices of OpenGEM.
+ * There might be some contribution of portlets for the web site.
+ * There will almost certainly be some contribution of adhoc tools for preparing, visualizing, translating and managing the various inputs and outputs of GEM.  Some should be "captured" by GEM, while others will exist in other homes (ie. GDAL/OGR) and should just be referenced as available resources.
+* Likely there will be scientists wishing to development experimental/local variations on the modelling code and configurations.  These cannot be upstreamed without great care (to avoid invalidating the global modelling code), but it would nice to be able to share these effectively. Use of a distributed source control system likeMercurial or git might be helpful in this regard. 
+* Some contributions will come as improvements to packages like GeoServer, and GDAL used by GEM. 
