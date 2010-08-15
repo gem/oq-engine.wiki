@@ -20,4 +20,4 @@ Software engineering tools at tigris.org
 Other
 * Source Navigator - Source Navigator is a cross-platform software development and code analysis tool with multi-language and multiple toolchain support.
 
-A short presentation is available on SlideShare - http://www.slideshare.net/slarnold/open-source-tools-and-the-software-engineering-process
+A short presentation on this topic is also available on "SlideShare":http://www.slideshare.net/slarnold/open-source-tools-and-the-software-engineering-process
