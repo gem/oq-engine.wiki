@@ -190,3 +190,15 @@ h2. Concerns
 h3. References
 
  * "LTree Module":http://www.sai.msu.su/~megera/postgres/gist/ltree/
+
+
+HeinerNotes
+
+- My comments on HPC (and regarding benchmarking, reproducibility)  are well incorporated in the general review.
+
+Some general comments  (not directly IT related)
+
+- make sure that the portals offer specific applications for students (or even make specific reference to tutorials for students) this may help developing a generation of young Earth scientists who know the project/structures from the begining and can actas multipliers
+
+- GEM is extremely ambitious as is with the specific goals set in connection with attenuation relations  etc.  In my view real progress  in preparing  societies  for impending earthquakes will come more and more from  time-dependent hazard analysis in all it s various forms (fault interaction, remote triggering, stress transfer, superswarms). I can not give specific recommendations on how to incorporate this somehow, but maybe GEM can over the years also develop in this direction. Some of the things I was wondering about during the meeting are now addressed in a paper just publishedi n SRL:
+Opinion: Operational Earthquake Forecasting: Some Thoughts on Why and How <http://www.seismosoc.org/publications/SRL/SRL_81/srl_81-4_op.html>(Thomas H. Jordan and Lucile M. Jones)
