@@ -6,7 +6,7 @@ Think about design patterns and pre-existing solutions (but don't get carried aw
 
 Apply static code analysis tools (eg, FindBugs and PMD for Java code) to your development and V&V processes (regardless of the chosen methodology) and address the important issues before you move on (including justification for *not* fixing something).  This can be done in various ways, e.g., by each developer and peer reviewer as they work, automated to run on each check-in of new code, or incorporated as part of the test & evaluation piece (or all of the above).
 
-Use a proper license for code, data, and other artifacts, optimally one that supports the vision of open and transparent (and one that can enforce these things).
+Use a proper license for code, data, and other artifacts, optimally one that supports the vision of open and transparent (preferably one that can enforce these things, but the specific license "philosophy" should at least be compatible with the stated GEM philosophy).
 
 Data/model validation tools are needed, ie, ensuring the "correctness" of vector topologies, etc.
 
