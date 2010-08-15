@@ -206,6 +206,9 @@ Trying to do something great, haven't collapsed under their own ambitions.
 Hazard side really came together (around openSHA) with very little IT support. (Made good use of OpenSHA external team).
 Willing to expose themselves for criticism (very atypical). 
 What they did accomplish (SHAML spec, etc) is very impressive.
+Produced the global hazard map.
+Doing int'l distributed software dev.
+GC and RP organization seems well defined.
 
 JOSH:
  Don't make arch spec part of vision statement,.
