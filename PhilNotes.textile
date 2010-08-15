@@ -1,53 +1,44 @@
-Summary of IT Review Session by Session Discussion
+Recommendation for GEM IT Development (July 2010)
 
-Session 1
- There was an early discussion of crowd sourcing, and the significance of the GEM work. But the review did not return to this topic of hazard and risk and how GEM can help with this during later discussion.
+I believe GEM wants GEM IT do SHA and risk calculations on a global scale so the following recommendations emphasize what I believe will help GEM IT do these types of rigorous scientific and engineering calculations.
 
-Session 3
- Not enough reference to outcome of Canberra meeting including recommendation that we focus on users that can verify and validate calculations done by system.
+I recommend that GEM IT specialize in using existing scientific SHA and engineering risk codes and in integrating those codes so that they work together. I believe it is the responsibility of GEM IT to show that GEM software can perform scientifically defensible calculations. I believe GEM IT has to lead the way within GEM on scientific rigor in computing.
 
-Session 4
-Find a person that will use the system and get them to write the use case
-Prioritization of users was weak.
-Example use case discussed in Canberra was scenario earthquake estimate losses in ddd for event
-Concept of actors may add confusion. Actors seemed to include both end-users, decision makers, and funding organizations. Actors were not reference later in the presentations.
-Possibly develop use case for each type of actor
-Caution that understanding requirements does not mean spending years writing requirement documents
+From the GEM IT review meeting, it looks to me like GEM has assembled a team with the skills needed to run rigorous scientific calculations. You have scientists, engineers, and software people. They key now is to get the three groups (SHA, risk, and IT) to work on a real science calculation. GEM IT must show that its software and hardware and data sets can produce research results in both SHA and risk.
 
-Session 5
-Selection of OpenSHA as
-Engine development 
-No significant discussion on exchange format
--	Need binary represents for xml
-Prototype the connection between system and HPC
-Don’t build a cluster
-Closely evaluate use of cloud and grid computing
-Continue to have IT reviews – spike reviews, smaller more focused reviews, such as HPC, GIS, or dbms
-Centralize and simplify code repositories and use 
-Mention of semantic wiki but no follow-up
-Naming component practices simplified and standardized
-Introduce community elements now, including blogging, periodic sprints, participating in other peoples projects – 
+I think GEM IT should specialize in calculating scientifically valid results with complex scientific and engineering software. The GEM IT group should put the GEM science codes under test, with reference inputs, automated test suite execution, and reference results for each science code. I would not make open-source, or social networking, or portlet development, or xml standards become the main expertise of GEM IT. These are all worthwhile activities, however, these may be what external groups can contribute, or activities that your group focuses on after you have completed significant calculations with the system.
 
-Session 6
-CC0 content
-Lgpl for software
-Signed data products
+Establishing a core IT team competency running scientific codes can be difficult for many reasons. Science code is often legacy code written in Fortran often integrated with other codes through awk and sed scripts. Many developers want to work on the newest technologies, and scientific codes are rarely based on newest technologies. Scientific codes written by earth science grad students are often difficult for software engineers to understand, run, and modify. Software developers often would rather write their own software than run someone else. Scientific codes tend to quickly become unusable, often due to lack of support and documentation, unless they are instrumented with a re-usable set of test problems and reference results that form acceptance, or regression, tests for the codes.
+GEM science and engineering groups should define baseline or reference SHA and risk calculations that can be started immediately and can be done at publication quality. This could be the Global Seismic Hazard Map you have shown. The baseline research calculation you select should produce a data product that has multi-year value.
 
-Session 7 and 8
-Does community agree on database model?
-Address concerns of scientists regarding 
-Clear indications that team is using continuous integration 
-Definition of schema and objects should be more coordinated
-Minimize exchange standards
-Demonstrate scale of exchange standards prior to adoption
-Consider a binary form of exchange formats
+Once you have selected the target calculation, and the SHA and risk groups have defined what calculations and data processing needs to be done, then you should let the GEM IT group figure out how to do the calculations. I recommend minimizing the number of scientific codes used and minimizing the modifications made to the codes.  It is the responsibility of GEM IT to figure out what codes need to be re-written, what new data stores and formats must be introduced, to perform the reference calculation.  GEM IT must show their engineering judgment designing the reference calculation for correctness, repeatability, and for minimum time to solution. GEM science and engineering groups are expected to defend the calculation in public so they must be closely involved and must have final approval on calculation results.
 
-Session 9
-Prototype shows advantages of capability spike in simplest way, get feedback. Then formalize capabilities of value
-On hiring – consider UI designer early will draw users and encourage
-On standalone – create standalone applications such as hazard and risk calculators, not dependent on gem web services. Consider CLI
+For this first research, let your GEM IT people in close consultation with the GEM science people, do the calculations the most efficient way they can. You should drop all the web services, and portal, xml, interoperability, and outreach IT requirements for this first baseline calculation. To be clear, I am saying this reference GEM calculation may be run from a command line not through a portal or a web service. 
 
-Session 10
-Contributor tools – consider global component users could be first users. Their users stories should be first use case.
-Defer distributed database issues for at least a year
-Should use open-source tools that are proposed for larger opengem community.
+On this first reference calculation, two things should be required from the GEM IT group: 1) they need to automate the calculation, and 2) they need to show the calculation is repeatable.
+
+Once the GEM groups all agree the calculation is done, return to the portal, and web services, and ask your IT group to deliver the research data products from this reference calculation through your portal, or through web services, in xml format. GEM IT can use, or add to their current design, based on actual research data.
+
+I believe that a focus on automating large-scale SHA and risk calculations will generate some GEM IT design changes. In the following sections, I outline some more technical comments on technology that I think will be needed for GEM IT.
+
+It is my view that the key to large science calculation is scripting, or automating, long series of calculations. What GEM IT should construct is a system that can call a series of separate scientific codes, one after another, until you get a final research result. By automating calculations, it is possible to achieve the reliable repeatability of complex calculations. 
+
+I believe the GEM idea of a computational engine is to run significant SHA and risk calculations. If this is true, then I believe GEM IT should refine your computational engine ideas. First, the computation engine concept of listeners should be replaced with the concept of scientific workflows. Second, the computational engine concepts of event loops and threads should be replaced with an interface to a job scheduler like Condor, PBS, or Maui. 
+
+Scientific workflows are sets of software programs that have data dependencies. This technology enables you to script multi-stage calculations that run separate scientific programs one after another.
+
+Programs, scripts, and users on the command line should be able to submit program, or workflows, to a GEM job scheduler, and check on the status of their jobs. If you base the computational engine on a job scheduler, you can use this design with any scale computational resources, from local servers, to cloud computing environments, to remote supercomputers. This approach does have an impact on your scientific software development. The GEM IT group will need to focus on getting your key scientific codes to run in a form that can be submitted to a job scheduler, and run on a shared computer and disk system. 
+
+I recommend a principle of pushing web service interfaces out of your core calculations and minimizing both your web services interfaces and the number of xml formats used. Define research calculations that require multiple scientific codes. Let your science groups and IT groups get these scientific calculations running through scripts and from the command line as scientific workflows. Let the scientific programs do their calculations with minimal modification and let them output their results in their preferred format. Write file format converter programs if needed.
+
+Preparing the GEM system to run these large research calculations will force changes onto the current GEM software architecture. I believe the GEM IT team is strong enough to make any necessary changes needed to support these calculations. Once you have the calculation going, if needed, you could implement web services to invoke the calculation and to retrieve a research result, in which case the only XML formats needed define a calculation and deliver a final data product. Portal development should focus on providing user easy access to the data products from this GEM calculation. 
+
+I believe that scientific open source software development always involves distribution of both source code and data. Contributions to GEM should always provide both code and data. Data contributions should provide code to extract example data sets, or implement example queries. Code contributions should provide reference input data and expected results data sets.
+
+GEM scientists and GEM IT group can model your calculations conceptually as a series of programs that use file-based inputs and produce file-based outputs. Using this model, your groups can quickly model complex calculations. Then workflows can be built to automate the running of extended calculations. Script these up and get them to work on the systems.
+
+I am convinced that the current impulse to integrate codes through web services will prove much too slow to start. I recommend learning to run the key scientific codes with minimum modifications and exchanging data between programs using existing output formats and format converter programs where necessary.
+
+The computational engine interface should be modeled as submitting a job to a job scheduler. Job schedulers provide users with standard commands to run a job, to cancel a job, to check on status of a job.
+
+I have limited advice for GEM on open-source licenses, portlets, xml web services, and social network sites except don’t focus the GEM IT development efforts on these things. These issues will become important later in GEM system development. After GEM IT is producing significant scientific results, you can return to development of these items. I believe interoperability and data access capabilities have value only after the GEM IT systems is producing rigorous and useful SHA and risk results.
