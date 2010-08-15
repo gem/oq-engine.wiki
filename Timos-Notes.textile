@@ -1,0 +1,32 @@
+Some personal comments concerning the GEM IT REVIEW by
+Timo Multamäki (timo.multamaki@eigenor.com)
++358 40 5479523
+
+First of all, it was positive, constructive and from my view point, needed, meeting. I also believe
+that it had results. 
+
+Comments below are not prioritized and some concern smaller nuances, where as some are concerning larger concepts. Bare with me :)
+
+1.) Quantifiable and prioritized high level specifications are entirely missing. Its very hard to say whether a project is successful or not, when you don't know which of the features are mandatory and which are just wishful thinking. These specifications should not go deep in to the technology, but be more on feature level. This document should not be very long, either, probably 1-2 pages with something like 10-20 points, which are further explained in other documents. This is the document that board and management should understand what the project is actually doing and which are its task priorities. 
+
+Don't make all priorities to be 'high' or 'mandatory'. Be realistic. There must be differences between features, some are certainly more important than the others.
+
+2.) Social networking aspects are not defined. It was stated as 'important goal',
+but pretty much nothing points to that direction, currently.
+   - Requirements: What are the actual needs of GEM for social networking? Why?  What kind of goals can be achieved by social networking? Once the goals are identified, it is within possibilities to find what is needed to achieve these goals. Make the goals quantifiable.
+   - Priority: These social networking features need also prioritization, not only between each other, but between all features.
+
+3.) Much of the IT work seems to be redundant from other projects. Search similar projects. Utilize all existing projects. Don't re-invent the wheel.
+
+4.) Computational engine development? There was very little about that and very likely its among the computationally heaviest tasks. Define API for engine development. Engines are certainly something that only very small minory are doing, but would benefit large part of the community, if the development actually takes place. Fact is that, if the system is too complex to use, it will not happen. Make sure, that you, internally, use the same API that you force the community to use. 
+
+5.) Purchase hardware as late as possible. Spending money for HW when user base is zero doesn't make sense.  Current needs can be met with very modest computer power.
+
+6.) Using a single user interface (portal) as it more complex, cumbersome, often cluttered solution. First develop an open API for all kinds of user interfaces. Allow everyone to build an interface which they like. Make the 'portal' as demonstration UI that is easy to reach and can be extended by varying user groups to their liking. 
+
+This allows command line support and makes the further development much more flexible.
+
+7.) Security aspects. Some (most likely national institutes) will eventually see especially the building inventories and structural datas as a possible threat. There is not that much that you can help that with the exception of being aware and writing some sort of non-liability clause (eg. that GEM is not responsible of the end products that end-users are doing with the data derived from GEM systems).
+
+8.) Privacy issues. Just like google streetview run in to troubles, so can GEM as well in countries where privacy issues are high on the list (Northern Europe, at very least). These concerns have primarily effect in structure catalogue, which seems to be causing more trouble than it likely is worth. I'd recommend, especially in the beginning to develop the building models based on city block level information, where each separate house is not modeled. I would consider getting even such information with a city block granularity an unlikely case. This underlines the need for realistic default 'a priori' information of varying structures. It should be at very least defined in basis of country and building type (block house, small houses, shops, industrial complexes). Making these building types wide enough, it is possible to just draw varying building type areas and thus allocate the default values
+to areas. In many areas this data is already available on this level, as flood models are using similar information.
