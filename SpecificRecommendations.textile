@@ -179,9 +179,9 @@ h2. Front end
  * emphasize requirements, not implementation spec (eg. JSR168/286)
  * not as important to choose portlet versus non-portlet; instead requirements should dictate appropriate (and help identify inappropriate) tools and technologies
  * doesn't seem like the requirements for front-end are well understood
- * Disagreement: majority felt portlets are not the right technology, but there were dissenters. 
+ * Disagreement: majority felt portlets are not the right technology, but there were dissenters. See [[JanoNotes]] for more on JSR and portlets.
  * make use of tools to build portlets, do not manually develop everything, this is too expensive and too expensive to maintain in the future
- * The rapid prototyping effort (in javascript, python, or other high productivity languages) seemed valuable to explore potential features for implementation:
+ * The rapid prototyping effort (in javascript, python, or other high productivity languages) seemed valuable to explore potential features for implementation. In the context of JSR development, tools such as "Rapid":http://research.nesc.ac.uk/rapid will speed up prototyping to days rather than weeks or months.
 * Front-end capabilities should be analyzed from two directions 
   ** bottom-up analysis: portal should expose key functionalities of the system
   ** top down: UI mockups need to be done which identify desired user-facing capabilities; those are likely to highlight additional technical functionalities which need to be added to the spec. e.g. user sharing of content, ability to edit/fork models, etc. 
