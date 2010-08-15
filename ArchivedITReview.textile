@@ -388,3 +388,29 @@ h3. Referenced Architectures
 h3. Existing Hardware
 
  * Four - Sun Fire X4600
+
+
+LinusNotes
+
+It is quite clear that a lot of good work has been done, even in the stated absence of requirements.  My over-arching comment is that there needs to be a clear, consistent, and shared vision of the fundamental purpose, and its supporting requirements and use cases, of the GEM project.
+
+It is good to see management buy-in to the notion of a true prototype development, although perhaps it was a bit heavy-weight for a true prototype. The willingness to throw it away is commendable, although you should not necessarily throw it all away just because.  Take what works, and be willing to throw what has proved unworkable.
+
+There was considerable discussion among the reviewers about the technology choice for the web interface, and very little on the underlying core systems. This was unfortunate, as this core is a vitally important component.  If the core abilities to provide hazard and risk calculations and to include as appropriate the regional component contributions are not adequately met, the project will not be a success, and no amount of User Interface dressing will conceal that.
+
+It appears that there could be fairly divergent requirements and UI needs for the different categories of users.  It may be that different user classes will need their own largely distinct interfaces.  Whether this can be achieved within a single UI architecture and technology choice is something to bear in mind.  This does, however, increase the importance of a well designed core and API.
+ 
+It is an intriguing idea to enable and capture discussion and input from expert users, but I think that the notion that you will gather significant and reliable information from the average public is flawed.  That comment is perhaps outside the scope of IT review, but I would encourage you not to make technology decisions driven by that particular target.
+
+It was not clear to me how the regional components will interact with the GEM site / application suite.  Are they to provide their own models? their own databases? web interfaces to their local implementations ?  Are their data and/or model services or outputs to be integrated into the main GEM process chain?  Is this to be an architecture of pluggable models and remote databases? This is very different from the capture of user comments and contributions.
+
+There appears to be a lack of explicit requirements and use cases, at least as expressed in the presentations and discussions.  You must understand your requirements as best you can, and the prioritize them to manage the incremental development of the system.  The user needs, requirements, and use cases – derived from actual users and not speculated by the GEM team – should drive the technology and design decisions.  It seems the biggest issues relate to the lack of a uniform, clearly understood and communicated – and shared – vision of the GEM project interface requirements and use cases.
+
+Along the same lines, it is important to understand your scalability requirements.  Is there a real need for HPC, and if so, in what form?
+However, that being said, it is also import to not spend ages developing these requirements, especially if that occurs in a vacuum devoid of user feedback.  And it is very hard to get reliable user feedback without examples to discuss.  Thus the agile/iterative development approach of quick development cycles and mandatory user feedback.
+
+Although I cannot gauge what level of user contributors there would be to GEM as an open-source project, as was mentioned in the meeting even without such a significant contributing user base there are advantages to managing the project in a FOSS manner, particularly in light of the distributed development environment.  I also think, if you do have a larger number of contributors, it will require greater diligence in vetting/verifying the software.
+
+There are certainly use cases that would be well served by semi-interactive, user-based contributions such as discussion threads and comments, and similar sorts of things, I don’t believe that any of the proposed users are going to have a need for a full-blown “social site.”  The true need for such social elements must be clearly understood and real before you embark down the path of developing a site based on social networking components.  It is true there are a lot of available components, and as demonstrated, it is possible to quickly put together something that looks flashy and appealing.  But will it serve the core user base?
+
+This may have been covered in the database schema that was presented, I’m not sure, but I would like to emphasize the need, particularly for GEM, to reliably and definitively track the provenance metadata for all generated products and artifacts.  If you intend to provide “officially sanctioned” GEM products, I think it would be prudent to also consider watermarking and other sorts of authentication and validation techniques. 
