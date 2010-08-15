@@ -185,7 +185,7 @@ h2. Front end
 * Front-end capabilities should be analyzed from two directions 
   ** bottom-up analysis: portal should expose key functionalities of the system
   ** top down: UI mockups need to be done which identify desired user-facing capabilities; those are likely to highlight additional technical functionalities which need to be added to the spec. e.g. user sharing of content, ability to edit/fork models, etc. 
-  * Understanding the front-emnd
+  * Understanding the front-end
 
 h2. Calculation Engine / distributed computing:
 
@@ -228,3 +228,10 @@ h2. Single Sign On (SSO)
  * Most felt the existing SSO model was not quite right - too tightly coupled to portlets, did not adequately protect data sources.
  * Adopt an existing standard mechanism, don't reinvent the wheel
  * (Specific recommendations in appendix, many favor SAML/Shibboleth)
+
+h2. Resources
+
+h3. Agile tools/
+ * pivotal tracker http://www.pivotaltracker.com/
+ * language for user stories: Gherkin http://wiki.github.com/aslakhellesoy/cucumber/gherkin
+ * collaborative document editing: etherpad http://etherpad.com/
