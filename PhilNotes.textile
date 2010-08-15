@@ -1,3 +1,5 @@
+Summary of discussion items
+
 Session 1
  There was an early discussion of crowd sourcing, and the significance of the GEM work. But the review did not return to this topic of hazard and risk and how GEM can help with this during later discussion.
 
@@ -8,9 +10,9 @@ Session 4
 Find a person that will use the system and get them to write the use case
 Prioritization of users was weak.
 Example use case discussed in Canberra was scenario earthquake estimate losses in ddd for event
-Concept of actors may add confusions. Actors were not reference later in the presentations
-Possibly develop use case for actors
-Caution that understanding requirements does not mean spending years
+Concept of actors may add confusion. Actors seemed to include both end-users, decision makers, and funding organizations. Actors were not reference later in the presentations.
+Possibly develop use case for each type of actor
+Caution that understanding requirements does not mean spending years writing 
 
 Session 5
 Selection of OpenSHA as
