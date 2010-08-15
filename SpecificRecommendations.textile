@@ -235,3 +235,5 @@ h3. Agile tools/links
  * pivotal tracker http://www.pivotaltracker.com/
  * language for user stories: Gherkin http://wiki.github.com/aslakhellesoy/cucumber/gherkin
  * collaborative document editing: etherpad http://etherpad.com/
+ * TDD (Test Driven Development) http://en.wikipedia.org/wiki/Test-driven_development
+ * BDD (Behaviour Driven Development) http://blog.dannorth.net/introducing-bdd/
