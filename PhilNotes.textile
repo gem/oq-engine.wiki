@@ -1,8 +1,8 @@
 Session 1
-Crowd sourcing but no return to hazard
+ There was an early discussion of crowd sourcing, and the significance of the GEM work. But the review did not return to this topic of hazard and risk and how GEM can help with this during later.
 
 Session 3
-Not enough reference to outcome of Canberra meeting including recommendation that we focus on users of 
+ Not enough reference to outcome of Canberra meeting including recommendation that we focus on users of 
 
 Session 4
 Find a person that will use the system and get them to write the use case
