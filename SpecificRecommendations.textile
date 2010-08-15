@@ -11,6 +11,11 @@ Team management:
  * force good FOSS practices
  * code review (arch, code, spec)
 
+One Team:
+ * One set of tools
+ * Simplify (use the ones you set up)
+ * One repo, one document store
+
 h2. Testing
 
 We recommend that a strong emphasis be placed on testing during subsequent development. This includes load testing (to identify potential scalability issues), regression testing (to achieve verification of scientific validity), and user testing (which will involve getting rapidly-developed prototypes in the hands of real users and collecting detailed feedback.)
