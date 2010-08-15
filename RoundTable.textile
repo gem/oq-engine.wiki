@@ -1,0 +1,47 @@
+One-two minutes overview / summary:
+
+Frank:
+
+ * Creative Data Management
+  - Raster Formats
+ - WCS Mechanism (for remote / gridded data sets)
+
+ * Processing Engine (3500 lines)
+  - Doesn't distribute
+  - Doesn't parallelize
+ - Not easy to integrate other code (from other sources)
+
+ * DB schema seems fine
+ * LDAP seems fine
+
+ * SHAML 
+
+Shoab:
+
+ * Scalability issue is forefront
+ * Modelling output maybe shouldn't go into RDBMS
+ * Run some trials and tests on scalability (does it stand up): Spend a month running models into DB, see if it dies
+  - Possibly test NoSQL / Schema
+
+Linus:
+
+ * Think about:
+  * Will RP be tightly coupled? E.g. unique content, unique modules.
+  * To what degree will the system be available for modification by outside partners
+  - Pull in data from this into other systems, vice versa
+ * Granularity issues
+ * Don't go overboard, have every DB write go through a service call
+
+ * Consider different user use cases, should they have different interfaces:
+  - General Pub one
+  - Scientist one (close interaction with model), Insurance
+ (Pick tech after)
+
+Alessandro:
+
+ * Does the WS layer get opened to other users?
+ * If no, consider single-tier stack. Conversely, they don't want to throw away what they have (feeling), 
+ so consider what the learning curve is, how much of what they have is worth preserving? 
+ * Divide the backend and frontend in discussion
+ * Perhaps new python frontend, leave WS Java backend 
+ * Sustainability approach
