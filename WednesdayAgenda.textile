@@ -3,6 +3,10 @@ h1. Scale
  * Estimates on user count, data size, concurrency and processing complexity
  * Sharding / 
 
+h1. GIS Thoughts
+
+ * Breakout session with GIS experts
+
 h1. IT Security Concerns
 
 h1. Holy Wars
