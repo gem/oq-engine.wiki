@@ -1,0 +1,65 @@
+AlessandroNotes
+
+Great Experience, IHMO it was about the time to have such a cross domain/religion/philosophy meeting related to the IT developments within the seismological community, with the support of an extremely updated group of experts with different backgrounds and experience. Hence, first of all, thanks to the GEM group that made it happen!
+
+
+h2. The Requirements
+
+It seems that one of the topics where the reviewers reached a general consensus is the need for the accomplishment of an important target: The Definition of  Use Cases and Functional Requirements. And this point is crucial.
+
+Accordingly on my personal experience as a software developer on big projects having as a customer a scientific community, quite often we are requested to have the role of the user, the coder, the designer, the architect, the tester, and last but not the least, the sales manager.
+We have to realize whether there`s a need or a problem, solve it and then sell either the problem or the solution :-). 
+
+There`s an interesting article talking about scientific portals or VREs (Virtual Research Enviroment) which says:
+
+<i>
+"The development and presentation of a VRE must be embedded and owned by the communities served and cannot realistically be developed for the research communities by others in isolation. Since the intention is to improve the research process and not simply to pilot technologies for their own sake, the research must drive the requirements”
+
+“A VRE which stands isolated from existing infrastructure and the research way of life will not be a research environment but probably only another underused Web portal”
+
+</i>
+
+Michael Fraser Co-ordinator, Research Technologies Service, University of Oxford
+"http://www.ariadne.ac.uk/issue44/fraser/":http://www.ariadne.ac.uk/issue44/fraser/
+
+The approach of GEM should consider to involve as much as possible the users community in the process of defining the requirements. This will help the developers on focusing on the right solution adopting the technique that more fits their needs and their skills. Moreover in the light of the extremely useful tips and guidelines proposed by the reviewers, those skills that are currently lacking can be quickly improved whether an accurate analysis of the problem and the understanding of the available technologies motivates a change of direction.
+
+h2. GEM1
+
+The design of the GEM1 project depicts an extreme modularization and independence of each piece of the architecture, from the database design to the service and presentation layer. A database expert might not be as good on front end or UI development, so "sometimes" the decoupling is a good thing. This obviously required the ability to gain a deep knowledge on a wide and sometimes complex stack of technologies, standards and formats.. the question is, does this lead to the over-engineering of the project? Is over-engineering always bad? IMHO, the lack of clear requirements leads to over-engineered software. 
+
+In general, for all the Java developments I`d suggest to consider the adoption of the <b>Spring framework</b> which helps in keeping the code clean, modular, testable and lightweight thanks to massive adoption of the IOC and singleton patterns. It provides the glue to integrate several small components in a bigger architecture, keeping the small things.. small and testable. unit testing with spring and the available IDEs works just great.
+
+h2. The webservice approach
+
+Given the Use Cases, there`s the need to understand which of them has to be implemented as a webservice (in its general definition of a programming API available on the web) and which on the other hand doesn`t need to be a webservice. 
+For instance, talking about a browser based product, most of the user interaction could be implemented through a normal MVC pattern where the front end is "directly" connected with the database, better saying to the objects stored in it. Would it be possible and worthwhile to model every use cases as an aggregation of REST webservices? Probably if you start a project from the scratch that`s the way to go..
+
+Some different considerations have to be done in respect of asynchronous call to processing facilities. It`s advisable to use a queue based system where the fire and forget approach is given by definition and the queue can retry a number of times if the delivery fails, submitting a certain number of job in parallel or in a chain. A webservice communication over HTTP implies that the requester needs a response back., Do you want to model such a protocol from the scratch? Is there anything already available?
+A combination of the two might require to get into a better understanding of the <b>WPS OGC</b> specs. This link provides some interesting thoughts 
+"http://www.cadmaps.com/gisblog/?p=28":http://www.cadmaps.com/gisblog/?p=28.
+
+
+h2. To Portal or Not To Portal
+
+JSR portlets are complex stuff if you don`t rely on the proper framework, but the general concepts  behind a JSR portal, such as personalization, component-based development and the reuse of tools are spreading among several web frameworks implemented also with other technologies, which is worthwhile to investigate better. 
+On the other hand, several successful projects and teams in e-science adopt the JSR-168 solution, suggesting that this approach might enable a better integration of external expertise on scientific portal development.
+
+Portals provide the ability to aggregate access to applications. In many development environment or collaboration, these applications are owned and maintained by disparate groups where the coordination of release schedules can be difficult or impossible. In such a scenario, WSRP provides the advantage of allowing a portlet or group of portlets to be released independently of the main portal application. This, together with the opportunity of cross domain collaborations, was a fundamental feature within the NERIES project.
+OpenSource project like Jetspeed provides a very lightweight stack, while Liferay is moving towards a cross platform solution which is extremely interesting, besides many new social features provided on the shelf.
+
+If the mentioned motivations are not an issue in GEM, probably considering a framework such as <b>GeoNode</b>, where many interactive features related to a collaborative manipulation of GIS products are implemented out of the box, could be helpful, also in terms of future collaboration and contributions to the Risk Assessment web development community. 
+I`d suggest though to wait for a stable release rather than rely to the existing Beta. 
+
+h2. Interoperable Metadata
+
+To what extent some data product should made publicly available on the web, and in which format?
+Investigating on proper metadata and publication philosophies such as LinkedData  "http://linkeddata.org/":http://linkeddata.org/ might lead to a cross domain interoperability and discovery of public data products.
+This is also related to some concerns expressed by Fabian during the QuakeML talk. 
+
+h2. Being Social within and beyond GEM
+
+Datasets, data-products, discussions, GEM portal activities. Might be useful to push all these meaningful information outside the fences of the GEM infrastructure, in order to achieve ease of access to interesting results and wider visibility among the domain field community and beyond. 
+
+For this purpose consider beside the  implementation of a professional network within the GEM portal, the adoption of well established web2.0 platforms and tools widely used by millions of users, such as iGoogle and Twitter.
+
