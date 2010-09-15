@@ -2,11 +2,11 @@ Welcome to the opengem wiki!
 
 If you're a developer, your tasks are here: "http://www.pivotaltracker.com/projects/100870":http://www.pivotaltracker.com/projects/100870
 
-The code review tool is here: "http://gemreview.appspot.com/":http://gemreview.appspot.com/1
+The code review tool is here: "http://gemreview.appspot.com/1/show":http://gemreview.appspot.com/1/show
 
-Our continuous integration environment is here: "http://opengem.globalquakemodel.org/":http://opengem.globalquakemodel.org/
+Our continuous integration environment (will be) here: "http://opengem.globalquakemodel.org":http://opengem.globalquakemodel.org
 
-And the sections of our system architecture is here: [[BluePrints]]
+And the proposed system architecture is here: [[SystemArchitecture]]
 
 
 !http://www.globalquakemodel.org/system/files/images/Implementation_June2010-web-72.jpg!
