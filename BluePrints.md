@@ -3,7 +3,6 @@
 -----------------------------------------------------------------
 
 
-Overall [[SystemArchitecture]]
-Proposed [[DataFormat]] data exchange formats
-
-[[OpenGEM-1.0-Hazard-PSHA_Support]]
+* Overall [[SystemArchitecture]]
+* Proposed [[DataFormat]] data exchange formats
+* [[OpenGEM-1.0-Hazard-PSHA_Support]]
