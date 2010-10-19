@@ -8,6 +8,7 @@ The Hazard component will need to support PSHA Input models incorporating logic 
     * There exists uncertainties in the earthquake rupture forecast definition.
 
 * Design
+
 The Hazard Engine Component is implemented in a modular fashion, and therefore PSHA support should be implemented as a sub-module in the application. It will need to make use of X schema, and will produce stochastic event sets and spatially correlated ground motion fields.
 
 * User stories:
@@ -15,4 +16,5 @@ The Hazard Engine Component is implemented in a modular fashion, and therefore P
     * Some user needs spatially correlated ground motion field results for X.
 
 * Implementation
+
 The PSHA module will be implemented as a WSGI middleware with various rupture forecast models as middleware chains hanging off the execution path. 
