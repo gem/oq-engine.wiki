@@ -1,4 +1,4 @@
-The Risk input encompasses four sub sets: set of ground motion fields (GMF), probability mass functions, discrete vulnerability functions and exposure portfolios. 
+The Risk input encompasses four sub sets: set of ground motion fields (GMF), ground motion probability mass functions, discrete vulnerability functions and exposure portfolios. 
 
 [[Notes | http://opengem.plansthis.com/9]] 
 
