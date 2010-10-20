@@ -1,6 +1,6 @@
 The Spatially Correlated Ground Motion Fields (GMF) will be used to take into account the uncertainties in the analysis in a certain location.
 
-[[link_to_notes (this goes to etherpad)]] 
+[[Notes | http://opengem.plansthis.com/8]] 
 
 * Assumptions
     * The stochastic event sets requires GMF
