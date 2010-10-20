@@ -1,6 +1,6 @@
 The Hazard component will need to support PSHA Input models incorporating logic trees to explicitly account for epistemic uncertainties in the definition of the Earthquake Rupture forecast as well as in the use of Ground Motion Prediction Equations.
 
-[[link_to_notes]]
+[[Notes | http://opengem.plansthis.com/5]]
 
 **Assumptions**
 
