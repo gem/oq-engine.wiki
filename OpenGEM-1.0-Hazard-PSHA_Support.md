@@ -9,10 +9,10 @@ The Hazard component will need to support PSHA Input models incorporating logic 
 * There exists uncertainties in the earthquake rupture forecast definition.
 
 **Design**
-The Hazard Engine Component is implemented in a modular fashion, and therefore PSHA support should be implemented as a sub-module in the application. It will need to make use of X schema, and will produce stochastic event sets and spatially correlated ground motion fields.
+This will be the first re-factoring of OpenSHA. Once re-factoring, openSHA shall contains all the classes required by the HazardCurveCalculator and the DisaggregationCalculator. All of the classes will be required by the GEM1ERF and the Gem classes developed in GEM1.
 
 * User stories:
-Identify, isolate and group OpenSHA core functionalities for classic PSHA calculation.
+    * Identify, isolate and group OpenSHA core functionalities for classic PSHA calculation.
+    * Identify, isolate and group OpenSHA core functionalities for ERF creation.
 
-* Implementation
-The PSHA module will be implemented as a WSGI middleware with various rupture forecast models as middleware chains hanging off the execution path. 
+* Suggested Implementation
