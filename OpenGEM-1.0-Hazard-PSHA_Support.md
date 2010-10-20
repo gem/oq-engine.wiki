@@ -15,4 +15,5 @@ This will be the first re-factoring of OpenSHA. Once re-factoring, openSHA shall
     * Identify, isolate and group OpenSHA core functionalities for classic PSHA calculation.
     * Identify, isolate and group OpenSHA core functionalities for ERF creation.
 
-* Suggested Implementation
+* Summary
+Refactor the existing OpenSHA codebase into a lightweight library, which can be used to provide these core functionalities
