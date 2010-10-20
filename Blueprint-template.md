@@ -5,7 +5,6 @@ This is where you type your two or three sentence summary of the design goal.
 * Assumptions
     * Assumption X
     * Assumption Y
-    * There exists uncertainties in the earthquake rupture forecast definition.
 
 * Design
 
