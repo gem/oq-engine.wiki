@@ -1,20 +1,27 @@
-This is where you type your two or three sentence summary of the design goal. 
+The Hazard component will need to produce earthquake rupture forecast (ERF) as it is required in order for the stochastic event set generator.
 
-[[link_to_notes (this goes to etherpad)]] 
+[[Notes | http://opengem.plansthis.com/6]] 
 
 * Assumptions
-    * Assumption X
-    * Assumption Y
-    * There exists uncertainties in the earthquake rupture forecast definition.
+    * The stochastic event set generator requires ERF. 
+    * Logic trees are used to to create ERF.
+    * Ground Motion Fields (GMF) calculator requires a stochastic event set.
 
 * Design
 
-The design of the component or model is described in detail here. Use complete sentences and paragraph breaks. Don't describe implementation details here.
+Still needed
 
 * User stories:
-    * Some user should be able to  X.
-    * Some user needs to be able to Y.
+    * Create example input files to test CLI (e.g. input to engine).
+    * Compute ground-motion PMF from Hazard Curves.
+    * Add Intensity Prediction Equation for active shallow zones.
+    * Add CLI for the hazard component of the engine. 
+    * Add Intensity Prediction Equation for subduction zones.
+    * Modify config to accept a list of macro-seismic intensities, with type. (E.g, MMI at [5.0, 6.0, 7.0, 8.0] ).
+    * Add Intensity Prediction Equation for stable continental regions.
+    * Implement a non-threaded launch of multiple hazard calculator instances.
+    * Refactor hazard curve interpolation calc to use multiple PE levels.
+    * Add CLI flags to save diff. kinds of PMF (mean, median, fractiles).
+    * [Optimize] Compute hazard curves by iterating sources instead of points.
 
 * Suggested Implementation
-
-Describe here how the component or module will be implemented. Please be detailed, but note that it is only a suggestion, actual implementation details will be hammered out at the Design Summit and also on the mailing list. Use complete sentences and paragraph breaks.
