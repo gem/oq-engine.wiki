@@ -11,9 +11,12 @@ The Risk input encompasses four sub sets: set of ground motion fields (GMF), gro
 This design proposes four components set of ground motion fields (GMF), probability mass functions, discrete vulnerability functions and exposure portfolios. 
 
 * User stories:
-    * Some user should be able to  X.
-    * Some user needs to be able to Y.
+    * Add support for input of assets contained in portfolios/gridded files.
+    * Add support for input of vulnerability functions (XML).
+    * Create the portfolio of assets xml file for Los Angeles.
+    * Save stochastic event set + ground motion field calculation results to memcached.
+    * Write parser to read shakemap(s).
+    
 
 * Suggested Implementation
 
-Describe here how the component or module will be implemented. Please be detailed, but note that it is only a suggestion, actual implementation details will be hammered out at the Design Summit and also on the mailing list. Use complete sentences and paragraph breaks.
