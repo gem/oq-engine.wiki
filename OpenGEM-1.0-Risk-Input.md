@@ -1,14 +1,14 @@
-This is where you type your two or three sentence summary of the design goal. 
+The Risk input encompasses four sub sets: set of ground motion fields (GMF), probability mass functions, discrete vulnerability functions and exposure portfolios. 
 
-[[link_to_notes (this goes to etherpad)]] 
+[[Notes | http://opengem.plansthis.com/9]] 
 
 * Assumptions
-    * Assumption X
-    * Assumption Y
+    * The Hazard engine is able to produce the required components, and their parameters are defined.
+    * The required components are in an acceptable nrml format.
 
 * Design
 
-The design of the component or model is described in detail here. Use complete sentences and paragraph breaks. Don't describe implementation details here.
+This design proposes four components set of ground motion fields (GMF), probability mass functions, discrete vulnerability functions and exposure portfolios. 
 
 * User stories:
     * Some user should be able to  X.
