@@ -1,19 +1,18 @@
-This is where you type your two or three sentence summary of the design goal. 
+The Stochastic Event Set Generator is required for the Ground Motion Fields calculator.
 
-[[link_to_notes (this goes to etherpad)]] 
+[[Notes | http://opengem.plansthis.com/7)]] 
 
 * Assumptions
-    * Assumption X
-    * Assumption Y
+    * The Ground Motion Fields calculator requires a Stochastic Event Set
 
 * Design
 
-The design of the component or model is described in detail here. Use complete sentences and paragraph breaks. Don't describe implementation details here.
+Still to be added
 
 * User stories:
-    * Some user should be able to  X.
-    * Some user needs to be able to Y.
+    * Identify, isolate and group OpenSHA core functionalities for ERF creation.
+    * Identify, isolate and group OpenSHA core functionalities for classic PSHA calculation.
 
 * Suggested Implementation
 
-Describe here how the component or module will be implemented. Please be detailed, but note that it is only a suggestion, actual implementation details will be hammered out at the Design Summit and also on the mailing list. Use complete sentences and paragraph breaks.
+Still to be added
