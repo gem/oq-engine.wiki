@@ -3,7 +3,9 @@ The GEM Risk calculator is intended to compute classical PSHA based risk assessm
 [[Notes | http://opengem.plansthis.com/12]] 
 
 * Assumptions
-    * The required Hazard output component is in place.
+    * Vulnerability functions (in nrml format)
+    * Exposure data (in nrml format)
+    * Hazard curves (in nrml format)
 
 * Design
 to be added...
