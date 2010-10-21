@@ -1,4 +1,4 @@
-The fragility and consequence basses risk assessment encompass fragility functions: gives damage state, consequence functions: related to fragility function to provide loss and continuous fragility functions.
+The fragility and consequence function based risk assessment uses discrete or continuous fragility functions to calculate the probability of attaining a number of different damage states (e.g. none, slight, moderate, extensive, complete) given an intensity measure level, and discrete consequence functions (these are related to the fragility functions and provide the probability of loss given a damage state).
 
 [[link_to_notes (this goes to etherpad)]] 
 
