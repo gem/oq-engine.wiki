@@ -3,8 +3,9 @@ One of the Goals of GEM is to develop a computational engine that identifies ear
 [[Notes | http://opengem.plansthis.com/14]] 
 
 * Assumptions
-    * Assumption X
-    * Assumption Y
+    * Vulnerability functions (in nrml format)
+    * Exposure data (in nrml format)
+    * GMF (in nrml format)
 
 * Design requirements are as follows
     * Input
