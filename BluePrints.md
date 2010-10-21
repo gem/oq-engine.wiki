@@ -12,6 +12,7 @@
 * [[OpenGEM-1.0-Risk-Input]]
 * [[OpenGEM-1.0-Risk-Classical_PSHA_Based_Risk_Assessment]]
 * [[OpenGEM-1.0-Risk-Probabilistic_Event_Based_Risk_Assessment]]
+* [[OpenGEM 1.0 Risk Deterministic_Event_Based_Risk_Assessment]]
 * [[OpenGEM-1.0-Risk-Output]]
 * [[OpenGEM-1.0-NRML_Schema]]
 
