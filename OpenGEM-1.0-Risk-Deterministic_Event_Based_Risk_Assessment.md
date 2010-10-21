@@ -16,8 +16,6 @@ One of the Goals of GEM is to develop a computational engine that identifies ear
         * Loss /ratio maps
         * Statistical data
 
-Fragility functions: gives damage state, consequence functions: related to fragile. function to provide loss continuous vulnerability function continuous fragility functions implementation of analytical vulnerability assessment (capacity spectrum and displacement bassed method).
-
 * User stories:
     * Some user should be able to  X.
     * Some user needs to be able to Y.
