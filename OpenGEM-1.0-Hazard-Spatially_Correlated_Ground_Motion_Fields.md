@@ -1,9 +1,9 @@
-The Spatially Correlated Ground Motion Fields (GMF) will be used to take into account the uncertainties in the analysis in a certain location.
+Spatially Correlated Ground Motion Fields (GMF) are GMFs that account for the correlation of the uncertainty in the ground motion at pairs of sites (i.e. two sites at a given distance from the fault that are close together are more like to have similar levels of ground shaking than two sites that are at the same distance from the fault but are far apart).
 
 [[Notes | http://opengem.plansthis.com/8]] 
 
 * Assumptions
-    * The stochastic event sets requires GMF
+    * 
 
 * Design
 
