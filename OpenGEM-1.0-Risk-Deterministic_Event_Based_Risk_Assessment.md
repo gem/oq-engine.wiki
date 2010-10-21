@@ -1,4 +1,6 @@
-One of the Goals of GEM is to develop a computational engine that identifies earthquake risk. As part of the risk charter, deterministic event based risk assessment calculations need to be make. Deterministic event based risk assessment are... It requires GEF, discrete vulnerability functions and exposure portfolios. The deterministic event based assessment is intended to produce loss / loss ratio maps and statistical data for a specific site.
+One of the Goals of GEM is to develop a computational engine that identifies earthquake risk. As part of the risk charter, deterministic event based risk assessment calculations need to be made. 
+Deterministic event-based risk assessment involves the calculation of losses (or loss ratios) for a given set of exposed assets, for a single deterministic earthquake scenario. 
+It requires a ground-motion field (GMF), discrete vulnerability functions and exposure portfolios. The deterministic event based assessment is intended to produce loss / loss ratio maps and statistical data for a specific site.
 
 [[Notes | http://opengem.plansthis.com/14]] 
 
@@ -13,7 +15,7 @@ One of the Goals of GEM is to develop a computational engine that identifies ear
         * Discrete vulnerability function
         * Exposure portfolio
     * Output
-        * Loss /ratio maps
+        * Loss /loss ratio maps
         * Statistical data
 
 * User stories:
