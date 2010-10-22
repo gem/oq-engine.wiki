@@ -1,4 +1,4 @@
-This is where you type your two or three sentence summary of the design goal. 
+Processing of seismicity catalogues: e.g. declustering, calculation of magnitude completeness thresholds, calculation of magnitude-frequency distribution parameters, Mmax calculation, seismicity smoothing.
 
 [[link_to_notes (this goes to etherpad)]] 
 
