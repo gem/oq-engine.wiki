@@ -4,9 +4,10 @@ The GEM Risk calculator is intended to compute probabilistic event based assessm
 
 * Assumptions
     * The required Hazard output component is in place.
+    * A nrml schema and respective parser for the vulnerability functions and exposure portfolio exist.
 
 * Design
-
+The risk engine starts by computing the losses for each ground motion field, and builds a cumulative histogram for each location. From this point, a loss curve can be computed for each location, or the cumulative histograms can be summed into an aggregated histogram to calculated an aggregated loss curve.  
 
 * User stories:
     * Port risk engine to Python - Framework.
