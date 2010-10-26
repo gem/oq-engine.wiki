@@ -53,6 +53,16 @@ For the first version of the OpenGEM API, we will expose the following resources
         * GET /api/version/risk/id.format -> Returns a calculated risk for a block of sites. 
         * POST /api/version/risk.format -> Calculates the risk for a block of sites, this will require a reference to a Hazard Curve resource in addition to the passed sites.
 
+---
+
+A later release of the API (perhaps in the same 2011.x series of API version) should support these additional resources:
+* HazardModel
+    * GET /api/version/hazard_models.format -> Returns a list of hazard models supported by the OpenGEM/OpenRisk engine.
+    * GET /api/version/hazard_model/id.format -> Returns configuration data for that hazard model, for use in POST /api/version/hazard.format
+* RiskModel
+    * GET /api/version/risk_models.format -> Returns a list of risk models supported by the OpenGEM/OpenRisk engine.
+    * GET /api/version/risk_model/id.format -> Returns configuration data for that risk model, for use in POST /api/version/risk.format
+
 When any of the POST actions are performed an OpenGEM Job will need to be created, since OpenGEM jobs are asynchronous the API will either need to use long-polling to provide the appearance of synchronous behaviour, or will need to support the attachment of a callback URL to which the OpenGEM API can write.
 
 
