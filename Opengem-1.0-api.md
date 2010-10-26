@@ -56,6 +56,7 @@ For the first version of the OpenGEM API, we will expose the following resources
 ---
 
 A later release of the API (perhaps in the same 2011.x series of API version) should support these additional resources:
+
 * HazardModel
     * GET /api/version/hazard_models.format -> Returns a list of hazard models supported by the OpenGEM/OpenRisk engine.
     * GET /api/version/hazard_model/id.format -> Returns configuration data for that hazard model, for use in POST /api/version/hazard.format
