@@ -19,9 +19,6 @@ It requires a ground-motion field (GMF), discrete vulnerability functions and ex
         * Statistical data
 
 * User stories:
-    * Some user should be able to  X.
-    * Some user needs to be able to Y.
+
 
 * Suggested Implementation
-
-Describe here how the component or module will be implemented. Please be detailed, but note that it is only a suggestion, actual implementation details will be hammered out at the Design Summit and also on the mailing list. Use complete sentences and paragraph breaks.
