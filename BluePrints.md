@@ -5,6 +5,7 @@
 
 * Overall [[SystemArchitecture]]
 * Proposed [[DataFormat]] data exchange formats
+* [[OpenGEM-0.3-API]]
 ###Hazard
 * [[OpenGEM-0.2-Hazard-Compute_Classic_PSHA]]
 * [[OpenGEM-0.2-Hazard-Stochastic_Event_Set_Generator]]
@@ -23,6 +24,6 @@
 * [[OpenGEM-0.4-Risk-Deterministic_Event_Based_Risk_Assessment]]
 * [[OpenGEM-0.4-Risk-Continuous_Vulnerability_Function]]
 * [[OpenGEM-0.6-Risk-Non_Linear_Static_Methods]]
-* [[OpenGEM-0.3-API]]
+
 
 
