@@ -24,10 +24,10 @@
 * [[OpenQuake-0.1-Risk-Probabilistic_Event_Based_Risk_Assessment]]
 * [[OpenQuake-0.3-Risk-Deterministic_Event_Based_Risk_Assessment]]
 * [[OpenQuake-0.3-Risk-Fragility_Consequence_Function_Based_Risk_Assessment]]
+* [[OpenQuake-0.3-Risk-Continuous_Vulnerability_Function]]
 * [[OpenQuake-0.5-Risk-Non_Linear_Static_Methods]]
 * [[OpenQuake-0.5-Risk-Wesson_et_al_Calculator]]
-* [[OpenQuake 0.3 Risk Continuous_Vulnerability_Function]]
-* [[OpenQuake-0.2-Risk-Output]]
+* [[OpenQuake-0.1-Risk-Output]]
 
 
 
