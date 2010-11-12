@@ -5,7 +5,7 @@
 
 * Overall [[SystemArchitecture]]
 * Proposed [[DataFormat]] data exchange formats
-* [[OpenQuake 0.1 NRML_Schema]]
+* [[OpenQuake-0.1-NRML_Schema]]
 * [[OpenQuake-0.3-API]]
 ###Hazard
 * [[OpenQuake-0.1-Hazard-Compute_Classic_PSHA]]
