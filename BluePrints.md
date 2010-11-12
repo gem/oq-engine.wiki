@@ -30,9 +30,7 @@
 * [[OpenQuake-0.5-Risk-Wesson_et_al_Calculator]]
 ###SEI
 * [[SEI_Lib 0.x Population_Cohort_Model]]
-
-
-
+* [[SEI_Lib 0.x Capital_Stock_Model]]
 
 
 
