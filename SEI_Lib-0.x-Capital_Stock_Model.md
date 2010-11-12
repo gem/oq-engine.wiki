@@ -3,8 +3,11 @@ The Social and Economic Impact Module (SEIM) constitutes one of the three main c
 [[link_to_notes (this goes to etherpad)]] 
 
 * Assumptions
-    * Assumption X
-    * Assumption Y
+    * The regional data is in two different resolutions. 
+    * The Population Cohort Model will use as inputs the information from Seismic Risk & Hazard.
+    * The Population Cohort Model will have the capacity to use inputs from other Risks and Hazards.
+    * There exists a set of equations from which we can calculate time flow of population given a matrix of population seed. 
+    * The Population Cohort Model output is intended to be used as an input to the Macro Economy Segment Calculator.
 
 * Design
 
@@ -16,4 +19,4 @@ The design of the component or model is described in detail here. Use complete s
 
 * Suggested Implementation
 
-Describe here how the component or module will be implemented. Please be detailed, but note that it is only a suggestion, actual implementation details will be hammered out at the Design Summit and also on the mailing list. Use complete sentences and paragraph breaks.
+The model should integrate into OpenQuake as a set of models similar to the existing Hazard & Risk models. It should be possible to run as a sub-task in an existing openquake / RiskLib job.
