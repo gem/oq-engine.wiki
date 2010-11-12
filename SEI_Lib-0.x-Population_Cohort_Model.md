@@ -1,4 +1,4 @@
-The Social and Economic Impact Module (SEIM) constitutes one of the three main components of the Global Earthquake Model (GEM) together with the Seismic Hazard and Seismic Risk components. As an input to the Macro Economy Segment Calculator, the Population Cohort Model will analyze demographic, labor force and human capital dynamics in the analyzed system at the country, or sub national level. It is intended to provide the essential information of population structure, distribution, and status/skills of the economy active population, which will provide basis for the analysis of growth potential and output. 
+Some description goes here
 
 [[link_to_notes (this goes to etherpad)]] 
 
