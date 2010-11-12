@@ -25,6 +25,8 @@
 * [[OpenQuake-0.3-Risk-Fragility_Consequence_Function_Based_Risk_Assessment]]
 * [[OpenQuake-0.5-Risk-Non_Linear_Static_Methods]]
 * [[OpenQuake-0.5-Risk-Wesson_et_al_Calculator]]
+* [[OpenQuake 0.2 NRML_Schema]]
+
 
 
 
