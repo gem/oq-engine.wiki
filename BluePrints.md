@@ -20,6 +20,7 @@
 * [[OpenQuake-1.0-Hazard-Vector_Based_PSHA]]
 ###Risk
 * [[OpenQuake-0.1-Risk-Input]]
+* [[OpenQuake-0.1-Risk-Output]]
 * [[OpenQuake-0.1-Risk-Classical_PSHA_Based_Risk_Assessment]]
 * [[OpenQuake-0.1-Risk-Probabilistic_Event_Based_Risk_Assessment]]
 * [[OpenQuake-0.3-Risk-Deterministic_Event_Based_Risk_Assessment]]
@@ -27,7 +28,7 @@
 * [[OpenQuake-0.3-Risk-Continuous_Vulnerability_Function]]
 * [[OpenQuake-0.5-Risk-Non_Linear_Static_Methods]]
 * [[OpenQuake-0.5-Risk-Wesson_et_al_Calculator]]
-* [[OpenQuake-0.1-Risk-Output]]
+
 
 
 
