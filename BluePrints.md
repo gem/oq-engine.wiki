@@ -6,6 +6,7 @@
 * Overall [[SystemArchitecture]]
 * Proposed [[DataFormat]] data exchange formats
 * [[OpenQuake-0.3-API]]
+* [[OpenQuake 0.2 NRML_Schema]]
 ###Hazard
 * [[OpenQuake-0.1-Hazard-Compute_Classic_PSHA]]
 * [[OpenQuake-0.1-Hazard-Stochastic_Event_Set_Generator]]
@@ -25,7 +26,7 @@
 * [[OpenQuake-0.3-Risk-Fragility_Consequence_Function_Based_Risk_Assessment]]
 * [[OpenQuake-0.5-Risk-Non_Linear_Static_Methods]]
 * [[OpenQuake-0.5-Risk-Wesson_et_al_Calculator]]
-* [[OpenQuake 0.2 NRML_Schema]]
+
 
 
 
