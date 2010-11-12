@@ -1,4 +1,4 @@
-Welcome to the opengem wiki!
+Welcome to the OpenQuake wiki!
 
 If you're a developer, your tasks are here: "http://www.pivotaltracker.com/projects/100870":http://www.pivotaltracker.com/projects/100870
 
