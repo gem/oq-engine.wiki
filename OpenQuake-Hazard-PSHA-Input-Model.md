@@ -16,17 +16,23 @@ The Seismic Sources currently supported by OpenQuake (version 0.1) are:
 
 * OpenQuake 0.1 - The seismicity temporal occurrence model follows a Poisson process
 
-### Suggested Implementation
+### User stories
 
-* OpenQuake 0.5 - Extend the Unified PSHA Input Data model so as to support additional source typologies and generalize the use of different seismicity temporal occurrence models.
+* OpenQuake 0.5 - Extend the Unified PSHA Input Data model so as to support additional source typologies 
     * Additional source typologies:
 
         * Fault sources with a completely irregular surface 
         * Background sources
 
+* OpenQuake 0.5 - Generalize the use of different seismicity temporal occurrence models.
     * Temporal occurrence models:
 
         * Brownian Time Passage
 
+
+### Suggested Implementation
+
+* OpenQuake 0.5 - Extend the Unified PSHA Input Data model so as to support additional source typologies 
+* OpenQuake 0.5 - Generalize the use of different seismicity temporal occurrence models.
 
 Back to [[Blue Prints |BluePrints]]
