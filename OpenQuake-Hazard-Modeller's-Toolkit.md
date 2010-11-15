@@ -1,6 +1,6 @@
 ## PSHA Hazard Modeller's Toolkit
 ### Introduction
-The Modeller's Toolkit is the second fundamental component provided by GEM to the hazard modelling community. He hope this toolkit will become a fundamental instrument for the creation of PSHA input models. Our intention is to initially incorporate basic functionalities and progressively extend them. An initial version of this toolkit will be probably included in version 0.3 of OpenQuake.
+The Modeller's Toolkit is the second fundamental component developed by GEM together with the hazard modelling community. He hope this toolkit will become a fundamental instrument for the creation of PSHA input models. Our intention is to initially incorporate basic functionalities and progressively extend them. An initial version of this toolkit will be probably included in version 0.3 of OpenQuake.
 
 ### Assumptions
 
