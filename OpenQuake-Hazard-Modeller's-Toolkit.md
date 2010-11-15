@@ -8,11 +8,13 @@ The Modeller's Toolkit is the second fundamental component provided by GEM to th
 
 ### User stories
 
-* OpenQuake 0.5 - xx
+* OpenQuake 0.3 - First release of the Modeller's Toolkit
+    * Seismicity processing tools
+    * Strain rate processing tools
 
 ### Suggested Implementation
 
-* OpenQuake 0.5 - xx
+* OpenQuake 0.3 - TBD
 
 
 Back to [[Blue Prints |BluePrints]]
