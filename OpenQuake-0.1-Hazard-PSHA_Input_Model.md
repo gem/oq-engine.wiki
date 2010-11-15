@@ -10,8 +10,9 @@ The Seismic Sources currently supported by OpenQuake are:
     * Simple geometry
     * Complex geometry 
 
-* Assumptions
-    * The seismicity temporal occurrence model follows a Poisson process
+Assumptions
+
+* The seismicity temporal occurrence model follows a Poisson process
 
 * User stories:
     * Create example input files to test CLI (e.g. input to engine).
