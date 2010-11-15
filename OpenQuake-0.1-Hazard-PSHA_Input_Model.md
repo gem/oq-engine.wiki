@@ -6,7 +6,7 @@ The Seismic Sources currently supported by OpenQuake are:
 
 * Area sources
 * Grid sources
-* Fault sources
+* Fault sources based on a
     * Simple geometry
     * Complex geometry 
 
