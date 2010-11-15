@@ -5,9 +5,7 @@ OpenQuake creates the ERF using information contained in one input file and form
 The Seismic Sources currently supported by OpenQuake are:
 * Area sources
 * Grid sources
-* Fault sources:
-    * Simple geometry
-    * Complex geometry
+* Fault sources
 
 
 
