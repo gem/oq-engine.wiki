@@ -10,17 +10,8 @@ The Seismic Sources currently supported by OpenQuake are:
     * Simple geometry
     * Complex geometry 
 
-
-[[Notes | http://opengem.plansthis.com/6]] 
-
 * Assumptions
-    * The stochastic event set generator requires ERF. 
-    * Logic trees are used to to create ERF.
-    * Ground Motion Fields (GMF) calculator requires a stochastic event set.
-
-* Design
-
-Still needed
+    * The seismicity temporal occurrence model follows a Poisson process
 
 * User stories:
     * Create example input files to test CLI (e.g. input to engine).
