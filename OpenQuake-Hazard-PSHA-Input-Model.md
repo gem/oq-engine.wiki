@@ -20,4 +20,4 @@ The Seismic Sources currently supported by OpenQuake are:
 
 * OpenQuake 0.3 - Extend the Unified PSHA Input Data model so as to support additional source typologies and generalize the use of different seismicity temporal occurrence models 
 
-Back to [[Blue Prints | BluePrints]]
+Back to [[Blue Prints |BluePrints]]
