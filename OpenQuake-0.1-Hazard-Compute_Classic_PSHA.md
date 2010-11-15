@@ -1,6 +1,7 @@
 The first step in the calculation of probabilistic seismic hazard is the creation of an Earthquake Rupture Forecast (ERF) i.e. a list of all the possible ruptures - with an associated probability of occurrence in a given time span - occurring on all the seismic sources considered in a given analysis.  
 
-OpenQuake creates an ERF using the information included in the input files; currently we support four types of seismic sources each one described by a set of data. 
+OpenQuake creates an ERF using the information included in the input files; currently we support four types of seismic sources. A standardized set of parameters (defined in the course of GEM1 - the GEM ) specifies by the data necessary to . 
+
 
 
 
