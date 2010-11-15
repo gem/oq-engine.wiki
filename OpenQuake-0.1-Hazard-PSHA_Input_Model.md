@@ -16,19 +16,8 @@ The Seismic Sources currently supported by OpenQuake are:
 
 * The seismicity temporal occurrence model follows a Poisson process
 
-* User stories:
-    * Create example input files to test CLI (e.g. input to engine).
-    * Compute ground-motion PMF from Hazard Curves.
-    * Add Intensity Prediction Equation for active shallow zones.
-    * Add CLI for the hazard component of the engine. 
-    * Add Intensity Prediction Equation for subduction zones.
-    * Modify config to accept a list of macro-seismic intensities, with type. (E.g, MMI at [5.0, 6.0, 7.0, 8.0] ).
-    * Add Intensity Prediction Equation for stable continental regions.
-    * Implement a non-threaded launch of multiple hazard calculator instances.
-    * Refactor hazard curve interpolation calc to use multiple PE levels.
-    * Add CLI flags to save diff. kinds of PMF (mean, median, fractiles).
-    * [Optimize] Compute hazard curves by iterating sources instead of points.
-
 ### Suggested Implementation
 
-Back to [[BluePrints]]
+* OpenQuake 0.3 - Extend the Unified PSHA Input Data model so as to support additional source typologies and generalize the use of different seismicity temporal occurrence models 
+
+Back to [[Blue Prints | BluePrints]]
