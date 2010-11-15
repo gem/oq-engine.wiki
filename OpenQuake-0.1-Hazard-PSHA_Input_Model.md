@@ -27,3 +27,5 @@ The Seismic Sources currently supported by OpenQuake are:
     * [Optimize] Compute hazard curves by iterating sources instead of points.
 
 * Suggested Implementation
+
+Back to [[BluePrints]]
