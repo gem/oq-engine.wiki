@@ -14,7 +14,7 @@ The Seismic Sources currently supported by OpenQuake are:
 
 ### Assumptions
 
-* The seismicity temporal occurrence model follows a Poisson process
+* OpenQuake 0.1 - The seismicity temporal occurrence model follows a Poisson process
 
 ### Suggested Implementation
 
