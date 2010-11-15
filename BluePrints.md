@@ -8,7 +8,7 @@
 * [[OpenQuake-0.1-NRML_Schema]]
 * [[OpenQuake-0.3-API]]
 ###Hazard
-* [[OpenQuake-0.1-Hazard-PSHA_Input_Data]]
+* [[OpenQuake 0.1 Hazard PSHA_Input_Model]]
 * [[OpenQuake-0.1-Hazard-Stochastic_Event_Set_Generator]]
 * [[OpenQuake-0.1-Hazard-Spatially_Correlated_Ground_Motion_Fields]]
 * [[OpenQuake-0.x-Hazard-PSHA_Support]]
