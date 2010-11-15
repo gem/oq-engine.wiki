@@ -3,6 +3,7 @@ First step in the calculation of probabilistic seismic hazard is the creation of
 OpenQuake creates the ERF using information contained in one input file and formatted according to a unified PSHA input data model (defined in the course of GEM1 - the GEM kick-off project [[http://www.globalquakemodel.org/gem1]]) currently supporting four types of seismic sources. In particular, for each source type, a set of parameters specifies the data necessary to create a Seismic Source instance and successively calculate the comprehensive set of ruptures with their probability of occurrence.
 
 The Seismic Sources currently supported by OpenQuake are:
+
 * Area sources
 * Grid sources
 * Fault sources
