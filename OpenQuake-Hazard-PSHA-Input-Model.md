@@ -30,6 +30,7 @@ In more complicated cases (i.e. PSHA input models based on a Logic Tree structur
 * OpenQuake 0.5 - Generalize the use of different seismicity temporal occurrence models.
     * Temporal occurrence models:
 
+        * Poisson
         * Brownian Time Passage
 
 
