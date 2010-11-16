@@ -24,6 +24,7 @@ In more complicated cases (i.e. PSHA input models based on a Logic Tree structur
     * Additional source typologies:
 
         * Fault sources with a completely irregular surface 
+        * Segmented fault sources 
         * Background sources
 
 * OpenQuake 0.5 - Generalize the use of different seismicity temporal occurrence models.
