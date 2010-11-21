@@ -1,5 +1,7 @@
 Welcome to the OpenQuake wiki!
 
+The system wide blueprints can be found here: "https://github.com/gem/openquake/wiki/BluePrints":https://github.com/gem/openquake/wiki/BluePrints
+
 If you're a developer, your tasks are here: "http://www.pivotaltracker.com/projects/100870":http://www.pivotaltracker.com/projects/100870
 
 The code review tool is here: "http://gemreview.appspot.com/1/show":http://gemreview.appspot.com/1/show
