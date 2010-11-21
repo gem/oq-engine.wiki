@@ -9,7 +9,6 @@
 * [[OpenQuake-0.1-RiskLib-Parsing]] 
 * [[OpenQuake-0.1-RiskLib-Jobber]]
 * [[OpenQuake-0.1-RiskLib-Parallel_Computation]]
-* [[OpenQuake-0.1-RiskLib-Parsing]]
 * [[OpenQuake-0.1-RiskLib-NRML_Schema]]
 
 ###Release 0.1
