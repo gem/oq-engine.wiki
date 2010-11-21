@@ -2,9 +2,8 @@
 
 -----------------------------------------------------------------
 
-
-##General
 * Overall [[SystemArchitecture]]
+##General
 * Proposed [[DataFormat]] data exchange formats
 ###Release 0.1
 * [[OpenQuake-0.1-NRML_Schema]]
@@ -40,7 +39,6 @@
 ###Release 1.x
 * [[OpenGEM-1.x-Risk-Lifelines]]
 * [[OpenGEM-1.x-Risk-Critical_Infrastructure]]
-
 ##SEI
 * [[SEI_Lib 0.x Population_Cohort_Model]]
 * [[SEI_Lib 0.x Capital_Stock_Model]]
