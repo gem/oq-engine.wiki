@@ -28,7 +28,7 @@
 * [[OpenQuake-1.x-Hazard-Probabilistic_Fault_Displacement_Hazard_Analysis]]
 * [[OpenQuake-1.x-Hazard-PSHA_Based_Kinematic_Rupture_Models]]
 * [[OpenQuake-1.x-Hazard-Vector_Based_PSHA]]
-* [[OpenQuake Hazard Modeller's Toolkit]]
+* [[OpenQuake-1.x-Hazard-Modeller's_Toolkit]]
 
 ##Risk
 ###Release 0.1
