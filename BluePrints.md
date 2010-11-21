@@ -23,7 +23,7 @@
 * [[OpenQuake-1.x-Hazard-Vector_Based_PSHA]]
 * [[OpenQuake Hazard Modeller's Toolkit]]
 ##Risk
-###Release 0-1
+###Release 0.1
 * [[OpenQuake-0.1-Risk-Input]]
 * [[OpenQuake-0.1-Risk-Output]]
 * [[OpenQuake-0.1-Risk-Classical_PSHA_Based_Risk_Assessment]]
