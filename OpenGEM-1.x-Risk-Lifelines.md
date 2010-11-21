@@ -1,1 +1,1 @@
-This blueprint is still being conceived. 
+This component is still being conceived. 
