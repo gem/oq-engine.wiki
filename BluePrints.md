@@ -33,7 +33,7 @@
 ###Release 0.5
 * [[OpenQuake-0.5-Hazard-Modeller's_Toolkit_Input_Creation_Tool_Active_Faults_Data_Iteration_Tool]]
 * [[OpenQuake-0.5-Hazard-Modeller's_Toolkit_Input_Creation_Tool_Instrumental_Seismicity]]
-
+* [[OpenQuake-0.5-Hazard-Seismicity_Catalogues]]
 
 ###Release 0.7
 * [[OpenQuake-0.7-Hazard-Modeller's_Toolkit_Input_Creation_Tool_Strain_Rate_Model]]
@@ -41,7 +41,6 @@
 
 ###Release 1.x
 * [[OpenQuake-1.x-Hazard-PSHA_Support]]
-* [[OpenQuake-1.x-Hazard-Seismicity_Catalogues]]
 * [[OpenQuake-1.x-Hazard-Crustal_Deformation]]
 * [[OpenQuake-1.x-Hazard-PSHA_Input_Model_Creation]]
 * [[OpenQuake-1.x-Hazard-Probabilistic_Fault_Displacement_Hazard_Analysis]]
