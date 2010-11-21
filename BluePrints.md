@@ -2,10 +2,12 @@
 
 -----------------------------------------------------------------
 
-
+##General
 * Overall [[SystemArchitecture]]
 * Proposed [[DataFormat]] data exchange formats
+###Release 0.1
 * [[OpenQuake-0.1-NRML_Schema]]
+###Release 0.3
 * [[OpenQuake-0.3-API]]
 ##Hazard
 ###Release 0.1
