@@ -20,10 +20,12 @@
 
 ##Hazard
 ###Release 0.1
+* [[OpenQuake-0.1-Hazard-Input]]
+* [[OpenQuake-0.1-Hazard-Output]]
+* [[OpenQuake-0.1-Hazard-Epistemic Uncertainties]]
+* [[OpenQuake-0.1-Hazard-Hazard_Curve_Calculator]]
 * [[OpenQuake-0.1-Hazard-Stochastic_Event_Set_Generator]]
-* [[OpenQuake-0.1-Hazard-Spatially_Correlated_Ground_Motion_Fields]]
-* [[OpenQuake-0.1-Hazard-Hazard_Curve_Generator]]
-* [[OpenQuake-0.1-Hazard-Hazard_Logic_Tree_Processing]]
+* [[OpenQuake-0.1-Hazard-Ground_Motion_Field_Calculator]]
 
 ###Release 0.3
 * [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Data_Visualization_Tool_Set]]
