@@ -12,6 +12,7 @@ Four seismogenic source typologies are considered:
 
 
 Each seismogenic source is associated to a **tectonic region type**. Currently supported tectonic region types are:
+
 * **Shallow Active Crust**
 
 * **Stable Continental**
