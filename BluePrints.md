@@ -68,9 +68,14 @@
 
 ##SEI
 
-* [[SEI_Lib 0.x Population_Cohort_Model]]
-* [[SEI_Lib 0.x Capital_Stock_Model]]
-* [[SEI_Lib-0.x-Macro_Economy_Segment_Calculator]]
+###Release 0.3
+* [[SEI_Lib 0.3 Population_Cohort_Model]]
+
+###Release 0.5
+* [[SEI_Lib 0.5 Capital_Stock_Model]]
+
+###Release 0.7
+* [[SEI_Lib-0.7-Macro_Economy_Segment_Calculator]]
 
 
 
