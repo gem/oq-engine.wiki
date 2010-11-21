@@ -37,6 +37,10 @@
 ###Release 0.5
 * [[OpenQuake-0.5-Risk-Non_Linear_Static_Methods]]
 * [[OpenQuake-0.5-Risk-Wesson_et_al_Calculator]]
+###Release 1.x
+* [[OpenGEM-1.x-Risk-Lifelines]]
+* [[OpenGEM-1.x-Risk-Critical_Infrastructure]]
+
 ##SEI
 * [[SEI_Lib 0.x Population_Cohort_Model]]
 * [[SEI_Lib 0.x Capital_Stock_Model]]
