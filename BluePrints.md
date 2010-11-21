@@ -21,7 +21,13 @@
 * [[OpenQuake-0.1-Hazard-Hazard_Curve_Generator]]
 
 ###Release 0.3
-* [[OpenQuake-0.3-Hazard-Modeller's_Toolkit]]
+* [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Data_Visualization_Tool_Set]]
+* [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Data_Analysis]]
+* [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Input_Creation_Tool_Active_Faults]]
+* [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Input_Creation_Tool_Active_Faults_Data_Iteration_Tool]]
+* [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Input_Creation_Tool_Instrumental_Seismicity]]
+* [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Input_Creation_Tool_Strain_Rate_Model]]
+* [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Input_Creation_Tool_Historical_Seismicity]]
 
 ###Release 1.x
 * [[OpenQuake-1.x-Hazard-PSHA_Support]]
