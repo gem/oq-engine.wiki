@@ -14,7 +14,7 @@
 ###Release 0.1
 * [[OpenQuake-0.1-Hazard-Stochastic_Event_Set_Generator]]
 * [[OpenQuake-0.1-Hazard-Spatially_Correlated_Ground_Motion_Fields]]
-* [[OpenQuake-0.1-Hazard-Hazard_Curve _Generator]]
+* [[OpenQuake-0.1-Hazard-Hazard_Curve_Generator]]
 ###Release 1.x
 * [[OpenQuake-1.x-Hazard-PSHA_Support]]
 * [[OpenQuake-1.x-Hazard-Seismicity_Catalogues]]
