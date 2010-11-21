@@ -8,8 +8,7 @@
 * [[OpenQuake-0.1-NRML_Schema]]
 * [[OpenQuake-0.3-API]]
 ##Hazard
-###0.1 Release
-
+###Release 0.1
 * [[OpenQuake-0.1-Hazard-Stochastic_Event_Set_Generator]]
 * [[OpenQuake-0.1-Hazard-Spatially_Correlated_Ground_Motion_Fields]]
 * [[OpenQuake-1.x-Hazard-PSHA_Support]]
@@ -21,16 +20,16 @@
 * [[OpenQuake-1.x-Hazard-Vector_Based_PSHA]]
 * [[OpenQuake Hazard Modeller's Toolkit]]
 ##Risk
-###0.1 Release
+###Release 0-1
 * [[OpenQuake-0.1-Risk-Input]]
 * [[OpenQuake-0.1-Risk-Output]]
 * [[OpenQuake-0.1-Risk-Classical_PSHA_Based_Risk_Assessment]]
 * [[OpenQuake-0.1-Risk-Probabilistic_Event_Based_Risk_Assessment]]
-###0.3 Release
+###Release 0.3
 * [[OpenQuake-0.3-Risk-Deterministic_Event_Based_Risk_Assessment]]
 * [[OpenQuake-0.3-Risk-Fragility_Consequence_Function_Based_Risk_Assessment]]
 * [[OpenQuake-0.3-Risk-Continuous_Vulnerability_Function]]
-###0.5 Release
+###Release 0.5
 * [[OpenQuake-0.5-Risk-Non_Linear_Static_Methods]]
 * [[OpenQuake-0.5-Risk-Wesson_et_al_Calculator]]
 ##SEI
