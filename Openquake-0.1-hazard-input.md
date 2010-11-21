@@ -1,4 +1,4 @@
-The Hazard input consist in a seismic hazard model entailing the definition a set of  **seismogenic sources**, and a set of **ground motion prediction equations (GMPE)**.
+The Hazard input consist in a seismic hazard model entailing the definition a set of  **seismogenic sources**, and a set of **ground motion prediction equations (GMPEs)**.
 Four seismogenic source typologies are considered:
  **Area** (a polygonal geographic region with uniform seismicity parameters)
  **Grid** (arbitrarily shaped grid with varying seismicity parameters)
