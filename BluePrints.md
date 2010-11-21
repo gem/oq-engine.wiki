@@ -65,8 +65,8 @@
 * [[OpenQuake-0.5-Risk-Wesson_et_al_Calculator]]
 
 ###Release 1.x
-* [[OpenGEM-1.x-Risk-Lifelines]]
-* [[OpenGEM-1.x-Risk-Critical_Infrastructure]]
+* [[OpenQuake-1.x-Risk-Lifelines]]
+* [[OpenQuake-1.x-Risk-Critical_Infrastructure]]
 
 ##SEI
 
