@@ -7,8 +7,10 @@
 ##General
 
 * Proposed [[DataFormat]] data exchange formats
+
 ###Release 0.1
 * [[OpenQuake-0.1-NRML_Schema]]
+
 ###Release 0.3
 * [[OpenQuake-0.3-API]]
 
@@ -17,6 +19,7 @@
 * [[OpenQuake-0.1-Hazard-Stochastic_Event_Set_Generator]]
 * [[OpenQuake-0.1-Hazard-Spatially_Correlated_Ground_Motion_Fields]]
 * [[OpenQuake-0.1-Hazard-Hazard_Curve_Generator]]
+
 ###Release 1.x
 * [[OpenQuake-1.x-Hazard-PSHA_Support]]
 * [[OpenQuake-1.x-Hazard-Seismicity_Catalogues]]
@@ -33,13 +36,16 @@
 * [[OpenQuake-0.1-Risk-Output]]
 * [[OpenQuake-0.1-Risk-Classical_PSHA_Based_Risk_Assessment]]
 * [[OpenQuake-0.1-Risk-Probabilistic_Event_Based_Risk_Assessment]]
+
 ###Release 0.3
 * [[OpenQuake-0.3-Risk-Deterministic_Event_Based_Risk_Assessment]]
 * [[OpenQuake-0.3-Risk-Fragility_Consequence_Function_Based_Risk_Assessment]]
 * [[OpenQuake-0.3-Risk-Continuous_Vulnerability_Function]]
+
 ###Release 0.5
 * [[OpenQuake-0.5-Risk-Non_Linear_Static_Methods]]
 * [[OpenQuake-0.5-Risk-Wesson_et_al_Calculator]]
+
 ###Release 1.x
 * [[OpenGEM-1.x-Risk-Lifelines]]
 * [[OpenGEM-1.x-Risk-Critical_Infrastructure]]
