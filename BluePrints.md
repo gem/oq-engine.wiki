@@ -3,12 +3,15 @@
 -----------------------------------------------------------------
 
 * Overall [[SystemArchitecture]]
+
 ##General
+
 * Proposed [[DataFormat]] data exchange formats
 ###Release 0.1
 * [[OpenQuake-0.1-NRML_Schema]]
 ###Release 0.3
 * [[OpenQuake-0.3-API]]
+
 ##Hazard
 ###Release 0.1
 * [[OpenQuake-0.1-Hazard-Stochastic_Event_Set_Generator]]
@@ -23,6 +26,7 @@
 * [[OpenQuake-1.x-Hazard-PSHA_Based_Kinematic_Rupture_Models]]
 * [[OpenQuake-1.x-Hazard-Vector_Based_PSHA]]
 * [[OpenQuake Hazard Modeller's Toolkit]]
+
 ##Risk
 ###Release 0.1
 * [[OpenQuake-0.1-Risk-Input]]
@@ -39,7 +43,9 @@
 ###Release 1.x
 * [[OpenGEM-1.x-Risk-Lifelines]]
 * [[OpenGEM-1.x-Risk-Critical_Infrastructure]]
+
 ##SEI
+
 * [[SEI_Lib 0.x Population_Cohort_Model]]
 * [[SEI_Lib 0.x Capital_Stock_Model]]
 * [[SEI_Lib-0.x-Macro_Economy_Segment_Calculator]]
