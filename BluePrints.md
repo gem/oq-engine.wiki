@@ -20,6 +20,9 @@
 * [[OpenQuake-0.1-Hazard-Spatially_Correlated_Ground_Motion_Fields]]
 * [[OpenQuake-0.1-Hazard-Hazard_Curve_Generator]]
 
+###Release 0.3
+* [[OpenQuake-0.3-Hazard-Modeller's_Toolkit]]
+
 ###Release 1.x
 * [[OpenQuake-1.x-Hazard-PSHA_Support]]
 * [[OpenQuake-1.x-Hazard-Seismicity_Catalogues]]
@@ -28,7 +31,7 @@
 * [[OpenQuake-1.x-Hazard-Probabilistic_Fault_Displacement_Hazard_Analysis]]
 * [[OpenQuake-1.x-Hazard-PSHA_Based_Kinematic_Rupture_Models]]
 * [[OpenQuake-1.x-Hazard-Vector_Based_PSHA]]
-* [[OpenQuake-1.x-Hazard-Modeller's_Toolkit]]
+
 
 ##Risk
 ###Release 0.1
