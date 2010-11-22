@@ -1,19 +1,15 @@
-This is where you type your two or three sentence summary of the design goal. 
+Two option are provided to process logic trees.
 
-[[link_to_notes (this goes to etherpad)]] 
+* **MONTE CARLO**: seismogenic source models and ground motion prediction equations are obtained by randomly sampling the branching levels of the logic tree. Uncertainties defined for specific parameters are assumed uncorrelated (that is apply indipendenlty to each single source for which the parameter is defined).
+
+* **DETERMINISTIC**: seismogenic source models and ground motion prediction equations are derived for each logic tree end-branch. Uncertainties defined for specific parameters are assumed correlated (that is apply in the same way to all the sources for which the parameter is defined)
+
+[[Notes | http://opengem.plansthis.com/9]] 
 
 * Assumptions
-    * Assumption X
-    * Assumption Y
 
 * Design
 
-The design of the component or model is described in detail here. Use complete sentences and paragraph breaks. Don't describe implementation details here.
-
-* User stories:
-    * Some user should be able to  X.
-    * Some user needs to be able to Y.
+* User stories
 
 * Suggested Implementation
-
-Describe here how the component or module will be implemented. Please be detailed, but note that it is only a suggestion, actual implementation details will be hammered out at the Design Summit and also on the mailing list. Use complete sentences and paragraph breaks.
