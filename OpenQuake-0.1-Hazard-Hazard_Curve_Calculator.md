@@ -1,19 +1,17 @@
-This is where you type your two or three sentence summary of the design goal. 
+The hazard curve calculator computes **hazard curves** (probabilities of exceedence for a set of ground motion values) for a list of sites from the following input:
 
-[[link_to_notes (this goes to etherpad)]] 
+* **seismogenic source model**
+
+* set of **GMPEs** for each **tectonic region type** involved by the source model
+
+The calculator applies a distance filter (only the sources within a user-specified distance to the site of interest are considered for the calculation).
+
+[notes]] 
 
 * Assumptions
-    * Assumption X
-    * Assumption Y
 
 * Design
 
-The design of the component or model is described in detail here. Use complete sentences and paragraph breaks. Don't describe implementation details here.
-
 * User stories:
-    * Some user should be able to  X.
-    * Some user needs to be able to Y.
 
 * Suggested Implementation
-
-Describe here how the component or module will be implemented. Please be detailed, but note that it is only a suggestion, actual implementation details will be hammered out at the Design Summit and also on the mailing list. Use complete sentences and paragraph breaks.
