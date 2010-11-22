@@ -17,17 +17,19 @@ A seismogenic source model consists of a collection of seismogenic sources. Each
 * **Simple Fault** (rectangular 3D surface for simple fault representation). The required parameters are:
 
    * **fault trace** coordinates
-   * ** fault dip angle**
-   * ** fault rake angle**
-   * **lower seismogenic depth**
-   * **upper seismogenic depth**
+   * **dip** angle
+   * **rake** angle
+   * lower seismogenic depth
+   * upper seismogenic depth
    * **magnitude frequency distribution**
 
 * **Complex Fault** (irregular 3D surface for complex fault representation)
-   * **fault top edge** coordinates
-   * **fault bottom edge** coordinates
-   * ** fault rake angle**
+   * fault top edge coordinates
+   * fault bottom edge coordinates
+   * fault **rake** angle
    * **magnitude frequency distribution**
+
+Magnitude frequency distribution can be of three types: **truncated Gutenberg-Richter**, **Gaussian**, or a generic evenly-discretized, incremental magnitude frequency distribution.
 
 Each seismogenic source is associated to a **tectonic region type**. The supported tectonic region types are:
 
@@ -43,7 +45,7 @@ At least one GMPE is required for each tectonic region type involved by the seis
 
 Both the source models and the GMPEs are organized in a logic tree structure allowing the definition of epistemic uncertainties. A logic tree consists of one or more **branching levels**, each containing one or more **branch sets**. A branch sets contains one or more **branches**, each defining an uncertainty value. 
 
-To describe epistemic uncertainties in the seismogenic source model, multiple (alternative) source models can be defined in the first branching level. Subsequent branching levels can be used to describe uncertainties on specific parameters the seismogenic sources depend upon.
+To describe epistemic uncertainties in the seismogenic source model, multiple (alternative) source models can be defined in the first branching level. Subsequent branching levels can be used to describe uncertainties on specific parameters the seismogenic sources depend upon. In particular uncertainties on magnitude frequency distribution parameters can be defined.
 
 To describe epistemic uncertainties in the ground motion model, a logic tree consisting of a single branching level describing the possible GMPEs is defined for each tectonic region type.
 
