@@ -1,6 +1,6 @@
-The Hazard input consist in a seismic hazard model entailing the definition a set of  **seismogenic sources**, and a set of **ground motion prediction equations (GMPEs)**.
+The Hazard input consist in a seismic hazard model entailing the definition of one or more **seismogenic source models**, and one or more **ground motion prediction equations (GMPEs)** organized in a logic tree structure accounting for **epistemic uncertainties**.
 
-Four seismogenic source typologies are considered:
+A seismogenic source model consists of a collection of seismogenic sources. Four source typologies are considered:
  
 * **Area** (a polygonal geographic region with uniform seismicity parameters)
 
@@ -10,8 +10,7 @@ Four seismogenic source typologies are considered:
 
 * **Complex Fault** (irregular 3D surface for complex fault representation)
 
-
-Each seismogenic source is associated to a **tectonic region type**. Tectonic region types to be supported are:
+Each seismogenic source is associated to a **tectonic region type**. The supported tectonic region types are:
 
 * **Shallow Active Crust**
 
@@ -21,10 +20,13 @@ Each seismogenic source is associated to a **tectonic region type**. Tectonic re
 
 * **Subduction Intraslab**
 
-A GMPE is then defined for each tectonic region type involved by the seismogenic source model.
+At least one GMPE is required for each tectonic region type involved by the seismogenic source model.
 
-**Epistemic uncertainties** for both the seismogenic source model and the GMPEs are defined in terms of **logic trees**. A logic tree consist of a number of **branching levels**, each containing one or more **branch sets**. A branch sets defines one or more **branches**, each describing a particular type of uncertainty. 
-rtainties
+Both the source models and the GMPEs are organized in a logic tree structure allowing the definition of epistemic uncertainties. A logic tree is defined in terms of a number of **branching levels**, each containing one or more **branch sets**. A branch sets defines one or more **branches**, each defining an uncertainty value. 
+
+To describe epistemic uncertainties in the seismogenic source model, multiple (alternative) source models can be defined in the first branching level. Subsequent branching levels can be used to describe uncertainties on specific parameters the seismogenic sources depend upon.
+
+To describe epistemic uncertainties in the ground motion model, a logic tree consisting of a single branching level describing the possible GMPEs is defined for each tectonic region type.
 
 [[Notes | http://opengem.plansthis.com/9]] 
 
@@ -32,10 +34,6 @@ rtainties
 
 * Design
 
-* User stories:
-    * Define nrml schema for seismogenic source definition
-    * Define nrml schema for logic tree definition
-    * Write parser to read nrml seismogenic sources model file
-    * Write parser to read nrml logic tree file
+* User stories
 
 * Suggested Implementation
