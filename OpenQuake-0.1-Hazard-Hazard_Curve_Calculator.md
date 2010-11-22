@@ -1,6 +1,6 @@
 The hazard curve calculator computes **hazard curves** (probabilities of exceedence for a set of ground motion values in a given **time span**) for a list of sites from the following input:
 
-* **Earthquake Rupture Forecast** (list of all ruptures defined by the seismogenic source model, with their probability of occurrence over the specified time span)
+* **seismogenic source model**
 
 * set of **GMPEs** for each **tectonic region type** involved by the source model
 
