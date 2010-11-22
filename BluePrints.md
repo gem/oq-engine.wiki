@@ -19,7 +19,7 @@
 ###Release 0.1
 * [[OpenQuake-0.1-Hazard-Input]]
 * [[OpenQuake-0.1-Hazard-Output]]
-* [[OpenQuake-0.1-Hazard-Logic_Tree_Processing]]
+* [[OpenQuake-0.1-Hazard-Hazard_Logic_Tree_Processing]]
 * [[OpenQuake-0.1-Hazard-Hazard_Curve_Calculator]]
 * [[OpenQuake-0.1-Hazard-Stochastic_Event_Set_Generator]]
 * [[OpenQuake-0.1-Hazard-Ground_Motion_Field_Calculator]]
@@ -27,7 +27,7 @@
 ###Release 0.3
 * [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Data_Visualization_Tool_Set]]
 * [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Input_Creation_Tool_Active_Faults]]
-* [[OpenQuake-0.3-Hazard-Hazard_Logic_Tree_Processing]]
+
 
 ###Release 0.5
 * [[OpenQuake-0.5-Hazard-Modeller's_Toolkit_Active_Faults]]
