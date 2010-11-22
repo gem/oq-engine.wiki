@@ -6,9 +6,9 @@ Four seismogenic source typologies are considered:
 
 * **Grid** (arbitrarily shaped grid with varying seismicity parameters)
 
-* **Simple Fault** (rectangular 3D surface allowing simulation of finite floating ruptures)
+* **Simple Fault** (rectangular 3D surface for simple fault representation)
 
-* **Complex Fault** (irregular 3D surface allowing simulation of finite floating ruptures)
+* **Complex Fault** (irregular 3D surface for complex fault representation)
 
 
 Each seismogenic source is associated to a **tectonic region type**. Tectonic region types to be supported are:
@@ -21,9 +21,10 @@ Each seismogenic source is associated to a **tectonic region type**. Tectonic re
 
 * **Subduction Intraslab**
 
-A GMPE is then defined for each tectonic region type involved by the seismogenic sources model.
+A GMPE is then defined for each tectonic region type involved by the seismogenic source model.
 
-Epistemic uncertainties for both the seismogenic sources model and the GMPEs are defined in terms of logic trees. 
+**Epistemic uncertainties** for both the seismogenic source model and the GMPEs are defined in terms of **logic trees**. A logic tree consist of a number of **branching levels**, each containing one or more **branch sets**. A branch sets defines one or more **branches**, each describing a particular type of uncertainty. 
+rtainties
 
 [[Notes | http://opengem.plansthis.com/9]] 
 
