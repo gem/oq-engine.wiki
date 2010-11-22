@@ -1,4 +1,10 @@
-Spatially Correlated Ground Motion Fields (GMF) are GMFs that account for the correlation of the uncertainty in the ground motion at pairs of sites (i.e. two sites at a given distance from the fault that are close together are more like to have similar levels of ground shaking than two sites that are at the same distance from the fault but are far apart).
+The ground motion field calculator allows computing ground motion values from a single earthquake rupture. The calculator provides the options to compute:
+
+* **median** ground motion field
+
+* **uncorrelated** ground motion field
+
+* **correlated** ground motion field (using the Jayaram and Backer correlation model ("Correlation model for spatially distributed ground-motion intensities", Nirmal Jayaram and Jack W. Baker, Earthquake Engng. Struct. Dyn (2009))
 
 [[Notes | http://opengem.plansthis.com/8]] 
 
