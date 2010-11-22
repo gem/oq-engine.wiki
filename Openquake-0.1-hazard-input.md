@@ -1,14 +1,33 @@
-The Hazard input consist in a seismic hazard model entailing the definition of one or more **seismogenic source models**, and one or more **ground motion prediction equations (GMPEs)** organized in a logic tree structure accounting for **epistemic uncertainties**.
+The Hazard input consists in a seismic hazard model entailing the definition of one or more **seismogenic source models**, and one or more **ground motion prediction equations (GMPEs)** organized in a logic tree structure accounting for **epistemic uncertainties**.
 
-A seismogenic source model consists of a collection of seismogenic sources. Four source typologies are considered:
+A seismogenic source model consists of a collection of seismogenic sources. Each source is characterized by three common parameters: **ID**, **name**, and a **tectonic region type**. Four source typologies are considered:
  
-* **Area** (a polygonal geographic region with uniform seismicity parameters)
+* **Area** (a polygonal geographic region with uniform seismicity parameters). An area source is characterized by the following parameters:
+   * region outer border
+   * one or more **magnitude frequency distributions**, each associated to a **focal mechanism**
+   * average top of rupture depth versus magnitude
+   * average hypocentral depth
 
-* **Grid** (arbitrarily shaped grid with varying seismicity parameters)
+* **Grid** (arbitrarily shaped grid with varying seismicity parameters). A grid source is defined in terms of multiple point sources, each characterized by the following parameters:
+   * location coordinates
+   * one or more **magnitude frequency distributions**, each associated to a **focal mechanism**
+   * average top of rupture depth versus magnitude
+   * average hypocentral depth
 
-* **Simple Fault** (rectangular 3D surface for simple fault representation)
+* **Simple Fault** (rectangular 3D surface for simple fault representation). The required parameters are:
+
+   * **fault trace** coordinates
+   * ** fault dip angle**
+   * ** fault rake angle**
+   * **lower seismogenic depth**
+   * **upper seismogenic depth**
+   * **magnitude frequency distribution**
 
 * **Complex Fault** (irregular 3D surface for complex fault representation)
+   * **fault top edge** coordinates
+   * **fault bottom edge** coordinates
+   * ** fault rake angle**
+   * **magnitude frequency distribution**
 
 Each seismogenic source is associated to a **tectonic region type**. The supported tectonic region types are:
 
