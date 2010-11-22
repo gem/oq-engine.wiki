@@ -1,18 +1,11 @@
-The Stochastic Event Set Generator is required for the Ground Motion Fields calculator.
+The stochastic event set generator computes a synthetic catalog of ruptures for a given source model, in a given time span, assuming a Poissonian temporal occurrence model.
 
 [[Notes | http://opengem.plansthis.com/7)]] 
 
 * Assumptions
-    * The Ground Motion Fields calculator requires a Stochastic Event Set
 
 * Design
 
-Still to be added
-
-* User stories:
-    * Identify, isolate and group OpenSHA core functionalities for ERF creation.
-    * Identify, isolate and group OpenSHA core functionalities for classic PSHA calculation.
+* User stories
 
 * Suggested Implementation
-
-Still to be added
