@@ -1,10 +1,6 @@
-The hazard curve calculator computes **hazard curves** (probabilities of exceedence for a set of ground motion values in a given **time span**) for a list of sites taking as input data:
+The hazard curve calculator computes **hazard curves** (probabilities of exceedence for a set of ground motion values in a given **time span**) for a list of sites taking as input data a **seismogenic source model** and a set of **GMPEs** for each **tectonic region type** involved by the source model
 
-* **seismogenic source model**
-
-* set of **GMPEs** for each **tectonic region type** involved by the source model
-
-[notes]] 
+[[notes]] 
 
 * Assumptions
 The calculator computes hazard curves following the approach of Field et al. 2003 (Field, E.H., T.H. Jordan, and C.A. Cornell (2003), OpenSHA: A Developing Community-Modeling Environment for Seismic Hazard Analysis, Seismological Research Letters, 74, no. 4, p. 406-419.).
