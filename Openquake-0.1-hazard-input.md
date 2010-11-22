@@ -22,7 +22,7 @@ Each seismogenic source is associated to a **tectonic region type**. The support
 
 At least one GMPE is required for each tectonic region type involved by the seismogenic source model.
 
-Both the source models and the GMPEs are organized in a logic tree structure allowing the definition of epistemic uncertainties. A logic tree is defined in terms of a number of **branching levels**, each containing one or more **branch sets**. A branch sets defines one or more **branches**, each defining an uncertainty value. 
+Both the source models and the GMPEs are organized in a logic tree structure allowing the definition of epistemic uncertainties. A logic tree consists of one or more **branching levels**, each containing one or more **branch sets**. A branch sets contains one or more **branches**, each defining an uncertainty value. 
 
 To describe epistemic uncertainties in the seismogenic source model, multiple (alternative) source models can be defined in the first branching level. Subsequent branching levels can be used to describe uncertainties on specific parameters the seismogenic sources depend upon.
 
