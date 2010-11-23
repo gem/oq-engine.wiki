@@ -25,6 +25,8 @@
 * [[OpenQuake-0.1-Hazard-Ground_Motion_Field_Calculator]]
 
 ###Release 0.3
+* [[OpenQuake-0.3-Hazard-Disaggregation_Calculator]]
+* [[OpenQuake-0.3-Hazard-Uniform_Hazard_Spectrum_Calculator]]
 * [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Data_Visualization_Tool_Set]]
 * [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Input_Creation_Tool_Active_Faults]]
 
