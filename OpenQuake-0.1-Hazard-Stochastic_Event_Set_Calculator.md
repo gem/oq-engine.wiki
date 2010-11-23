@@ -11,3 +11,5 @@ The specified source model and time span are used to compute the corresponding *
 * User stories
 
 * Suggested Implementation
+
+Back to [[Blue Prints |BluePrints]]
