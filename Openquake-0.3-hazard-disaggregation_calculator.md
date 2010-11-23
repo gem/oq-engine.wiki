@@ -1,1 +1,9 @@
-The disaggregation calculator disaggregates an intensity measure level in a site location in terms of rupture magnitude, distance, and ground motion truncation level (epsilon). The input is represented by an earthquake rupture forecast and a set of ground motion prediction equations, for each tectonic region type implied by the source model.
+The disaggregation calculator given:
+* An Earthquake Rupture Forecast Logic Tree
+* A GMPE Logic Tree
+* One site 
+* A scalar parameter descriptive of ground motion intensity (i.e. IML) with a specified probability of exceedance in a given time span 
+computes the relative contribution to this hazard value for distinct combinations of 
+* rupture magnitude
+* source-site distance 
+* normalized residual of gm (epsilon). 
