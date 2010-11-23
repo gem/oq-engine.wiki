@@ -1,1 +1,1 @@
-The disaggregation calculator disaggregates an intensity measure level in a site location in terms of rupture magnitude, distance, and ground motion truncation level (epsilon)
+The disaggregation calculator disaggregates an intensity measure level in a site location in terms of rupture magnitude, distance, and ground motion truncation level (epsilon). The input is represented by an earthquake rupture forecast and a set of ground motion prediction equations, for each tectonic region type implied by the source model.
