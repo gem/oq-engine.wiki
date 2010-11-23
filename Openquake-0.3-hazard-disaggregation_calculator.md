@@ -17,3 +17,5 @@ On the contrary, geographic disaggreation provides contributions for different c
 2. Longitude of the point on the rupture used to compute the distance from the site
 3. Latitude of the point on the rupture used to compute the distance from the site
 4. Normalized residual of gm (epsilon). 
+
+Back to [[Blue prints|BluePrints]]
