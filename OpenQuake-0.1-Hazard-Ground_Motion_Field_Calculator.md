@@ -1,10 +1,10 @@
-The ground motion field calculator, given a single earthquake rupture, computes values of a scalar parameter - descriptive of ground motion intensity (e.g. Peak Ground Acceleration) - for a set of sites. The calculator provides the options to compute:
+The ground motion field calculator computes values of a scalar parameter - descriptive of ground motion intensity (e.g. Peak Ground Acceleration) - for a set of sites, given a single earthquake rupture. The calculator provides the options to compute:
 
-* **median** ground motions
+* **median** ground motion 
 
-* **uncorrelated** ground motions
+* **uncorrelated** ground motion
 
-* **spatially correlated** ground motions using the Jayram and Baker correlation model (Jayaram, N., J. W. Baker (2009). "Correlation model for spatially distributed ground-motion intensities", Earthquake Eng. Struct. Dyn, DOI: 10.1002/eqe.922)
+* **spatially correlated** ground motion using the Jayram and Baker correlation model (Jayaram, N., J. W. Baker (2009). "Correlation model for spatially distributed ground-motion intensities", Earthquake Eng. Struct. Dyn, DOI: 10.1002/eqe.922)
 
 [[Notes | http://opengem.plansthis.com/8]] 
 
@@ -26,5 +26,3 @@ Still needed
 * Suggested Implementation
 
 Still needed
-
-Back to [[BluePrints|Blue Prints]]
