@@ -1,14 +1,14 @@
-The disaggregation calculator given:
+The disaggregation calculator, given:
 
 1. An Earthquake Rupture Forecast Logic Tree
 2. A GMPE Logic Tree
 3. One site 
 4. A scalar parameter descriptive of ground motion intensity (i.e. IML) with a specified probability of exceedance in a given time span 
 
-computes the contributions to this value of hazard provided by discrete combinations of basic parameters considered in hazard calculation
+computes the contributions to this value of hazard for discrete combinations of basic parameters considered in hazard calculation
 (e.g. magnitude, rupture-site distance)
 
-The most typical representation of disaggreation results contains contributions to a fixed value of hazard (e.g. PGA with 10% probability of exceedance in 50 years) for different combinations of: 
+The most typical representation of disaggreation results shows contributions to a fixed value of hazard (e.g. PGA with 10% probability of exceedance in 50 years) for different combinations of: 
 
 1. Rupture magnitude
 2. Rupture-site distance 
