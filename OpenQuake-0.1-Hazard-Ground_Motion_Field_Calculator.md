@@ -1,4 +1,4 @@
-The ground motion field calculator allows computing ground motion values from a single earthquake rupture. The calculator provides the options to compute:
+The ground motion field calculator, given a single earthquake rupture, computes values of a scalar parameter - descriptive of ground motion intensity (e.g. Peak Ground Acceleration) - for a set of sites. The calculator provides the options to compute:
 
 * **median** ground motion field
 
