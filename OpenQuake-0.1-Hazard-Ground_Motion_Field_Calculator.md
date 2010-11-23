@@ -4,7 +4,7 @@ The ground motion field calculator computes values of a scalar parameter - descr
 
 * **uncorrelated** ground motion
 
-* **spatially correlated** ground motion using the Jayram and Baker correlation model (Jayaram, N., J. W. Baker (2009). "Correlation model for spatially distributed ground-motion intensities", Earthquake Eng. Struct. Dyn, DOI: 10.1002/eqe.922)
+* **spatially correlated** ground motion using the Jayaram and Baker correlation model (Jayaram, N., J. W. Baker (2009). "Correlation model for spatially distributed ground-motion intensities", Earthquake Eng. Struct. Dyn, DOI: 10.1002/eqe.922)
 
 [[Notes | http://opengem.plansthis.com/8]] 
 
