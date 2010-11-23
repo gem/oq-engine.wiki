@@ -1,0 +1,1 @@
+The disaggregation calculator disaggregates an intensity measure level in a site location in terms of rupture magnitude, distance, and ground motion truncation level (epsilon)
