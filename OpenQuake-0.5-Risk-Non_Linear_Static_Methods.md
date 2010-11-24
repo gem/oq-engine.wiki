@@ -17,3 +17,6 @@ Using a spectrum (e.g: acceleration, displacement)  provided by the hazard engin
     * Calculate absolute losses against a damage state, using consequence functions
 
 * Suggested Implementation
+
+
+Back to [[Blue prints|BluePrints]]
