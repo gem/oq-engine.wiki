@@ -15,3 +15,6 @@ The MONTE CARLO approach allows the treatment of complex logic trees, where the 
 * User stories
 
 * Suggested Implementation
+
+
+Back to [[Blue prints|BluePrints]]
