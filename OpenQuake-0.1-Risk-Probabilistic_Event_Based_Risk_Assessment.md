@@ -22,3 +22,6 @@ The risk engine starts by computing the losses for each ground motion field, and
     * Compute mean loss / loss ratio map in probabilistic assessment.
 
 * Suggested Implementation
+
+
+Back to [[Blue prints|BluePrints]]
