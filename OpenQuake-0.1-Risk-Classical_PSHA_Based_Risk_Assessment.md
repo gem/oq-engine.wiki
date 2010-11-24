@@ -16,3 +16,6 @@ The GEM Risk calculator is capable of computing losses due to all the possible s
     * Calculate PO from PE for loss and loss ratio curves.
 
 * Suggested Implementation
+
+
+Back to [[Blue prints|BluePrints]]
