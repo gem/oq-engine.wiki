@@ -50,7 +50,7 @@ Tectonic region types can be of five typologies:
 
 A ground motion model is expressed as a set of **ground motion prediction equations (GMPEs)** each corresponding to a tectonic region type defined in the seismicity source model. In the simplest case where only one tectonic region type is considered, the ground motion model will be defined by only one GMPE.
 
-Epistemic uncertainties (expressing scientific uncertainties due to limited data and knowledge) are expressed through logic tree structures. A logic tree consists of one or more **branching levels**, each containing one or more **branch sets**. A branch sets contains one or more **branches**, each defining an uncertainty value. 
+Epistemic uncertainties (expressing scientific uncertainties due to limited data and knowledge) are expressed through a logic tree structure. A logic tree consists of one or more **branching levels**, each containing one or more **branch sets**. A branch sets contains one or more **branches**, each defining an uncertainty value. 
 
 To describe epistemic uncertainties in the seismicity source model, multiple (alternative) source models can be defined in the first branching level. Subsequent branching levels can be used to describe uncertainties on specific parameters the seismogenic sources depend upon. In particular uncertainties on magnitude frequency distribution parameters can be defined.
 
