@@ -31,3 +31,6 @@ To design schemas effectively it could be suggested to begin by defining high le
 
 * Summary
 The shaML refactoer to nrML is a work in progress as the requirements for implementation continue to evolve. 
+
+
+Back to [[Blue prints|BluePrints]]
