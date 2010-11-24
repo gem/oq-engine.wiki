@@ -31,3 +31,6 @@ Each of the above mentioned products is calculated for all the models calculated
 * User stories
 
 * Suggested Implementation
+
+
+Back to [[Blue prints|BluePrints]]
