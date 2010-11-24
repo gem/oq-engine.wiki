@@ -1,6 +1,6 @@
-The Hazard input consists in a seismic hazard model entailing the definition of one or more **seismogenic source models**, and one or more **ground motion prediction equations (GMPEs)** organized in a logic tree structure accounting for **epistemic uncertainties**.
+The Hazard input consists in a seismic hazard model entailing the definition of one or more **source seismicity models**, and one or more **ground motion models)** both organized in a logic tree structure accounting for **epistemic uncertainties**.
 
-A seismogenic source model consists of a collection of seismogenic sources. Each source is characterized by three common parameters: ID, name, and a tectonic region type. Four source typologies are considered:
+A source seismicity model consists of a collection of seismic sources. Each source is characterized by three common parameters: ID, name, and a tectonic region type. Four source typologies are considered:
  
 * **Area** (a polygonal geographic region with uniform seismicity parameters). An area source is characterized by the following parameters:
    * region outer border
@@ -15,7 +15,6 @@ A seismogenic source model consists of a collection of seismogenic sources. Each
    * average hypocentral depth
 
 * **Simple Fault** (rectangular 3D surface for simple fault representation). The required parameters are:
-
    * fault trace coordinates
    * dip angle
    * rake angle
@@ -29,7 +28,13 @@ A seismogenic source model consists of a collection of seismogenic sources. Each
    * fault rake angle
    * magnitude frequency distribution
 
-Magnitude frequency distribution can be of three types: **truncated Gutenberg-Richter**, **Gaussian**, or a generic evenly-discretized, incremental magnitude frequency distribution.
+Magnitude frequency distribution can be of three types: 
+
+1. Numbered list item**truncated Gutenberg-Richter**
+1. Numbered list item item**Gaussian**
+1. Numbered list item generic evenly-discretized, incremental magnitude frequency distribution
+
+While simple fault and complex fault sources can assume all the three types of magnitude frequency distributions, area sources and grid sources can assume only type 1) and 1)
 
 Each seismogenic source is associated to a **tectonic region type**. The supported tectonic region types are:
 
