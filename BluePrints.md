@@ -32,7 +32,7 @@
 
 ###Release 0.5
 * [[OpenQuake-0.5-Hazard-Modeller's_Toolkit_Active_Faults]]
-* [[OpenQuake-0.5-Hazard-Modeller's_Instrumental_Seismicity]]
+* [[OpenQuake-0.5-Hazard-Modeller's_Toolkit_Instrumental_Seismicity]]
 
 ###Release 0.7
 * [[OpenQuake-0.7-Hazard-Modeller's_Toolkit_Strain_Rate_Model]]
