@@ -1,19 +1,15 @@
-Welcome to the OpenQuake wiki!
+*Welcome to the OpenQuake wiki!*
 
 OpenQuake software provides calculation and assessment of seismic hazard, risk and socio-economic impact of earthquakes via the data, methods and standards that are being developed by GEM and its collaborators on global and regional scale.
 
-The system wide blueprints can be found here: "https://github.com/gem/openquake/wiki/BluePrints":https://github.com/gem/openquake/wiki/BluePrints
+* The system wide blueprints can be found here: "https://github.com/gem/openquake/wiki/BluePrints":https://github.com/gem/openquake/wiki/BluePrints
+* If you're a developer, your tasks are here: "http://www.pivotaltracker.com/projects/100870":http://www.pivotaltracker.com/projects/100870
+* The code review tool is here: "http://gemreview.appspot.com/":http://gemreview.appspot.com/
+* Our continuous integration environment is here: "http://opengem.globalquakemodel.org":http://opengem.globalquakemodel.org
+* Current documentation is "http://opengem.globalquakemodel.org/docs/":http://opengem.globalquakemodel.org/docs/
 
-If you're a developer, your tasks are here: "http://www.pivotaltracker.com/projects/100870":http://www.pivotaltracker.com/projects/100870
+To get involved in OpenQuake, please join us on IRC (irc.freenode.net) in "the #openquake channel":irc://irc.freenode.net#openquake. We also make extensive use of "our mailing list":http://groups.google.com/group/openquake-dev
 
-The code review tool is here: "http://gemreview.appspot.com/1/show":http://gemreview.appspot.com/1/show
+*Archive*
 
-Our continuous integration environment (will be) here: "http://opengem.globalquakemodel.org":http://opengem.globalquakemodel.org
-
-And the proposed system architecture is here: [[SystemArchitecture]]
-
-
-!http://www.globalquakemodel.org/system/files/images/Implementation_June2010-web-72.jpg!
-
-
-[[IT Review | it-review]] - 28-30 June, 2010
+There was a three-day review of the GEM1 architecture, software, and IT methodologies performed in Zurich 28-30 of June, 2010. Notes from this review are under [[IT Review | it-review]].
