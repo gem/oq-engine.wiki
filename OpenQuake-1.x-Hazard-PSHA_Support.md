@@ -17,3 +17,6 @@ This will be the first re-factoring of OpenSHA. Once re-factoring, openSHA shall
 
 * Summary
     * Refactor the existing OpenSHA codebase into a lightweight library, which can be used to provide these core functionalities
+
+
+Back to [[Blue prints|BluePrints]]
