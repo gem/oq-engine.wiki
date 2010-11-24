@@ -20,3 +20,6 @@ The design of the component or model is described in detail here. Use complete s
 * Suggested Implementation
 
 The model should integrate into OpenQuake as a set of models similar to the existing Hazard & Risk models. It should be possible to run as a sub-task in an existing openquake / RiskLib job.
+
+
+Back to [[Blue prints|BluePrints]]
