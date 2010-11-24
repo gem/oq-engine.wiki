@@ -30,9 +30,9 @@ A seismicity source model consists of a collection of seismic sources. Each sour
 
 A magnitude frequency distribution can be of three types: 
 
-1. Numbered list item **truncated Gutenberg-Richter**
-1. Numbered list item **Gaussian**
-1. Numbered list item generic evenly-discretized, incremental magnitude frequency distribution
+1.  **truncated Gutenberg-Richter**
+1.  **Gaussian**
+1.  generic evenly-discretized, incremental magnitude frequency distribution
 
 While simple fault and complex fault sources can assume all the three types of magnitude frequency distributions, area sources and grid sources can assume only type 1 and 3.
 
