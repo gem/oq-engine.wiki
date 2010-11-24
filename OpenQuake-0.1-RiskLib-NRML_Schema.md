@@ -1,4 +1,4 @@
-One of the goal of GEM is to implement a standard format for data exchange for Risk and Hazard. GEM inherited shaml from that was developed during GEM1 but never went through a "formal" review process. In order to meet the objective it has been determined that a nrml schema be developed in order to encompass a wide variety of risk and hazard data formats. 
+One of the goal of GEM is to implement a standard format for data exchange for Risk and Hazard. GEM inherited shaml from that was developed during GEM1 but never went through a "formal" review process. In order to meet the objective it has been determined that a NRML schema be developed in order to encompass a wide variety of risk and hazard data formats. 
 
 [[Notes | http://opengem.plansthis.com/10]] 
 
