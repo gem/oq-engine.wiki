@@ -17,3 +17,6 @@ The design of the component or model is described in detail here. Use complete s
 * Suggested Implementation
 
 Describe here how the component or module will be implemented. Please be detailed, but note that it is only a suggestion, actual implementation details will be hammered out at the Design Summit and also on the mailing list. Use complete sentences and paragraph breaks.
+
+
+Back to [[Blue prints|BluePrints]]
