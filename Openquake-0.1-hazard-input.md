@@ -65,3 +65,6 @@ To describe epistemic uncertainties in the ground motion model, a logic tree con
 * User stories
 
 * Suggested Implementation
+
+
+Back to [[Blue prints|BluePrints]]
