@@ -1,14 +1,14 @@
-The Hazard input consists in a seismic hazard model entailing the definition of one or more **source seismicity models**, and one or more **ground motion models)** both organized in a logic tree structure accounting for **epistemic uncertainties**.
+The Hazard input consists in a seismic hazard model entailing the definition of one or more **seismicity source models**, and one or more **ground motion models** both organized in a logic tree structure accounting for **epistemic uncertainties**.
 
-A source seismicity model consists of a collection of seismic sources. Each source is characterized by three common parameters: ID, name, and a tectonic region type. Four source typologies are considered:
+A seismicity source model consists of a collection of seismic sources. Each source is characterized by three common parameters: ID, name, and a tectonic region type. Four source typologies are considered:
  
-* **Area** (a polygonal geographic region with uniform seismicity parameters). An area source is characterized by the following parameters:
+* **Area** (a polygonal geographic region with uniform seismicity). An area source is characterized by the following parameters:
    * region outer border
    * one or more magnitude frequency distributions, each associated to a focal mechanism
    * average top of rupture depth versus magnitude
    * average hypocentral depth
 
-* **Grid** (arbitrarily shaped grid with varying seismicity parameters). A grid source is defined in terms of multiple point sources, each characterized by the following parameters:
+* **Grid** (arbitrarily shaped grid with varying seismicity). A grid source is defined in terms of multiple point sources, each characterized by the following parameters:
    * location coordinates
    * one or more magnitude frequency distributions, each associated to a focal mechanism
    * average top of rupture depth versus magnitude
@@ -28,15 +28,15 @@ A source seismicity model consists of a collection of seismic sources. Each sour
    * fault rake angle
    * magnitude frequency distribution
 
-Magnitude frequency distribution can be of three types: 
+A magnitude frequency distribution can be of three types: 
 
 1. Numbered list item**truncated Gutenberg-Richter**
 1. Numbered list item item**Gaussian**
 1. Numbered list item generic evenly-discretized, incremental magnitude frequency distribution
 
-While simple fault and complex fault sources can assume all the three types of magnitude frequency distributions, area sources and grid sources can assume only type 1) and 1)
+While simple fault and complex fault sources can assume all the three types of magnitude frequency distributions, area sources and grid sources can assume only type 1 and 3.
 
-Each seismogenic source is associated to a **tectonic region type**. The supported tectonic region types are:
+Tectonic region types can be of five typologies:
 
 * **Shallow Active Crust**
 
@@ -46,11 +46,13 @@ Each seismogenic source is associated to a **tectonic region type**. The support
 
 * **Subduction Intraslab**
 
-At least one GMPE is required for each tectonic region type involved by the seismogenic source model.
+* **Volcanic**
 
-Both the source models and the GMPEs are organized in a logic tree structure allowing the definition of epistemic uncertainties. A logic tree consists of one or more **branching levels**, each containing one or more **branch sets**. A branch sets contains one or more **branches**, each defining an uncertainty value. 
+A ground motion model is expressed as a set of **ground motion prediction equations (GMPEs)** each corresponding to a tectonic region type defined in the seismicity source model. In the simplest case where only one tectonic region type is considered, the ground motion model will be defined by only one GMPE.
 
-To describe epistemic uncertainties in the seismogenic source model, multiple (alternative) source models can be defined in the first branching level. Subsequent branching levels can be used to describe uncertainties on specific parameters the seismogenic sources depend upon. In particular uncertainties on magnitude frequency distribution parameters can be defined.
+Epistemic uncertainties (expressing scientific uncertainties due to limited data and knowledge) are expressed through logic tree structures. A logic tree consists of one or more **branching levels**, each containing one or more **branch sets**. A branch sets contains one or more **branches**, each defining an uncertainty value. 
+
+To describe epistemic uncertainties in the seismicity source model, multiple (alternative) source models can be defined in the first branching level. Subsequent branching levels can be used to describe uncertainties on specific parameters the seismogenic sources depend upon. In particular uncertainties on magnitude frequency distribution parameters can be defined.
 
 To describe epistemic uncertainties in the ground motion model, a logic tree consisting of a single branching level describing the possible GMPEs is defined for each tectonic region type.
 
