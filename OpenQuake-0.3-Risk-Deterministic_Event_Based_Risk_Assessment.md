@@ -22,3 +22,6 @@ It requires a ground-motion field (GMF), discrete vulnerability functions and ex
 
 
 * Suggested Implementation
+
+
+Back to [[Blue prints|BluePrints]]
