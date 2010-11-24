@@ -19,3 +19,5 @@ This design proposes four components set of ground motion fields (GMF), probabil
 
 * Suggested Implementation
 
+
+Back to [[Blue prints|BluePrints]]
