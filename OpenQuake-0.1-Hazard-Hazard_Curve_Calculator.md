@@ -17,3 +17,6 @@ The seismogenic source model, together with the time span, is used to compute th
 * Identify, isolate and group OpenSHA core functionalities for classic PSHA calculation
 
 * Suggested Implementation
+
+
+Back to [[Blue prints|BluePrints]]
