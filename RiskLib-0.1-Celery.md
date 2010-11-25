@@ -7,3 +7,5 @@ The broker delivers tasks to the worker servers. A worker server is a networked 
 The result of the task can be stored for later retrieval (called its “tombstone”).
 
 You can find more information at: [[http://ask.github.com/celery/index.html]]
+
+Back to [[Blue prints|BluePrints]]
