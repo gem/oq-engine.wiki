@@ -76,9 +76,5 @@
 * [[SEI_Lib 0.5 Capital_Stock_Model]]
 
 ###Release 0.7
-* [[SEI_Lib-0.7-Macro_Economy_Segment_Calculator]]
-
-
-
-
-
+* [[SEI_Lib-0.7-Macro_Economy_Segment_Calculator_Capabilities]]
+* [[SEI_Lib-0.7-Macro_Economy_Segment_Calculator_Social_well-being]]
