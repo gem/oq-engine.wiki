@@ -1,4 +1,6 @@
-This is where you type your two or three sentence summary of the design goal. 
+The choice of sub-­components departs from the ultimate goal of relating natural physical phenomena with individual welfare. More specifically, SEIM structure is devised with the question in mind of how social and economic variables are affected by seismic events, and how they are influenced by means of policy intervention. Social well-­being refers to the ability of individuals to conduct a 'well-lived life' as a reset of having a chance to get integrated into society, contribute to it's progress, attain personal goals, achieve social coherence and gain social acceptance. Clearly, these prospects may be jeopardized by disruptive, large scale shocks, such as seismic events, and attempts should be made to model them.
+
+At the macroeconomic level, many indicators are commonly used as proxies for the average well being of agent in an economy, including per capita values of GDP, GNP, National Disposable Income, etc. Also, insofar as the possibilities of sustaining and increasing people's welfare over time depend upon a much necessary macro-stability, the SEIM Social well-­ being sub-­component should incorporate elements from the fiscal, real, monetary and the external sector.  
 
 [[link_to_notes (this goes to etherpad)]] 
 
