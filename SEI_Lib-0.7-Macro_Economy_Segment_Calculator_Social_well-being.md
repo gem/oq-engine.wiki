@@ -4,6 +4,8 @@ At the macroeconomic level, many indicators are commonly used as proxies for the
 
 [[http://www.globalquakemodel.org/system/files/images/Macroeconomic segment, within the Social well-­being Sub-­component.png]]
 
+[[http://www.globalquakemodel.org/system/files/images/Individual Behaviour segment, within the Social well-­being Sub-­ component.png]]
+
 [[link_to_notes (this goes to etherpad)]] 
 
 * Assumptions
