@@ -6,14 +6,18 @@
 
 ##RiskLib
 
-###Release 0.1
-* [[OpenQuake-0.1-RiskLib-Parsing]] 
+###Release 0.1 
+* [[OpenQuake-0.1-RiskLib-Celery]]
+* [[OpenQuake-0.1-RiskLib-Job]]
 * [[OpenQuake-0.1-RiskLib-Jobber]]
 * [[OpenQuake-0.1-RiskLib-Parallel_Computation]]
+* [[OpenQuake-0.1-RiskLib-Parsing]]
 * [[OpenQuake-0.1-RiskLib-NRML_Schema]]
 
 ###Release 0.3
-* [[OpenQuake-0.3-API]]
+* [[OpenQuake-0.3-RiskLib-API]]
+* [[OpenQuake-0.3-RiskLib-Hazard_Basic_Framework]]
+* [[OpenQuake-0.3-RiskLib-Risk_Basic_Framework]]
 
 ##Hazard
 ###Release 0.1
