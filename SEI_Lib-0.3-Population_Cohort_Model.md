@@ -12,7 +12,7 @@ Population and their characteristics, together with the value and characteristic
 
 * Design
 
-Population is broken down
+The Population Cohort Model consists of a population matrix, which represent the population (stock) at a given point of time, geographically  disaggregated (grids) with their individual components set of attributes (age, gender, education status, etc) which is re-estimated at every point of time (year-by-year basis) based on initial characteristics, assumptions regarding demographic variables (fertility rate, mortality rate, intra and international migration patterns) social and economic inputs and effects of policies. The model allows for the effect of socio-economic shocks and those originated in the natural World (natural hazards) via their impact on population stocks and other variables.
 
 * User stories:
     * Some user should be able to  X.
