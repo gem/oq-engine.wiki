@@ -14,15 +14,42 @@ Policy:
  - Data policy
  - Source code licenses and contributor agreements
  - Support, etc.
- - Code of conduct: http://freenode.net/channel_guidelines.shtml
+ - Code of conduct: [[http://freenode.net/channel_guidelines.shtml]]
 
 - The document audience should be able to:
    - Decide to engage with GEM
    - Select a level and direction of engagement
-   - Find and start using the right tools to do so.
+   - Find and start using the right tools to do so
 
 - Communication Systems:
    - Wiki: [[https://github.com/gem/openquake/wiki]]
    - Mailing lists: development@openquake.org - automated access?
    - Internet Relay Chat (IRC): freenode #openquake
-   - Github source code repository: [[https://github.com/gem/openquake]] To gain access to the project, create a Github account and connect to the openquake project
+   - Github source code repository: [[https://github.com/gem/openquake]] To gain access to the project, create a Github account and connect to the openquake project.
+
+##Events:
+OpenQuake facilitates a number of events annually to work with our partners to build relations, promote Open Source Community and the directions of OpenQuake.These functions are a great opportunity to meet our partners.
+    * Design summits: TBA
+    * Periodic hackathons (OpenQuake)
+    * Participation in RHoK events: TBA
+    * IT Reviews (6 months) as required
+
+##Specific Partnerships (see appendix A):
+(See the Jakarta Accords [[http://drrlabs.org/Jakarta-20Workshop]] )
+
+- TWB
+- AIFDR
+
+##Collaborators (see appendix B):
+(See the  Jakarta Accords [[http://drrlabs.org/Jakarta-20Workshop]] )
+ - GeoNode 
+
+##Several open source projects:
+
+ - OpenQuake. OpenQuake is used to make assessment of seismic hazard, seismic risk and socio-economic impact of earthquakes. Please refer to Appendix C for a high level architecture diagram.
+ - RiskLib. RiskLib consists of the eventual refactoring of risk-generic libraries from the openquake project, see Appendix C.
+ - Risk data services:
+   - GED
+   - Vulnerability Function Data Service
+   - Consequences Data Service
+- NRML Format. A key goal of GEM is to implement a standard format for data exchange for Risk and Hazard. In order to meet the objective it has been determined that a NRML schema be developed in order to encompass a wide variety of risk and hazard data formats (see http://opengem.globalquakemodel.org/docs/schema.html )
