@@ -7,3 +7,22 @@ OpenQuake software provides calculation and assessment of seismic hazard, risk a
  
 Document Audience:
 The audience for this document will be anyone from the Understanding Risk Community and/or the greater hazard and risk mitigation community. These include students, researchers, educators, developers, policy makers, and key funders. Members of the Open Source Community will also have interests due to the FOSS platform. If you feel that you or your organization could benefit form a collaboration or partnership with this project please contact us at info@openquake.org.
+
+##How we engage with our community:
+
+Policy:
+ - Data policy
+ - Source code licenses and contributor agreements
+ - Support, etc.
+ - Code of conduct: http://freenode.net/channel_guidelines.shtml
+
+- The document audience should be able to:
+   - Decide to engage with GEM
+   - Select a level and direction of engagement
+   - Find and start using the right tools to do so.
+
+- Communication Systems:
+   - Wiki: [[https://github.com/gem/openquake/wiki]]
+   - Mailing lists: development@openquake.org - automated access?
+   - Internet Relay Chat (IRC): freenode #openquake
+   - Github source code repository: [[https://github.com/gem/openquake]] To gain access to the project, create a Github account and connect to the openquake project
