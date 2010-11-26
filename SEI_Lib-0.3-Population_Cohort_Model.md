@@ -3,11 +3,11 @@ Population and their characteristics, together with the value and characteristic
 [[link_to_notes (this goes to etherpad)]] 
 
 * Assumptions
-    * The regional data is in two different resolutions. 
+    * The disaggregated data is in two different resolutions: One at defined by geographic coordinates, and other by geo-political criteria.
     * The Population Cohort Model will use as inputs the information from Seismic Risk & Hazard and socio economic (demographic) assumptions.
     * The Population Cohort Model will have the capacity to use inputs from other Risks & Hazards.
     * There exists a set of equations from which we can calculate time flow of population given a matrix of population seed. 
-    * The Population Cohort Model output is intended to be used as an input to the Macro Economy Segment Calculator.
+    * The Population Cohort Model output is intended to be used as an input to the Macro and Micro Economy Segment Calculator.
     * The Population Cohort Model will feed back to the Risk Model. Risk analysis of repeated seismic event over a time horizon can be calculated with data from the Population Cohort Model.
 
 * Design
