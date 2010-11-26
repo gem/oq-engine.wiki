@@ -12,7 +12,7 @@ Population and their characteristics, together with the value and characteristic
 
 * Design
 
-The design of the component or model is described in detail here. Use complete sentences and paragraph breaks. Don't describe implementation details here.
+Population is broken down
 
 * User stories:
     * Some user should be able to  X.
