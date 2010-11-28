@@ -80,7 +80,7 @@
 * [[SEI_Lib 0.5 Capital_Stock_Model]]
 
 ###Release 0.7
-* [[SEI_Lib 0.7 Model_for_the_Micro_Economy_and_Individual_Behavior]]
-* [[SEI_Lib-0.7_Model_of_the_Macro_Economy]]
-* [[SEI-Lib-0.7_Macro_Economy_Segment_Calculator_Capabilities]]
+* [[SEI_Lib-0.7-Model_for_the_Micro_Economy_and_Individual_Behavior]]
+* [[SEI_Lib-0.7-Model_of_the_Macro_Economy]]
+* [[SEI_Lib-0.7-Macro_Economy_Segment_Calculator_Capabilities]]
 
