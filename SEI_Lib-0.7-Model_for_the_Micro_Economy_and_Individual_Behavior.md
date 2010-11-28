@@ -1,20 +1,21 @@
-The choice of sub-­components departs from the ultimate goal of relating natural physical phenomena with individual welfare. More specifically, SEIM structure is devised with the question in mind of how social and economic variables are affected by seismic events, and how they are influenced by means of policy intervention. Social well-­being refers to the ability of individuals to conduct a 'well-lived life' as a reset of having a chance to get integrated into society, contribute to it's progress, attain personal goals, achieve social coherence and gain social acceptance. Clearly, these prospects may be jeopardized by disruptive, large scale shocks, such as seismic events, and attempts should be made to model them.
-
-At the macroeconomic level, many indicators are commonly used as proxies for the average well being of agent in an economy, including per capita values of GDP, GNP, National Disposable Income, etc. Also, insofar as the possibilities of sustaining and increasing people's welfare over time depend upon a much necessary macro-stability, the SEIM Social well-­ being sub-­component should incorporate elements from the fiscal, real, monetary and the external sector.  
-
-[[http://www.globalquakemodel.org/system/files/images/Macroeconomic segment, within the Social well-­being Sub-­component.png]]
+The microeconomic model uses individual’s (or household) level data for ascertaining welfare outcomes (mainly income, poverty, resource gap and inequality) based on linkages specifications for individual’s behavior and linkages to the macroeconomic model. Uni-dimensional measures of poverty are constructed, based on the Foster-Greer-Thorbecke measure. Consumption or income inequality measures are also included as well as a multi-dimensional index of poverty.
 
 [[http://www.globalquakemodel.org/system/files/images/Individual Behaviour segment, within the Social well-­being Sub-­ component.png]]
 
 [[link_to_notes (this goes to etherpad)]] 
 
 * Assumptions
-    * Assumption X
-    * Assumption Y
+    * Aggregate measures of income and consumption, from the Model for the Macro-economy can be mapped into individuals’ or household income and consumption levels.
+    * Labor outcomes from the Population cohort model can also be mapped into individuals’ or household data
+    * There exists data in two different resolutions for population: One defined geographically (by grids) and another defined geo-politically (from Household Surveys)
+    * A nationally specified and internationally comparable poverty line can be defined for countries.
+    * Microeconomic attributes of individuals and households are key elements of social vulnerability
+    * Individuals have incomplete information, and are not fully rational in their decisions concerning risk
+    * Microeconomic outcomes feed back into the model for the Macro-economy. And both Models, together considered (Social well being Sub-component) fed back into the Seismic Risk Component
 
 * Design
 
-The design of the component or model is described in detail here. Use complete sentences and paragraph breaks. Don't describe implementation details here.
+Household level data is compiled from one or (ideally) several Household Surveys, which are used to map individual characteristics within a country. Several behavioral equations (consumption, an labor market, mainly) are constructed for linking Macro and Micro outcomes. 
 
 * User stories:
     * Some user should be able to  X.
