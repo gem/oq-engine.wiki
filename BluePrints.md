@@ -39,6 +39,7 @@
 * [[OpenQuake-0.5-Hazard-Modeller's_Toolkit_Instrumental_Seismicity]]
 
 ###Release 0.7
+* [[OpenQuake-0.7-Hazard-Better-Soil-Type-Input-or-Proxy]]
 * [[OpenQuake-0.7-Hazard-Modeller's_Toolkit_Strain_Rate_Model]]
 * [[OpenQuake-0.7-Hazard-Modeller's_Toolkit_Historical_Seismicity]]
 
