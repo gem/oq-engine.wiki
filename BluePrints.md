@@ -9,7 +9,6 @@
 ###Release 0.1 
 * [[RiskLib-0.1-Celery]]
 * [[RiskLib-0.1-Job]]
-* [[RiskLib-0.1-Jobber]]
 * [[RiskLib-0.1-Parallel_Computation]]
 * [[RiskLib-0.1-Parsing]]
 * [[RiskLib-0.1-NRML_Schema]]
