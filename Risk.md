@@ -9,3 +9,5 @@
 - Loss exceedance curves (single assets and multiple assets) 
 - Loss maps (conditional loss, mean loss) 
 - Loss statistics (mean loss, standard deviation of loss etc.)
+
+Back to [[Blue prints|BluePrints]]
