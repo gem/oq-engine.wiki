@@ -12,12 +12,15 @@
 * [[RiskLib-0.1-Job]]
 * [[RiskLib-0.1-Parallel_Computation]]
 * [[RiskLib-0.1-Parsing]]
-* [[RiskLib-0.1-NRML_Schema]]
 
 ###Release 0.3
 * [[RiskLib-0.3-API]]
 * [[RiskLib-0.3-Hazard_Basic_Framework]]
 * [[RiskLib-0.3-Risk_Basic_Framework]]
+
+##[[NRML_Schema]]
+
+* [[NRML-0.1-NRML_Schema]]
 
 ##[[Hazard]]
 ###Release 0.1
