@@ -1,4 +1,3 @@
-
 **Hazard Main Component **
 
 * Earthquake Rupture Forecast Calculator – According to what has been 
@@ -9,4 +8,6 @@ described by a well defined set of parameters);
 OpenSHA HazardCurveCalculator. It computes hazard curves at a 
 specified site given an ERF, a GMPE, a Time Span and a parameter 
 representing the intensity of the motion.
+
+Back to [[Blue prints|BluePrints]]
  
