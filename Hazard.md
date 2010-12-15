@@ -6,7 +6,7 @@
 * Ground Motion Field Calculator - The ground motion field calculator, given a single earthquake rupture, computes values of a scalar parameter - descriptive of ground motion intensity (e.g. Peak Ground Acceleration) - for a set of sites.
 * Stochastic PSHA Calculator  - The stochastic PSHA calculator computes PSHA results (i.e. hazard curves) by processing the ground motion fields created from a stochastic event set (i.e. a set of seismicity realizations). Each seismicity realization contained in the stochastic event set represents a possible set of ruptures produced by the entire set of seismic sources during the time span considered for the analysis. This calculator is implemented but not fully supported (e.g. it cannot be used through the CLI). 
 
-**Main (hazard) results typologies (italic=not supported yet)**
+**Main (hazard) results typologies**
 
 - Hazard curves 
 - Hazard maps 
