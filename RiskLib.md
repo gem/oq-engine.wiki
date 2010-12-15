@@ -1,0 +1,5 @@
+**RiskLib Main Component **
+
+RiskLib is a basic engine for natural hazards risk modeling, it is a joint development of risk-related ‘apps’ that can be built on top of OpenQuake’s API, such as tools that support risk mitigation/reduction.
+
+Back to [[Blue prints|BluePrints]]
