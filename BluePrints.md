@@ -2,8 +2,8 @@
 
 -----------------------------------------------------------------
 
-* Overall [[System_Architecture]]
-* High-Level [[Release_Schedule]]
+* [[System_Architecture]]
+* [[Release_Schedule]]
 
 ##[[RiskLib]]
 
