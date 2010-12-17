@@ -1,6 +1,7 @@
 [[Blueprint-template]]
 
 The OpenQuake roadmap is a community collaboration, it's aim is to identify the potential features to be developed. Anyone from the community can add a new item to the roadmap, and anyone can join the development team and add an item, or fund core developers to build it.
+
 -----------------------------------------------------------------
 
 * [[System_Architecture]]
