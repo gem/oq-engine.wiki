@@ -1,9 +1,5 @@
 The Macroeconomic model constitutes a representation of the key aggregate outcomes of an economy, based on definitions, identities and relationships established under the System of National Accounts. Several key sectors are represented, including the Real, Monetary, External and Government Sector. Outputs from the Population and the Capital Stock Models constitute key inputs for the estimation of output via a production function. A set of behavioral equations are added to capture dynamics of markets and agents' decisions under a model specification that departs from a general equilibrium framework. The macroeconomic model constitutes a core framework for the estimation of key variables that play a central role in several tools for the analysis of social and economic impacts from seismic events, such as: SAMs, Sequential Inter Industry Models, CBAs, etc. 
 
-[[http://www.globalquakemodel.org/system/files/images/Human Capital segment, within the Capabilities Sub-­component.png]]
-
-[[http://www.globalquakemodel.org/system/files/images/Physical Capital segment within the Capabilities Sub-­component.png]]
-
 [[link_to_notes (this goes to etherpad)]] 
 
 * Assumptions
