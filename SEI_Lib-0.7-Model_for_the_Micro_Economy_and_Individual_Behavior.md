@@ -1,7 +1,5 @@
 The microeconomic model uses individual’s (or household) level data for ascertaining welfare outcomes (mainly income, poverty, resource gap and inequality) based on linkages specifications for individual’s behavior and linkages to the macroeconomic model. Uni-dimensional measures of poverty are constructed, based on the Foster-Greer-Thorbecke measure. Consumption or income inequality measures are also included as well as a multi-dimensional index of poverty.
 
-[[http://www.globalquakemodel.org/system/files/images/Individual Behaviour segment, within the Social well-­being Sub-­ component.png]]
-
 [[link_to_notes (this goes to etherpad)]] 
 
 * Assumptions
