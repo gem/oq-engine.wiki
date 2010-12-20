@@ -6,7 +6,7 @@ If you would like to create a blueprint item for the OpenQuake project the first
 
 
 * [[System_Architecture]]
-* [[Release_Schedule]]
+
 
 ##[[RiskLib]]
 
