@@ -32,7 +32,7 @@ A seismic source model consists of a collection of seismic sources. Each source 
 
 A magnitude frequency distribution can be of two types: 
 
-1.  truncated **Gutenberg-Richter***
+1.  truncated **Gutenberg-Richter**
 1.  generic evenly-discretized, incremental magnitude frequency distribution
 
 Tectonic region types can be of four typologies:
