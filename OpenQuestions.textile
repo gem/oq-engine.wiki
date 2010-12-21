@@ -1,7 +1,0 @@
-h1. Outstanding Questions
-
- * What existing open source projects (with attendant developer communities) could be co-opt'd / merged with GEM?
- * What primary test case (with attendant full-scale data set, etc) can be used to further develop / validate requirements during the next 6 months of development?
- * What sort of "requirements roadmap" can help guide this "agile" process?
- * Why Latitude X Longitude instead of Geocode?
- * Is it feasible to achieve a unified data format (for exchange as well as internal representations), or will the internal representation always be more complex than exchange format?
