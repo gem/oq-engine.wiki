@@ -30,6 +30,7 @@ If you would like to create a blueprint item for the OpenQuake project the first
 ###Release 0.1
 * [[OpenQuake-0.1-Hazard-Input]]
 * [[OpenQuake-0.1-Hazard-Output]]
+* [[OpenQuake-0.1-Hazard-Configuration_Parameters]]
 * [[OpenQuake-0.1-Hazard-Logic_Tree_Processing]]
 * [[OpenQuake-0.1-Hazard-Hazard_Curve_Calculator]]
 * [[OpenQuake-0.1-Hazard-Stochastic_Event_Set_Calculator]]
