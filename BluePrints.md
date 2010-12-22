@@ -42,18 +42,9 @@ If you would like to create a blueprint item for the OpenQuake project the first
 ###Release 0.5
 * [[OpenQuake-0.5-Hazard Modeller's Toolkit]]
 
-+++++
-
-* [[OpenQuake-0.5-Hazard-Modeller's_Toolkit_Active_Faults]]
-* [[OpenQuake-0.5-Hazard-Modeller's_Toolkit_Instrumental_Seismicity]]
-
-###Release 0.7
-* [[OpenQuake-0.7-Hazard-Better-Soil-Type-Input-or-Proxy]]
-* [[OpenQuake-0.7-Hazard-Modeller's_Toolkit_Strain_Rate_Model]]
-* [[OpenQuake-0.7-Hazard-Modeller's_Toolkit_Historical_Seismicity]]
-
 ###Release 1.x
-
+* [[OpenQuake-0.5-Hazard Modeller's Toolkit]]
+* [[OpenQuake-0.5-Site specific PSHA calculator]]
 
 ##[[Risk]]
 ###Release 0.1
