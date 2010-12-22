@@ -10,8 +10,8 @@ PSHA involves three steps:
 
 The OpenQuake Hazard Calculator allows to perform PSHA using two approaches:
 
-1) **Classical PSHA**
+1) **Classical** PSHA
 
-1) **Stochastic PSHA**
+1) **Stochastic** PSHA**
 
 The two approaches differentiate in the way the probabilistic calculation is performed.
