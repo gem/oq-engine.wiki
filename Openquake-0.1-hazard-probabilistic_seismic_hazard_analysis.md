@@ -1,11 +1,17 @@
 The goal of probabilistic seismic hazard analysis (**PSHA**) is to quantify the probability of exceeding various ground-motion levels at a site (or a map of sites) given all possible earthquakes.
 
 PSHA involves three steps: 
+
 1) specification of the seismic-hazard source model(s); 
+
 1) specification of the ground motion model(s) (attenuation relationship(s));
+
 1) the probabilistic calculation.
 
 The OpenQuake Hazard Calculator allows to perform PSHA using two approaches:
+
 1) **Classical PSHA**
+
 1) **Stochastic PSHA**
-The two approaches differentiates in the way the probabilistic calculation is performed.
+
+The two approaches differentiate in the way the probabilistic calculation is performed.
