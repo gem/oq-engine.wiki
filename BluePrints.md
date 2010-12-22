@@ -48,8 +48,8 @@ If you would like to create a blueprint item for the OpenQuake project the first
 * [[OpenQuake-0.7-Ground Motion Field Calculator]]
 
 ###Release 1.x
-* [[OpenQuake-0.5-Hazard Modeller's Toolkit]]
-* [[OpenQuake-0.5-Site specific PSHA calculator]]
+* [[OpenQuake-1.0-Hazard Modeller's Toolkit]]
+* [[OpenQuake-1.0-Site specific PSHA calculator]]
 
 ##[[Risk]]
 ###Release 0.1
