@@ -15,3 +15,5 @@ The OpenQuake Hazard Calculator performs PSHA using two alternative approaches:
 1. **Stochastic** PSHA
 
 The two approaches differentiate in the way the probabilistic calculation is performed.
+
+Back to [[Blue prints|BluePrints]]
