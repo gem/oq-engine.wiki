@@ -57,12 +57,6 @@ If you would like to create a blueprint item for the OpenQuake project the first
 * [[OpenQuake-0.7-Hazard-Modeller's_Toolkit_Historical_Seismicity]]
 
 ###Release 1.x
-* [[OpenQuake-1.x-Hazard-PSHA_Support]]
-* [[OpenQuake-1.x-Hazard-Crustal_Deformation]]
-* [[OpenQuake-1.x-Hazard-PSHA_Input_Model_Creation]]
-* [[OpenQuake-1.x-Hazard-Probabilistic_Fault_Displacement_Hazard_Analysis]]
-* [[OpenQuake-1.x-Hazard-PSHA_Based_Kinematic_Rupture_Models]]
-* [[OpenQuake-1.x-Hazard-Vector_Based_PSHA]]
 
 
 ##[[Risk]]
