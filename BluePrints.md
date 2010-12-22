@@ -39,7 +39,7 @@ If you would like to create a blueprint item for the OpenQuake project the first
 ###Release 0.3
 * [[OpenQuake-0.3-Hazard Modeller's Toolkit]]
 * [[OpenQuake-0.3-Hazard-Disaggregation_Calculator]]
-* [[OpenQuake-0.1-Hazard UHS Calculator]]
+* [[OpenQuake-Hazard UHS Calculator]]
 
 ###Release 0.5
 * [[OpenQuake-0.5-Hazard Modeller's Toolkit]]
