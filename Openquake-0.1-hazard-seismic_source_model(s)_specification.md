@@ -40,3 +40,6 @@ Tectonic region types can be of four typologies:
 * **Subduction Interface**
 
 * **Subduction Intraslab**
+
+
+Multiple seismic source models and parameters specific uncertainties can be defined using a logic tree structure.
