@@ -37,10 +37,10 @@ If you would like to create a blueprint item for the OpenQuake project the first
 
 ###Release 0.3
 * [[OpenQuake-0.3-Hazard Modeller's Toolkit]]
+* [[OpenQuake-0.3-Hazard-Disaggregation_Calculator]]
 
 +++++
 
-* [[OpenQuake-0.3-Hazard-Disaggregation_Calculator]]
 * [[OpenQuake-0.3-Hazard-Uniform_Hazard_Spectrum_Calculator]]
 * [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_PSHA_Model_Creation]]
 * [[OpenQuake-0.3-Hazard-Modeller's_Toolkit_Data_Visualization]]
