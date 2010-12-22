@@ -1,3 +1,8 @@
+The Classical PSHA involves integrating the probabilities of experiencing a particular level of a selected ground motion parameter due to the total seismicity expected to occur in a area surrounding a site of interest during a specified time span.
+
+In the OpenQuake Hazard Calculator, the Classical 
+Seismic-hazard source model(s) are specified in **Source Model Logic Tree**. Ground motion model(s) are specified in the **GMPE Logic Tree**. 
+
 
 The hazard curve calculator computes **hazard curves** (probabilities of exceedence values for a set of ground motion intensities in a given **time span**) for a list of sites, taking as input a **seismogenic source model** and a set of **GMPEs** defining the ground motion model for each **tectonic region type** involved by the source model.
 
