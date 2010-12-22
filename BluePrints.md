@@ -31,6 +31,8 @@ If you would like to create a blueprint item for the OpenQuake project the first
 * [[OpenQuake-0.1-Hazard-Input]]
 * [[OpenQuake-0.1-Hazard-Output]]
 * [[OpenQuake-0.1-Hazard-Probabilistic_Seismic_Hazard_Analysis]]
+* [[OpenQuake-0.1-Hazard-Seismic_Source_Model(s)_Specification]]
+* [[OpenQuake-0.1-Hazard-Ground_Motion_Model(s)_Specification]]
 * [[OpenQuake-0.1-Hazard-Classical_PSHA]]
 * [[OpenQuake-0.1-Hazard-Stochastic_PSHA]]
 * [[OpenQuake-0.1-Hazard-Disaggregation_Calculator]]
