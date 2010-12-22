@@ -4,13 +4,4 @@ There's a number of features we're planning to implement within the next few mon
 1. Better support the description of **Site** properties by allowing the definition of site specific parameters (e.g. VS,30).
 
 
-* Assumptions
-
-* Design
-
-* User stories
-
-* Suggested Implementation
-
-
 Back to [[Blue prints|BluePrints]]
