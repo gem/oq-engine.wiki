@@ -44,6 +44,7 @@ If you would like to create a blueprint item for the OpenQuake project the first
 * [[OpenQuake-0.5-Hazard Modeller's Toolkit]]
 
 ###Release 0.7
+* [[OpenQuake-0.7-Hazard Modeller's Toolkit]]
 * [[OpenQuake-0.7-Ground Motion Field Calculator]]
 
 ###Release 1.x
