@@ -1,4 +1,4 @@
-The OpenQuake roadmap is a community collaboration, its aim is to identify the potential features to be developed, the versions assigned are a general guideline for future development. Each 6 a Design Summit is held, where possible features for the next 6 months are discussed. Anyone from the community can add a new item to the roadmap, and anyone can join the development team and add an item, or fund core developers to build it.
+The OpenQuake roadmap is a community collaboration, its aim is to identify the potential features to be developed, the versions assigned are a general guideline for future development. Each 6 months a Design Summit is held, where possible features for the next 6 months are discussed. Anyone from the community can add a new item to the roadmap, and anyone can join the development team and add an item, or fund core developers to build it.
 
 ###Adding to the Blueprints
 
