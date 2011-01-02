@@ -12,25 +12,6 @@ If you would like to create a blueprint item for the OpenQuake project the first
 
 Please take a look at the system architecture for a complete overview of the OpenQuake architecture: [[System_Architecture]]
 
-##[[NRML_Schema]]
-
-###Release 0.1 
-* [[NRML-0.1-NRML_Schema]]
-
-##[[RiskLib]]
-
-###Release 0.1 
-* [[RiskLib-0.1-Celery]]
-* [[RiskLib-0.1-Job]]
-* [[RiskLib-0.1-Parallel_Computation]]
-* [[RiskLib-0.1-Parsing]]
-
-###Release 0.3
-* [[RiskLib-0.3-API]]
-* [[RiskLib-0.3-Hazard_Basic_Framework]]
-* [[RiskLib-0.3-Risk_Basic_Framework]]
-
-
 ##[[Hazard]]
 ###Release 0.1
 * [[OpenQuake-0.1-Hazard Input]]
@@ -88,3 +69,21 @@ Please take a look at the system architecture for a complete overview of the Ope
 * [[SEI_Lib-0.7-Model_of_the_Macro_Economy]]
 * [[SEI_Lib-0.7-Macro_Economy_Segment_Calculator_Capabilities]]
 
+
+##[[NRML_Schema]]
+
+###Release 0.1 
+* [[NRML-0.1-NRML_Schema]]
+
+##[[RiskLib]]
+
+###Release 0.1 
+* [[RiskLib-0.1-Celery]]
+* [[RiskLib-0.1-Job]]
+* [[RiskLib-0.1-Parallel_Computation]]
+* [[RiskLib-0.1-Parsing]]
+
+###Release 0.3
+* [[RiskLib-0.3-API]]
+* [[RiskLib-0.3-Hazard_Basic_Framework]]
+* [[RiskLib-0.3-Risk_Basic_Framework]]
