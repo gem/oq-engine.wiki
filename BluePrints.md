@@ -14,7 +14,7 @@ If you would like to create a blueprint item for the OpenQuake project contact u
 ###System IT Infrastructure & Architecture
 
 * [[System_Architecture]]
-* [[GEM’s IT infrastructure]]
+* [[GEM’_ IT_Infrastructure]]
 
 
 ##[[Hazard]]
