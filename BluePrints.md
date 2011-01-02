@@ -9,7 +9,7 @@ OpenQuake has a time-based release schedule:
 
 ###Adding to the Blueprints
 
-If you would like to create a blueprint item for the OpenQuake project the first step is to submit it to the blueprint feature tracker. It will be reviewed, and you may be asked for more information. After the review process, it will be added to the blueprints page for other community members to discuss and critique.  
+If you would like to create a blueprint item for the OpenQuake project contact us at info@openquake.org
 
 ###System Architecture
 
