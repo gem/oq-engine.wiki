@@ -2,7 +2,10 @@ OpenQuake’s roadmap consists of blueprints that describe potential features to
 
 Blueprints are created by the science team, in collaboration with a group of developers who help guide the development process. The community can submit proposals for blueprints or specific features. Note: currently the blueprints listed below include RiskLib and NRML features which will be separated into individual projects in the beginning of 2011.
 
-OpenQuake has a time-based release schedule, which means that each quarter there will be a release. Each six months this release will be stable and will be followed by a Design Summit, where possible features for the next three months are discussed, in the remaining three months there is a “feature freeze” period until OpenQuake becomes stable.  
+OpenQuake has a time-based release schedule:
+
+* Every three months there will be a release, odds releases being unstable, and even releases being stable
+* Following each stable release a Design Summit will be held, where possible features for the next three months are discussed
 
 ###Adding to the Blueprints
 
