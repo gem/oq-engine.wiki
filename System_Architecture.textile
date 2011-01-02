@@ -1,6 +1,6 @@
 Draft diagram of system components:
 
-!http://www.globalquakemodel.org/system/files/images/GEM-IT_architecture.png!
+!http://openquake.wpengine.com/wp-content/uploads/2010/12/OpenQuake-architecture.png!
 
 
 Back to [[Blue prints|BluePrints]]
