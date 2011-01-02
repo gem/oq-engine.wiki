@@ -4,7 +4,7 @@ Blueprints are created by the science team, in collaboration with a group of dev
 
 OpenQuake has a time-based release schedule:
 
-* Every three months there will be a release, odds releases being unstable, and even releases being stable
+* Every three months there will be a release, odd releases being unstable, and even releases being stable
 * Following each stable release a Design Summit will be held, where possible features for the next development cycle are discussed
 
 ###Adding to the Blueprints
