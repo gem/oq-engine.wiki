@@ -12,6 +12,10 @@ If you would like to create a blueprint item for the OpenQuake project the first
 
 Please take a look at the system architecture for a complete overview of the OpenQuake architecture: [[System_Architecture]]
 
+##[[NRML_Schema]]
+
+###Release 0.1 
+* [[NRML-0.1-NRML_Schema]]
 
 ##[[RiskLib]]
 
@@ -26,10 +30,6 @@ Please take a look at the system architecture for a complete overview of the Ope
 * [[RiskLib-0.3-Hazard_Basic_Framework]]
 * [[RiskLib-0.3-Risk_Basic_Framework]]
 
-##[[NRML_Schema]]
-
-###Release 0.1 
-* [[NRML-0.1-NRML_Schema]]
 
 ##[[Hazard]]
 ###Release 0.1
