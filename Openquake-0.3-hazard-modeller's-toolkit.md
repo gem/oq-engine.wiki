@@ -1,3 +1,5 @@
+[[Notes | http://opengem.plansthis.com/16]] 
+
 New features:
 
 1. Tools for visualization and exploration of input data (source models, ground motion prediction equations, logic trees) 
