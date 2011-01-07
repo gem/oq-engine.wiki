@@ -10,16 +10,16 @@ The most typical representation of disaggreation results shows contributions to 
 
 * Rupture magnitude
 * Rupture-site distance 
-* Normalized residual of gm (epsilon). 
+* Normalized residual of gm (epsilon)
 
 On the contrary, geographic disaggreation provides contributions for different combinations of: 
 
 * Rupture magnitude
 * Longitude of the point on the rupture used to compute the distance from the site
 * Latitude of the point on the rupture used to compute the distance from the site
-* Normalized residual of gm (epsilon). 
+* Normalized residual of gm (epsilon)
 
-* New feature:
-    * Add support for M-R-epsilon disaggregation
+New feature:
+* Add support for M-R-epsilon disaggregation
 
 Back to [[Blue prints|BluePrints]]
