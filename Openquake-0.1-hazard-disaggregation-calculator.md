@@ -20,6 +20,7 @@ On the contrary, geographic disaggreation provides contributions for different c
 * Normalized residual of gm (epsilon)
 
 New feature:
+
 * Add support for M-R-epsilon disaggregation
 
 Back to [[Blue prints|BluePrints]]
