@@ -65,13 +65,5 @@ There's a number of features we're planning to implement within the next few mon
 1. Extend the standard **Hazard Input Model** description by adding more comprehensive ways of describing the structure of a logic tree (e.g. general rules Vs source specific rules a la Coppersmith et al., 2009).
 
 
-* Assumptions
-
-* Design
-
-* User stories
-
-* Suggested Implementation
-
 
 Back to [[Blue prints|BluePrints]]
