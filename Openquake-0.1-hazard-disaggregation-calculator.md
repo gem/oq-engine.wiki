@@ -1,3 +1,5 @@
+[[Notes | http://opengem.plansthis.com/15]] 
+
 The disaggregation calculator computes the contributions to this value of hazard for discrete combinations of basic parameters considered in hazard calculation (e.g. magnitude, rupture-site distance), given:
 
 * An Earthquake Rupture Forecast Logic Tree
