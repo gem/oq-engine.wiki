@@ -49,8 +49,8 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 
 ###Release 0.3
 * [[OpenQuake-0.3-Risk-Deterministic_Event_Based_Risk_Assessment]]
-* [[OpenQuake-0.3-Risk-Fragility_Consequence_Function_Based_Risk_Assessment]]
 * [[OpenQuake-0.3-Risk-Continuous_Vulnerability_Function]]
+* [[OpenQuake-0.3-Risk-Fragility_Consequence_Function_Based_Risk_Assessment]]
 
 ###Release 0.5
 * [[OpenQuake-0.5-Risk-Non_Linear_Static_Methods]]
