@@ -56,6 +56,9 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 * [[OpenQuake-0.5-Risk-Non_Linear_Static_Methods]]
 * [[OpenQuake-0.5-Risk-Wesson_et_al_Calculator]]
 
+###Release 0.7
+* [[OpenQuake-0.7-Disaggregation of the losses]]
+
 ###Release 1.x
 * [[OpenQuake-1.x-Risk-Lifelines]]
 * [[OpenQuake-1.x-Risk-Critical_Infrastructure]]
