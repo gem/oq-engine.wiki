@@ -1,4 +1,5 @@
 The disaggregation of losses will allow users to identify what are the sources that are contributing the most to the total losses at a given return period. Two types of disaggregation of losses will be developed: 
+
 * Disaggregation by distance and magnitude, which allows the visualisation of magnitude-distance combinations which have the greatest influence on the total losses;
 * Disaggregation by building typology, which allows to compute the percentage of losses per building construction type.
 
