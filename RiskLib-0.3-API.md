@@ -1,7 +1,7 @@
 In order to build a robust ecosystem of applications, community partners, and mashups against OpenQuake we need to provide a robust RESTful API.
 
 
-[[link_to_notes (this goes to etherpad)]] 
+[[Notes | http://manage.gempad.globalquakemodel.org/27]] 
 
 * Assumptions
     * The GEM Foundation and governing board members want a robust ecosystem of applications and mashups against the OpenQuake platform.
