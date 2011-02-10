@@ -7,6 +7,8 @@ New features:
 
 work-flow for GEM's modelers toolkit:
 
+
 [http://openquake.org/wp-content/uploads/2011/02/Modelers-Toolkit-Workflow.jpg]
+
 
 Back to [[Blue prints|BluePrints]]
