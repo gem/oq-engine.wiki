@@ -1,6 +1,6 @@
 The Hazard input consists in a seismic hazard model entailing the definition of one or more **seismicity source models**, and one or more **ground motion models** both organized in a logic tree structure accounting for **epistemic uncertainties**.
 
-[[Notes | http://opengem.plansthis.com/9]] 
+[[Notes | http://manage.gempad.globalquakemodel.org/8]] 
 
 A seismicity source model consists of a collection of seismic sources. Each source is characterized by three common parameters: ID, name, and a tectonic region type. Four source typologies are considered:
  
