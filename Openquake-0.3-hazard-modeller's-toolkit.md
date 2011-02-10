@@ -1,4 +1,4 @@
-[[Notes | http://opengem.plansthis.com/16]] 
+[[Notes | http://manage.gempad.globalquakemodel.org/6]] 
 
 New features:
 
