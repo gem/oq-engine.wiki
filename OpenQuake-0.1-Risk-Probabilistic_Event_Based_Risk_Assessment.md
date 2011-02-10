@@ -1,6 +1,6 @@
 The GEM Risk calculator is intended to compute probabilistic event based assessment: using set of ground motion fields (generated through stochastic event set) the risk engine is capable of computing losses per asset and/or the aggregated loss since in this approach it is possible to take into consideration the spatial correlation of the ground motion.
 
-[[Notes | http://opengem.plansthis.com/13]] 
+[[Notes | http://manage.gempad.globalquakemodel.org/19]] 
 
 * Assumptions
     * The required Hazard output component is in place.
