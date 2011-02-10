@@ -1,5 +1,7 @@
 One of the goals of GEM is to produce Risk calculators and data sets with the intention to produce specific results, this blueprint aims to describe those results defined as Risk output.  Different results can be obtained depending of which type of assessment is being performed. 
 
+[[Notes | http://manage.gempad.globalquakemodel.org/17]] 
+
 * For one event-based calculations:
     * Loss/loss ratio maps
     * Standard deviation on the loss/loss ratio maps
@@ -10,7 +12,6 @@ One of the goals of GEM is to produce Risk calculators and data sets with the in
     * Loss/loss ratio maps (for given probabilities of exceedance or for the average value)
     * Aggregated loss for a given PE or average aggregated loss (if spatial correlation was considered) 
 
-[[Notes | http://opengem.plansthis.com/11]] 
 
 * Assumptions
     * The date or sample data is available to produce the intended result. 
