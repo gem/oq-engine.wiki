@@ -1,6 +1,6 @@
 The stochastic event set calculator, given a **seismic sources data model**, computes one or more groups of ruptures. Each group represents a possible realisation of the seismicity generated in a given time span by the entire set of seismic sources included in the seismic source data model. Note that the source typologies currently supported by OpenQuake have a poissonian temporal occurrence model.
 
-[[Notes | http://opengem.plansthis.com/7)]] 
+[[Notes | http://manage.gempad.globalquakemodel.org/11)]] 
 
 * Assumptions
 
