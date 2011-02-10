@@ -1,6 +1,6 @@
 The GEM Risk calculator is capable of computing losses due to all the possible seismic events that might occur within a given time span using a classical PSHA-based approach. The main product from these calculations will be loss/loss ratio curves although, loss/loss ratio maps for different probabilities of exceedance as well as average loss/loss ratio maps can also be computed.
 
-[[Notes | http://opengem.plansthis.com/12]] 
+[[Notes | http://manage.gempad.globalquakemodel.org/18]] 
 
 * Assumptions
     * Discrete vulnerability functions (in nrml format)
