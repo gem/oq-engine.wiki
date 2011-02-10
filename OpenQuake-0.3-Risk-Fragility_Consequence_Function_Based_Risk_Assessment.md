@@ -1,6 +1,6 @@
 The fragility and consequence function based risk assessment uses discrete or continuous fragility functions to calculate the probability of attaining a number of different damage states (e.g. none, slight, moderate, extensive, complete) given an intensity measure level, and discrete consequence functions (these are related to the fragility functions and provide the probability of loss given a damage state).
 
-[[link_to_notes (this goes to etherpad)]] 
+[[Notes | http://manage.gempad.globalquakemodel.org/23]] 
 
 * Assumptions
     * Assumption X
