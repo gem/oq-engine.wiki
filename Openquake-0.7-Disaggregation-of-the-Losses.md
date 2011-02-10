@@ -3,7 +3,7 @@ The disaggregation of losses will allow users to identify what are the sources t
 * Disaggregation by distance and magnitude, which allows the visualisation of magnitude-distance combinations which have the greatest influence on the total losses;
 * Disaggregation by building typology, which allows to compute the percentage of losses per building construction type.
 
-[[Notes | http://opengem.plansthis.com/12]] 
+[[Notes | http://manage.gempad.globalquakemodel.org/26]] 
 
 * Assumptions
     * Risk and hazard input (NRML format)
