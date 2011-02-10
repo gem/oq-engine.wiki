@@ -1,3 +1,5 @@
+[[Notes | http://manage.gempad.globalquakemodel.org/6]] 
+
 New features:
 
 1. Tools for the creation of area sources considering: historical seismicity, instrumental seismicity, strain rate models, active fault data
