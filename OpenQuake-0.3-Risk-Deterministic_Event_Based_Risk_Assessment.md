@@ -4,24 +4,24 @@ It requires a ground-motion field (GMF), discrete vulnerability functions and ex
 
 [[Notes | http://manage.gempad.globalquakemodel.org/20]] 
 
-* Assumptions
-    * Vulnerability functions (in nrml format)
-    * Exposure data (in nrml format)
-    * GMF (in nrml format)
+### Assumptions
+* Vulnerability functions (in nrml format)
+* Exposure data (in nrml format)
+* GMF (in nrml format)
 
-* Design requirements are as follows
-    * Input
-        * One/set of GMF 
-        * Discrete vulnerability function
-        * Exposure portfolio
-    * Output
-        * Loss /loss ratio maps
-        * Statistical data
+### Design requirements are as follows
+* Input
+    * One/set of GMF 
+    * Discrete vulnerability function
+    * Exposure portfolio
+* Output
+    * Loss /loss ratio maps
+    * Statistical data
 
-* User stories:
+### User stories:
 
 
-* Suggested Implementation
+### Suggested Implementation
 
 
 Back to [[Blue prints|BluePrints]]
