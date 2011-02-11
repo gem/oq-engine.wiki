@@ -30,4 +30,10 @@ work-flow for GEM's modelers toolkit:
 
 [[http://openquake.org/wp-content/uploads/2011/02/Modelers-Toolkit-workflow.jpg]]
 
+### User Stories
+
+* Develop a schema for the required data in NRML format
+* Parse the NRML data
+* Develop computation algorithms 
+
 Back to [[Blue prints|BluePrints]]
