@@ -1,4 +1,4 @@
-[[http://manage.gempad.globalquakemodel.org/33]] 
+[[Notes | http://manage.gempad.globalquakemodel.org/33]] 
 
 The Global Active Fault and Seismic Zone Database project will produce a database with two fundamental layers:
 
