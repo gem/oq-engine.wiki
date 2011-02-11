@@ -27,6 +27,7 @@ With the above capabilities the user should be able to make a selection of data,
 * There is a well defined list of algorithms
 
 ### Design
+
 work-flow for GEM's modelers toolkit:
 
 [[http://openquake.org/wp-content/uploads/2011/02/Modelers-Toolkit-workflow.jpg]]
