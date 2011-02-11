@@ -13,3 +13,7 @@ GEM Regional Programmes are independently-run regional projects that are carried
 When pertinent, GEM organises regional workshops aimed at contributing to the kick-starting and setting-up of Regional Programmes, assisting also in coordination/management efforts. 
 
 GEM Regional Programmes involve local experts using GEM software and tools, who generate local data and validate the data and standards that are being created on a global level. They will also serve as a starting point for technology transfer in the region. 
+
+For more information vist the [[GEM | http://www.globalquakemodel.org/]]
+
+Back to [[Blue prints|BluePrints]]
