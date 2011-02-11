@@ -94,3 +94,8 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 * [[RiskLib-0.3-API]]
 * [[RiskLib-0.3-Hazard_Basic_Framework]]
 * [[RiskLib-0.3-Risk_Basic_Framework]]
+
+##[[Global Component and Regional Program Projects]]
+
+###Release 0.3
+* [[Faulted Earth-0.3-Fault_Sources_Generator]]
