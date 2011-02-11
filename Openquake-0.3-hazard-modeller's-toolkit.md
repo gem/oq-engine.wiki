@@ -11,7 +11,7 @@ The tool is also intended to provide the user with some basic GIS tools such as:
 
 * Select by location
 * Select by attribute
-* Snap end points
+* Snap end polyline points
 * Some basis thematic mapping options
 
 With the above capabilities the user should be able to make a selection of data, and pass that selection to be computed against a list of pre-coded algorithms that will generate (in a logic-tree format) PSHA input models. Our intention is to initially incorporate basic functionalities and progressively extend them. An initial version of this toolkit will be probably included in version 0.3 of OpenQuake.
