@@ -11,10 +11,10 @@ The Global Active Fault and Seismic Zone Database project requires a tool to gat
 
 
 ### Assumptions
-    * The user has fault section geometry in .shp format, or has the ability to accurately digitize a fault section
-    * The user has (in some cases) field observations for fault sections
-    * The fault section summery form's 10 required fields are enough information to generate a fault source
-    * The fault source output has the required attributes for the modelers toolkit
+* The user has fault section geometry in .shp format, or has the ability to accurately digitize a fault section
+* The user has (in some cases) field observations for fault sections
+* The fault section summery form's 10 required fields are enough information to generate a fault source
+* The fault source output has the required attributes for the modelers toolkit
 
 ### Design
 
@@ -27,12 +27,12 @@ work-flow for GEM's modelers toolkit:
 [[http://openquake.org/wp-content/uploads/2011/02/Faulted-Earth-Work-Flow2.jpg]]
 
 ### User stories:
-    * Implement an instance of a web mapping client template for example readygxp
-    * Implement an instance of GeoNode (or build upon a centralized GEM GeoNode instance)
-    * Geometry uploader with ESRI .shp file support (other formats?) 
-    * Observation uploader will allow for attributes to be added to the system (file/data formats?) 
-    * Python computation to generate fault sources
-    * NRML (Natural hazards’ Risk Markup Language) schema for fault sources 
+* Implement an instance of a web mapping client template for example readygxp
+* Implement an instance of GeoNode (or build upon a centralized GEM GeoNode instance)
+* Geometry uploader with ESRI .shp file support (other formats?) 
+* Observation uploader will allow for attributes to be added to the system (file/data formats?) 
+* Python computation to generate fault sources
+* NRML (Natural hazards’ Risk Markup Language) schema for fault sources 
 
 ### Suggested Implementation
 
