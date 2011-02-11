@@ -31,7 +31,8 @@ work-flow for GEM's modelers toolkit:
     * Implement an instance of GeoNode (or build upon a centralized GEM GeoNode instance)
     * Geometry uploader with ESRI .shp file support (other formats?) 
     * Observation uploader will allow for attributes to be added to the system (file/data formats?) 
-    * 
+    * Python computation to generate fault sources
+    * NRML (Natural hazards’ Risk Markup Language) schema for fault sources 
 
 * Suggested Implementation
 
