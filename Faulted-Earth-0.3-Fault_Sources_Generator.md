@@ -18,7 +18,7 @@ The Global Active Fault and Seismic Zone Database project requires a tool to gat
 
 * Design
 
-The Fault Source Generator tool will need to allow for input geometry to by uploaded or manually digitized by the user. Meta data will then need to be created. The user then can choose to upload observations or go directly to the summary form. Each summery form should have allow the generation of a OQpad (etherpad) for additional notes. The summery form is a description of the fault section which can be made up of observations, or simply represent the geometry. The tool should allow the user to capture uncertainty in the fault section. This summary form is semi automated by the fields in the observation table. The form is fully editable by the user. The Summery table is then passed through a computation process to generate a fault source. A graphical representation of the geometry associated with the summary table and or fault table is available to the user through each step of the process. 
+The Fault Source Generator tool will need to allow for input geometry to by uploaded or manually digitized by the user. Meta data will then need to be created. The user then can choose to upload observations or go directly to the summary form. Each summery form should have allow the generation of a OQpad (etherpad) for additional notes. The summery form is a description of the fault section which can be made up of observations, or simply represent the geometry. The tool should allow the user to capture uncertainty in the fault section. This summary form is semi automated by the fields in the observation table. The form is fully editable by the user. The Summery table is then passed through a computation process to generate a fault source. A graphical representation of the geometry associated with the summary table and or fault table is available to the user through each step of the process. The system should be auditable, the metadata should allow full transparency of all the steps taken derive the fault source. Future version will allow for geometry and observation editing. Future versions of the tool will allow for multiple summary tables to be joined to create SuperSection(©) that is editable.
 
 The above process should also be developed to represent folds. A fold is like a fault section but has a different set of attributes (it is also used to create through a computation process a fault source).
 
@@ -27,12 +27,15 @@ work-flow for GEM's modelers toolkit:
 [[http://openquake.org/wp-content/uploads/2011/02/Faulted-Earth-Work-Flow2.jpg]]
 
 * User stories:
-    * Some user should be able to  X.
-    * Some user needs to be able to Y.
+    * Implement an instance of a web mapping client template for example readygxp
+    * Implement an instance of GeoNode (or build upon a centralized GEM GeoNode instance)
+    * Geometry uploader with ESRI .shp file support (other formats?) 
+    * Observation uploader will allow for attributes to be added to the system (file/data formats?) 
+    * 
 
 * Suggested Implementation
 
-The tool should use an instance of GeoNode, or it should be based on an centralized GEM GeoNode instance. 
+The tool should use an instance of GeoNode, or it should be based on an centralized GEM GeoNode instance. Consider a neat tool called readygxp (http://github.com/opengeo/readygxp) which gives us an all-purpose web mapping client template that includes the GeoNode stack.
 
 
 Back to [[Blue prints|BluePrints]]
