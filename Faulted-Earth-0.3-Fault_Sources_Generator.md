@@ -7,22 +7,22 @@ The Global Active Fault and Seismic Zone Database project will produce a databas
 
 The seismic source layer is considered an initial “strawman” to be improved via integration and collaboration with other GEM (database) projects. The project will progress in close collaboration with past, present, and new regional active fault and seismic source database projects such as the ILP databases, ReSeis in Central America, FAUST, SHARE, EMME, SEA, national programmes (e.g. Japan, USA, New Zealand, China), with GEM MF, and with other global and regional seismicity and geodesy projects. 
 
-The Global Active Fault and Seismic Zone Database project requires a tool to gather geometry of a fault section, associate observations with that geometry, create a summery form that represents the properties of the fault section, and generate a fault section from the summery table. This project aims to provide non-technical user an easy to use tool to add their information into the system. Please see a bief outline of the workflow for the tool under 'Design' (blow):
+The Global Active Fault and Seismic Zone Database project requires a tool to gather the geometry of a fault section, associate observations with that geometry, create a summery form that represents the properties of the fault section, and generate a fault section from the summery table. This project aims to provide non-technical user an easy to use tool to add their information into the system. Please see a bief outline of the workflow for the tool under 'Design' (Figure 1):
 
 
 ### Assumptions
 * The user has fault section geometry in .shp format, or has the ability to accurately digitize a fault section
 * The user has (in some cases) field observations for fault sections
-* The fault section summery form's 10 required fields are enough information to generate a fault source
-* The fault source output has the required attributes for the modelers toolkit
+* The 10 required fields in the fault section summery form are enough information to generate a fault source
+* The fault source output has the required attributes for the modeler's toolkit
 
 ### Design
 
-The Fault Source Generator tool will need to allow for input geometry to by uploaded or manually digitized by the user. Meta data will then need to be created. The user then can choose to upload observations or go directly to the summary form. Each summery form should have allow the generation of a OQpad (etherpad) for additional notes. The summery form is a description of the fault section which can be made up of observations, or simply represent the geometry. The tool should allow the user to capture uncertainty in the fault section. This summary form is semi automated by the fields in the observation table. The form is fully editable by the user. The Summery table is then passed through a computation process to generate a fault source. A graphical representation of the geometry associated with the summary table and or fault table is available to the user through each step of the process. The system should be auditable, the metadata should allow full transparency of all the steps taken derive the fault source. Future version will allow for geometry and observation editing. Future versions of the tool will allow for multiple summary tables to be joined to create SuperSection(©) that is editable.
+The Fault Source Generator tool will need to allow for input geometry to be uploaded or manually digitized by the user. Meta data will then need to be created. The user then can choose to upload observations or go directly to the summary form. Each summary form should allow the generation of a OQpad (etherpad) for additional notes. The summary form is a description of the fault section which can be made up of observations, or simply represent the geometry. The tool should allow the user to capture uncertainty in the fault section. This summary form is semi-automated by the fields in the observation table. The form is fully editable by the user. The summary table is then passed through a computation process to generate a fault source. A graphical representation of the geometry associated with the summary table and or fault table is available to the user through each step of the process. The system should be auditable, the metadata should allow full transparency of all the steps taken derive the fault source. The future version will allow for geometry and observation editing. Future versions of the tool will allow for multiple summary tables to be joined to create SuperSection(©) that is editable.
 
 The above process should also be developed to represent folds. A fold is like a fault section but has a different set of attributes (it is also used to create through a computation process a fault source).
 
-work-flow for GEM's modelers toolkit:
+work-flow for GEM's modeler's toolkit:
 
 [[http://openquake.org/wp-content/uploads/2011/02/Faulted-Earth-Work-Flow2.jpg]]
 
