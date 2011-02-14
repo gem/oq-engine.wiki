@@ -22,7 +22,7 @@ The Fault Source Generator tool will need to allow for input geometry to be uplo
 
 The above process should also be developed to represent folds. A fold is like a fault section but has a different set of attributes (it is also used to create through a computation process a fault source).
 
-work-flow for GEM's modeler's toolkit:
+Figure 1: work-flow for the Faulted Source Fault Source Generator Tool:
 
 [[http://openquake.org/wp-content/uploads/2011/02/Faulted-Earth-Work-Flow2.jpg]]
 
