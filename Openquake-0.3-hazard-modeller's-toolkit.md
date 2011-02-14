@@ -6,8 +6,8 @@ The Modeller's Toolkit is the second fundamental component developed by GEM toge
 
 ### Assumptions
 
-* The Hazard engin is capable to accept a PSHA input model
-* EarthQuake Catalog (instrumental and historical seismicity catalogues) data are in NRML format
+* The Hazard engine is capable to accept a PSHA input model
+* EarthQuake catalog (instrumental and historical seismicity catalogues) data are in NRML format
 * Fault database are in NRML format
 * Fault sources are in NRML format
 * There is a well defined list of algorithms
@@ -28,9 +28,9 @@ The tool is also intended to provide the user with some basic GIS tools such as:
 * Snap end polyline points
 * Some basis thematic mapping options
 
-With the above capabilities the user should be able to make a selection of data, and pass that selection to be computed against a list of pre-coded algorithms that will generate (in a logic-tree format) PSHA input models. Our intention is to initially incorporate basic functionalities and progressively extend them. An initial version of this toolkit will be probably included in version 0.3 of OpenQuake.
+With the above capabilities the user should be able to make a selection of data, and pass that selection to be computed against a list of pre-coded algorithms that will generate (in a logic-tree format) PSHA input models. Our intention is to initially incorporate basic functionalities and progressively extend them. An initial version of the toolkit is planned to be included in version 0.3 of OpenQuake.
 
-work-flow for GEM's modelers toolkit:
+work-flow for GEM's modeler's toolkit:
 
 [[http://openquake.org/wp-content/uploads/2011/02/Modelers-Toolkit-workflow.jpg]]
 
