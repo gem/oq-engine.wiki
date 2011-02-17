@@ -37,7 +37,7 @@ work-flow for GEM's modeler's toolkit:
 
 ### User Stories
 
-* Develop a schema for the required data in NRML format
+* Develop a schema for the required input data (earthquake catalog, fault sources, strain table) in NRML format
 * Parse the NRML data
 * Develop computation algorithms 
 
