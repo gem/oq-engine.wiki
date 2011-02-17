@@ -6,6 +6,7 @@ The Modeller's Toolkit is the second fundamental component developed by GEM toge
 
 ### Assumptions
 
+* The Fault database has a pre-calculating step that prepares the fault observations data into the expected 10 required attributes (could be as simple as documentation)
 * The Hazard engine is capable to accept a PSHA input model
 * EarthQuake catalog (instrumental and historical seismicity catalogues) data are in NRML format
 * Fault database are in NRML format
