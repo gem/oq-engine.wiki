@@ -11,6 +11,7 @@ The Global Active Fault and Seismic Zone Database project requires a tool to gat
 
 
 ### Assumptions
+* The Fault database has a pre-calculating step that prepares the fault observations data into the expected 10 required attributes (could be as simple as documentation)
 * The user has fault section geometry in .shp format, or has the ability to accurately digitize a fault section
 * The user has (in some cases) field observations for fault sections
 * The 10 required fields in the fault section summery form are enough information to generate a fault source
