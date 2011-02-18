@@ -11,7 +11,7 @@ The Modeller's Toolkit is the second fundamental component developed by GEM toge
 * Earthquake catalog (instrumental and historical seismicity catalogues) data are in NRML format
 * Fault database (seismogenic sources) are in NRML format
 * Strain Table data are in NRML format
-* There is a well defined list of algorithms, a well organized set of python scripts to process these algorithms, and user friendly documentation to allow members of the community to contribute algorithms to the tool.
+* There is a well defined/documented list of algorithms, a well organized set of python scripts to process these algorithms, and user friendly documentation to allow members of the community to contribute algorithms to the tool.
 * The Source Model (expected out put of the Modeler's toolkit) is in NRML format, it can be passed to the Hazard Engine, and it can be used an an input to the Modeler's Toolkit in an iterative process
 
 ### Design
@@ -34,7 +34,7 @@ With the above capabilities the user should be able to make a selection of data,
 
 work-flow for GEM's modeler's toolkit:
 
-[[http://openquake.org/wp-content/uploads/2011/02/Modelers-Toolkit-work-flow.jpg]]
+[[http://openquake.org/wp-content/uploads/2011/02/Modelers-Toolkit_work-flow.jpg]]
 
 ### User Stories
 
