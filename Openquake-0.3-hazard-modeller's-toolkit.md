@@ -43,5 +43,13 @@ work-flow for GEM's modeler's toolkit:
 * Develop a schema for the required input data (earthquake catalog, fault sources, strain table) in NRML format
 * Parse the NRML data
 * Develop computation algorithms 
+* Initiate an instance of GeoNode
+* Develop a UI interface to view primary data & Source Models/GMPEs
+* Develop a UI interface that allows for thematic mapping
+* Develop a UI interface that allows for attribute editing (of Source Models/GMPEs)
+* Develop a UI interface that allows for visualization of logic trees
+* Develop a UI interface that allows for editing of logic trees
+* Develop a UI interface that allows for interaction with algorithm calculator
+* Develop a UI interface that allows for the comparison of multiple ource Models/GMPEs (side by side)
 
 Back to [[Blue prints|BluePrints]]
