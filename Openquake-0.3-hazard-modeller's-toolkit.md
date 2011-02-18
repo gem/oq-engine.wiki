@@ -18,19 +18,21 @@ The Modeller's Toolkit is the second fundamental component developed by GEM toge
 
 The tool should allow the user to visualize data from:
 
-* Earthquake catalogs 
-* Fault databases 
-* Fault Sources
-* Strain Tables (later version)
+* Earthquake catalog data
+* Active faults (processed into fault sources)
+* Strain Tables
+* Source Models/GMPE (from database or upload into the system)
 
 The tool is also intended to provide the user with some basic GIS tools such as:
 
 * Select by location
 * Select by attribute
 * Snap end polyline points
-* Some basis thematic mapping options
+* Some basic thematic mapping
+* Edit Source Models/GMPE attributes and geometry
+* Logic tree visualization/editing
 
-With the above capabilities the user should be able to make a selection of data, and pass that selection to be computed against a list of pre-coded algorithms that will generate (in a logic-tree format) PSHA input models. Our intention is to initially incorporate basic functionalities and progressively extend them. An initial version of the toolkit is planned to be included in version 0.3 of OpenQuake.
+With the above capabilities the user should be able to make a selection of a region containing earthquake activity (from the earthquake catalog) and fault sources (observations), and pass that selection to be computed against a list of pre-coded algorithms that will generate (in a logic-tree format) PSHA input models. Our intention is to initially incorporate basic functionalities and progressively extend them. An initial version of the toolkit is planned to be included in version 0.3 of OpenQuake.
 
 work-flow for GEM's modeler's toolkit:
 
