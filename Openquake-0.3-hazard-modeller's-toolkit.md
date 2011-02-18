@@ -6,12 +6,14 @@ The Modeller's Toolkit is the second fundamental component developed by GEM toge
 
 ### Assumptions
 
-* The Fault database has a pre-calculating step that prepares the fault observations data into the expected 10 required attributes (could be as simple as documentation)
 * The Hazard engine is capable to accept a PSHA input model
+* There is a pre-calculating tool (Fault Source Generator Tool) that transforms active fault observation data into fault sources with the expected 10 required attributes & that data are in NRML format
+* The user may have source models or GMPEs that are properly formated to be used in the Modeler's Toolkit
 * EarthQuake catalog (instrumental and historical seismicity catalogues) data are in NRML format
-* Fault database are in NRML format
-* Fault sources are in NRML format
+* Fault database (seismogenic sources) are in NRML format
+* Strain Table data are in NRML format
 * There is a well defined list of algorithms
+* The Source Model (expected out put of the Modeler's toolkit) is in NRML format, it can be passed to the Hazard Engine, and it can be used an an input to the Modeler's Toolkit
 
 ### Design
 
