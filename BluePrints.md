@@ -1,6 +1,6 @@
 OpenQuake’s roadmap consists of blueprints that describe potential features to be developed. The blueprints are divided into Hazard, Risk and Socio-Economic Impact (SEI) and into the different versions that are envisaged to be released over the coming years.
 
-Blueprints are created by the science team, in collaboration with a group of developers who help guide the development process. The community can submit proposals for blueprints or specific features. Note: currently the blueprints listed below include RiskLib and NRML features which will be separated into individual projects in the beginning of 2011.
+Blueprints are created by the science team, in collaboration with a group of developers who help guide the development process. The community can submit proposals for blueprints for specific features. Note: currently the blueprints listed below include RiskLib and NRML features which will be separated into individual projects in the beginning of 2011.
 
 OpenQuake has a time-based release schedule:
 
