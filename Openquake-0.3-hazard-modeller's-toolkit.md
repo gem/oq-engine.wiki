@@ -52,4 +52,7 @@ work-flow for GEM's modeler's toolkit:
 * Develop a UI interface that allows for interaction with algorithm calculator
 * Develop a UI interface that allows for the comparison of multiple ource Models/GMPEs (side by side)
 
+### Suggested Implementation
+
+
 Back to [[Blue prints|BluePrints]]
