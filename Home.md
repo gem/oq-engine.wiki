@@ -7,7 +7,7 @@ OpenQuake software provides calculation and assessment of seismic hazard, risk a
 * Current **code documentation**: [[http://openquake.globalquakemodel.org/docs/]]
 * The **code review** tool: [[http://gemreview.appspot.com/]]
 
-To get involved in OpenQuake, please join us on IRC (irc.freenode.net) in "the #openquake channel":http://irc.freenode.net/#openquake. We also make extensive use of "our mailing list":http://groups.google.com/group/openquake-dev.
+To get involved in OpenQuake, please join us on IRC (irc.freenode.net) in "the #openquake channel":http://irc.freenode.net/#openquake. We also make extensive use of "our mailing list" [[http://groups.google.com/group/openquake-dev]].
 
 In order to use OpenQuake, you'll need some input data. We have republished the USGS National Seismic Hazard Mapping Project dataset (including bug fixes to be compatible with the OpenQuake converter library), available at [[http://github.com/gem/usgs-nshm]]
 
