@@ -3,7 +3,7 @@
 OpenQuake software provides calculation and assessment of seismic hazard, risk and socio-economic impact of earthquakes via the data, methods and standards that are being developed by "GEM":http://www.globalquakemodel.org and its collaborators on global and regional scale.
 
 * The *blueprints* for ongoing development are at "https://github.com/gem/openquake/wiki/BluePrints":https://github.com/gem/openquake/wiki/BluePrints
-* Our *continuous integration environment* is here: "http://openquake.globalquakemodel.org":http://openquake.globalquakemodel.org
+* The *continuous integration environment* is here: "http://openquake.globalquakemodel.org":http://openquake.globalquakemodel.org
 * Current *code documentation*is "http://openquake.globalquakemodel.org/docs/":http://openquake.globalquakemodel.org/docs/
 * The *code review* tool is here: "http://gemreview.appspot.com/":http://gemreview.appspot.com/
 
