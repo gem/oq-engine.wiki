@@ -6,13 +6,13 @@ The Modeller's Toolkit is the second fundamental component developed by GEM toge
 
 ### Assumptions
 
-* There is a pre-calculating tool (Fault Source Generator Tool) that transforms active fault observation data into fault sources with the expected 10 required attributes & that data are in NRML format
+* There is a pre-calculating tool (Fault Source Generator Tool) that transforms active fault observation data into fault sources with the expected 10 required attributes & those data are in NRML format
 * The user may have source models or GMPEs that are properly formated to be used in the Modeler's Toolkit
 * Earthquake catalog (instrumental and historical seismicity catalogues) data are in NRML format
 * Fault database (seismogenic sources) are in NRML format
 * Strain Table data are in NRML format
 * There is a well defined/documented list of algorithms, a well organized set of python scripts to process these algorithms, and user friendly documentation to allow members of the community to contribute algorithms to the tool.
-* The Source Model (expected out put of the Modeler's toolkit) is in NRML format, it can be passed to the Hazard Engine, and it can be used an an input to the Modeler's Toolkit in an iterative process
+* The Source Model (expected output of the Modeler's toolkit) is in NRML format, it can be passed to the Hazard Engine, and it can be used as input to the Modeler's Toolkit in an iterative process
 
 ### Design
 
