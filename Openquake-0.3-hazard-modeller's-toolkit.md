@@ -1,6 +1,6 @@
 ##PSHA Hazard Modeller's Toolkit
 ### Introduction
-The Modeller's Toolkit is the second fundamental component developed by GEM together with the hazard modelling community. This toolkit is intended to become a fundamental instrument for the creation of PSHA input models. These models will be one of the inputs to the OpenQuake Hazard engine. 
+The Modeller's Toolkit is the second fundamental component developed by GEM together with the hazard modelling community. This toolkit is intended to become a fundamental instrument for the creation of PSHA input models. These models will be one of the inputs to the OpenQuake Hazard engine. The output from the Modeller's Toolkit is the _PSHA Input Model_, which contains two components: 1) the _Seismic Source System _describes the full composition of the seismic source model, which includes the corresponding attributes for each source and the respective weighting in the Logic Tree ; 2) the _GMPE System_ identifies the GMPEs intended for use in the hazard analysis and their respective weights in the Logic Tree.
 
 [[Notes | http://manage.gempad.globalquakemodel.org/6]] 
 
