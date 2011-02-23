@@ -1,4 +1,4 @@
-An OpenQuake PSHA Hazard Model contains a Seismic Sources System and a Ground Motion Prediction Equations System.
+An OpenQuake PSHA Input Model contains a Seismic Sources System and a Ground Motion Prediction Equations System.
 A Seismic Sources System contains one (or several) Initial Seismic Sources Model and a logic tree structure describing epistemic uncertainties connected with the definition of the Earthquake Rupture Forecast.
 A Ground Motion Prediction Equation System contains the logic tree structure describing epistemic uncertainties connected with the use of Ground Motion Prediction Equations in the tectonic regions used to characterise the Seismic Sources included in the Seismic Sources System.
   
@@ -52,13 +52,13 @@ Tectonic region types can be of five typologies:
 
 * **Volcanic**
 
-A ground motion model is expressed as a set of **ground motion prediction equations (GMPEs)** each corresponding to a tectonic region type defined in the seismicity source model. In the simplest case where only one tectonic region type is considered, the ground motion model will be defined by only one GMPE.
+A Ground Motion Prediction Equations model contains as a set of **ground motion prediction equations (GMPEs)** each corresponding to a tectonic region type defined in the seismicity source model. In the simplest case where only one tectonic region type is considered, the ground motion model will be defined by only one set of GMPEs.
 
 Epistemic uncertainties (expressing scientific uncertainties due to limited data and knowledge) are expressed through a logic tree structure. A logic tree consists of one or more **branching levels**, each containing one or more **branch sets**. A branch sets contains one or more **branches**, each defining an uncertainty value. 
 
-To describe epistemic uncertainties in the seismicity source model, multiple (alternative) source models can be defined in the first branching level. Subsequent branching levels can be used to describe uncertainties on specific parameters the seismogenic sources depend upon. In particular uncertainties on magnitude frequency distribution parameters can be defined.
+To describe epistemic uncertainties in the Seismic Sources System, multiple (alternative) initial Seismic Sources Models can be defined in the first branching level. Subsequent branching levels can be used to describe uncertainties on specific parameters.
 
-To describe epistemic uncertainties in the ground motion model, a logic tree consisting of a single branching level describing the possible GMPEs is defined for each tectonic region type.
+To describe epistemic uncertainties in the Ground Motion Prediction Equations System, a logic tree consisting of a single branching level describing the possible GMPEs is defined for each tectonic region type.
 
 There's a number of features we're planning to implement within the next few months with respect to the definition of input information and its support in OpenQuake. In particular we would like to:
 
