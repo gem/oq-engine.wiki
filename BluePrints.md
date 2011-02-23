@@ -23,7 +23,6 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 * [[OpenQuake-0.1-Hazard Output]]
 * [[OpenQuake-0.1-Hazard Classical PSHA Calculator]]
 * [[OpenQuake-0.1-Hazard Stochastic PSHA Calculator]]
-* [[OpenQuake-0.1-Hazard Curve Statistics Calculator]]
 
 ###Release 0.3
 * [[OpenQuake-0.3-Hazard Modeller's Toolkit]]
