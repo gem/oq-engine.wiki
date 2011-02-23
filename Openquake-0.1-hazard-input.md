@@ -1,8 +1,10 @@
-The Hazard input consists in a seismic hazard model entailing the definition of one or more **seismicity source models**, and one or more **ground motion models** both organized in a logic tree structure accounting for **epistemic uncertainties**.
-
+An OpenQuake PSHA Hazard Model contains a Seismic Sources System and a Ground Motion Prediction Equations System.
+A Seismic Sources System contains one (or several) Initial Seismic Sources Model and a logic tree structure describing epistemic uncertainties connected with the definition of the Earthquake Rupture Forecast.
+A Ground Motion Prediction Equation System contains the logic tree structure describing epistemic uncertainties connected with the use of Ground Motion Prediction Equations in the tectonic regions used to characterise the Seismic Sources included in the Seismic Sources System.
+  
 [[Notes | http://manage.gempad.globalquakemodel.org/8]] 
 
-A seismicity source model consists of a collection of seismic sources. Each source is characterized by three common parameters: ID, name, and a tectonic region type. Four source typologies are considered:
+A Seismic Source Model consists of a collection of seismic sources (without any epistemic uncertainty). Each source type is characterized by three common parameters: ID, name, and a tectonic region type. So far, four source typologies are considered:
  
 * **Area** (a polygonal geographic region with uniform seismicity). An area source is characterized by the following parameters:
    * region outer border
