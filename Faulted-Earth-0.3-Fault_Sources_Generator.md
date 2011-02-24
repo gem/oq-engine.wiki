@@ -7,7 +7,7 @@ The Global Active Fault and Seismic Zone Database project will produce a databas
 
 The seismic source layer is considered an initial “strawman” to be improved via integration and collaboration with other GEM (database) projects. The project will progress in close collaboration with past, present, and new regional active fault and seismic source database projects such as the ILP databases, ReSeis in Central America, FAUST, SHARE, EMME, SEA, national programmes (e.g. Japan, USA, New Zealand, China), with GEM MF, and with other global and regional seismicity and geodesy projects. 
 
-The Global Active Fault and Seismic Zone Database project requires a tool to gather the geometry of a fault section, associate observations with that geometry, create a summary form that represents the properties of the fault section, and generates a fault section from the summary table. This project aims to provide non-technical users an easy to use tool to add their information into the system. Please see a brief outline of the workflow for the tool under 'Design' (Figure 1):
+The Global Active Fault and Seismic Zone Database project requires a tool to gather the geometry of faults and fault sections, associate observations with that geometry, create a summary form that represents the properties of the fault section, and generates a fault section from the summary table. This project aims to provide non-technical users an easy to use tool to add their information into the system. Please see a brief outline of the workflow for the tool under 'Design' (Figure 1):
 
 
 ### Assumptions
