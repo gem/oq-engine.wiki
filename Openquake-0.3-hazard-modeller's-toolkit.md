@@ -36,7 +36,7 @@ With the above capabilities the user should be able to make a selection of a reg
 
 work-flow for GEM's modeler's toolkit:
 
-[[http://openquake.org/wp-content/uploads/2011/02/Modelers-Toolkit.jpg]]
+[[http://openquake.org/wp-content/uploads/2011/02/Modelers-Toolkit-Workflow-image.jpg]]
 
 ### User Stories
 
