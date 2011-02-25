@@ -25,7 +25,7 @@ The above process should also be developed to represent folds. A fold is like a 
 
 Figure 1: work-flow for the Faulted Source Fault Source Generator Tool:
 
-[[http://openquake.org/wp-content/uploads/2011/02/Faulted-Earth-Work-Flow.jpg]]
+[[http://openquake.org/wp-content/uploads/2011/02/Fault-Source-Workflow-image.jpg]]
 
 ### User stories:
 * Implement an instance of a web mapping client template for example readygxp
