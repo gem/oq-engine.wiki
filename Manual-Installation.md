@@ -10,4 +10,4 @@ Currently we are supporting:
 Note: this tutorial refers to an installation on your _**local environment**_. We also tried an installation on a chrooted environment. Check this guide for a _**chrooted installation**_.
 
 
-Back to [Documentation](https://github.com/gem/openquake/wiki/Documentation)
+Back to [Installation](https://github.com/gem/openquake/wiki/Installation)
