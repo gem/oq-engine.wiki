@@ -9,11 +9,11 @@ Welcome to the OpenQuake documentation guide. This guide is a practical introduc
 
 **Contents:**
 
-System Architecture
-Source Code
-Code Guidelines
-Installation
-Running OpenQuake
-FAQ
+* System Architecture
+* Source Code
+* Code Guidelines
+* Installation
+* Running OpenQuake
+* FAQ
 
 Back to [Wiki home page](https://github.com/gem/openquake/wiki)
