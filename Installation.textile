@@ -1,4 +1,4 @@
-We successfully tested OpenQuake on Ubuntu 10.04 LTS , Ubuntu 10.10 and Gentoo. Take a look at this [installation tutorial](https://github.com/gem/openquake/wiki/Manual-Installation) if you are on these platforms. We usually develop on OSX with a [virtual environment](https://github.com/gem/openquake/wiki/Virtual-Environment).
+We successfully tested OpenQuake on Ubuntu 10.04 LTS , Ubuntu 10.10 and Gentoo. Take a look at this "installation tutorial":https://github.com/gem/openquake/wiki/Manual-Installation if you are on these platforms. We usually develop on OSX with a "virtual environment":https://github.com/gem/openquake/wiki/Virtual-Environment.
 
 **Download source code**
 
@@ -55,7 +55,5 @@ We also need to build the Java OpenQuake classes for the hazard stuff.
 cd /to/your/openquake/dir/
 ant build-openquake-jar
 </pre>
-
-If everything went well, you can visit the [Running OpenQuake](https://github.com/gem/openquake/wiki/Running-OpenQuake) page to learn which services you need to start and how to run a smoke test or the tests suite. Remember that for any problem you can get help through our [mailing list](http://groups.google.com/group/openquake-dev) or on irc.freenode.net (freenode network) at #openquake.
-
-Back to [Documentation](https://github.com/gem/openquake/wiki/Documentation)
+If everything went well, you can visit the "running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake page to learn which services you need to start and how to run a smoke test or the tests suite. Remember that for any problem you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
+Back to "Documentation":https://github.com/gem/openquake/wiki/Documentation
