@@ -1,4 +1,4 @@
-We successfully tested OpenQuake on Ubuntu 10.04 LTS , Ubuntu 10.10 and Gentoo. Take a look at this [installation tutorial](https://github.com/gem/openquake/wiki/Manual-Installation) if you are on these platforms. We usually develop on OSX with a virtual environment.
+We successfully tested OpenQuake on Ubuntu 10.04 LTS , Ubuntu 10.10 and Gentoo. Take a look at this [installation tutorial](https://github.com/gem/openquake/wiki/Manual-Installation) if you are on these platforms. We usually develop on OSX with a [virtual environment](https://github.com/gem/openquake/wiki/Virtual-Environment).
 
 **Download source code**
 
