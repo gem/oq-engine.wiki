@@ -22,7 +22,7 @@ In case you want to run celeryd manually but get "failures when starting it as a
 ls -ld /dev/shm/
 drwxrwxrwt 2 root root 40 2011-02-13 11:03 /dev/shm/</pre>
 
-further assistance you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
+Further assistance you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
 your installation was successful you can now visit the "running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake page to learn which services you need to start and how to run a smoke test or the tests suite. Enjoy!
 Please help us improve the process, if you have any suggestion that could improve this documentation contact us at info@openquake.org  
 Back to "Manual Installation":https://github.com/gem/openquake/wiki/Manual-Installation
