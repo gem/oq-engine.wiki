@@ -11,3 +11,5 @@ The diagram above is a simplified illustration of how computations are performed
 * Celery workers can be distributed across multiple nodes/machines to easily scale computational resources.
 * When the task is complete, the worker places a response in RabbitMQ’s task response queue.
 * The worker will also store resultant data (if any) in the available KVS, where it can be accessed by the application code.
+
+Back to [Documentation](https://github.com/gem/openquake/wiki/Documentation)
