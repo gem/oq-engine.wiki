@@ -13,7 +13,7 @@ Welcome to the OpenQuake documentation guide. This guide is a practical introduc
 * [Source Code](https://github.com/gem/openquake/wiki/Source-Code)
 * [Code Guidelines](https://github.com/gem/openquake/wiki/Code-Guidelines)
 * [Installation](https://github.com/gem/openquake/wiki/Installation)
-* Running OpenQuake
+* [Running OpenQuake](https://github.com/gem/openquake/wiki/Running-OpenQuake)
 * FAQ
 
 Back to [Wiki home page](https://github.com/gem/openquake/wiki)
