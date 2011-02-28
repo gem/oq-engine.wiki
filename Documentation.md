@@ -11,3 +11,5 @@ Code Guidelines
 Installation
 Running OpenQuake
 FAQ
+
+Back to [Wiki home page](https://github.com/gem/openquake/wiki)
