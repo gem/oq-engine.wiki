@@ -60,4 +60,4 @@ ant build-openquake-jar
 further assistance you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
 your installation was successful you can now visit the "running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake page to learn which services you need to start and how to run a smoke test or the tests suite. Enjoy!
 Please help us improve the process, if you have any suggestion that could improve this documentation contact us at info@openquake.org  
-Back to "Installation":https://github.com/gem/openquake/wiki/Installation
+Back to "Manual Installation":https://github.com/gem/openquake/wiki/Manual-Installation
