@@ -13,7 +13,7 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 
 ###System IT Infrastructure & Architecture
 
-* [[System_Architecture]]
+* [[System Architecture]]
 * [[GEM’s_IT_Infrastructure]]
 
 
