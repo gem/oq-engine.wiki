@@ -1,0 +1,22 @@
+*Gentoo Installation instructions*
+*Part 1: Emerge packages*
+
+You need the following packages from the portage tree:
+
+| *Package*  | *Version*  |  *unstable?*  |
+| dev-python/lxml | 2.2.8 |  |
+| dev-python/pyyaml | 3.09 |  |
+| dev-python/sphinx | 1.0.5 |  |
+| dev-python/nose | 0.11.4 |  |
+| sci-libs/scipy | 0.7.2-r1 |  |
+| dev-python/numpy | 1.4.1 |  |
+| dev-python/django | 1.2.3 |  |
+| dev-python/python-gflags | 1.4 | ~x86 |
+| dev-python/paramiko | 1.7.6 |	 |
+| dev-python/fabric | 0.9.3 | ~x86 |
+| sci-libs/gdal | 1.6.3-r1 |  |
+| dev-python/matplotlib | 1.0.0 |  |
+| dev-python/guppy | 0.1.9 | ~x86 |
+| dev-java/ant | 1.7.1 |  |
+| virtual/jdk | 1.6.0 |  |
+
