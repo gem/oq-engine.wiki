@@ -1,6 +1,0 @@
-Diagram of system components:
-
-!http://openquake.wpengine.com/wp-content/uploads/2010/12/OpenQuake-architecture.png!
-
-
-Back to [[Blue prints|BluePrints]]
