@@ -3,3 +3,11 @@ Given the amount of data we are going to handle at GEM, our software must be abl
 The goal is being able to scale 1) on the amount of space we need to store the results 2) on the amount of power we need to speed up the overall computation. Below find an overview of the system architecture:
 ![System Architecture](http://openquake.wpengine.com/wp-content/uploads/2010/12/OpenQuake-architecture.png)
 
+The diagram above is a simplified illustration of how computations are performed in OpenQuake.
+
+* Computations are functions decorated with @task from Celery.
+* Tasks are serialized and pushed into RabbitMQ’s task queue for processing while the application code waits for a task response.
+* An available Celery daemon will pick up the task from RabbitMQ and spawn a worker to run the task.
+* Celery workers can be distributed across multiple nodes/machines to easily scale computational resources.
+* When the task is complete, the worker places a response in RabbitMQ’s task response queue.
+* The worker will also store resultant data (if any) in the available KVS, where it can be accessed by the application code.
