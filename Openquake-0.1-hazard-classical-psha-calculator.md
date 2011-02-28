@@ -1,24 +1,42 @@
-The GEM Risk calculator is capable of computing losses due to all the possible seismic events that might occur within a given time span using a classical PSHA-based approach. The main product from these calculations will be loss/loss ratio curves although, loss/loss ratio maps for different probabilities of exceedance as well as average loss/loss ratio maps can also be computed.
+## PSHA Input Model
+### Introduction
+First step in the calculation of probabilistic seismic hazard is the creation of an Earthquake Rupture Forecast (ERF) i.e. a list of all the possible ruptures - with an associated probability of occurrence in a given time span - occurring on all the seismic sources considered in a given analysis.  
 
-[[Notes | hhttp://manage.gempad.globalquakemodel.org/10]] 
+In the simplest case, OpenQuake creates the ERF using the information contained in one input file formatted according to a unified PSHA input data model (defined in the course of GEM1 - the GEM kick-off project [[http://www.globalquakemodel.org/gem1]]) currently supporting four types of seismic sources. In particular, for each source type, a set of parameters specifies the data necessary to create a Seismic Source instance and successively calculate the comprehensive set of ruptures with their probability of occurrence.
 
-* Assumptions
-    * Discrete vulnerability functions (in nrml format)
-    * Exposure data (in nrml format)
-    * Probability mass functions (in nrml format)
+The Seismic Sources currently supported by OpenQuake (version 0.1) are:
 
-* Design
-    For this type of assessment, a hazard engine needs to use Classical PSHA to produce hazard curves for the sites where the assets are located. Moreover, this set of hazard curves need to be converted into mass probability functions which will basically provide to the risk engine, the probability of occurrence of each intensity measure level. Given this set of probabilities, the risk engine will compute the expected loss ratio for each asset, and by multiplying this fraction for the value of the asset, the actual loss is computed. 
+* Area sources
+* Grid sources
+* Fault sources based on a
+    * Simple geometry
+    * Complex geometry 
 
-* User stories:
-    * Port risk engine to Python - Framework.
-    * Port risk engine to Python - Loss Curve Calculations.
-    * Calculate PO from PE for loss and loss ratio curves.
+In more complicated cases (i.e. PSHA input models based on a Logic Tree structure) the number of ERFs to be created can reach very high numbers depending on the complexity (i.e. number and properties of branching levels). 
 
-* Suggested Implementation
+### Assumptions
 
-* New features:
-    * Optimize calculations 
+* OpenQuake 0.1 - The seismicity temporal occurrence model follows a Poisson process
+
+### User stories
+
+* OpenQuake 0.5 - Extend the Unified PSHA Input Data model so as to support additional source typologies 
+    * Additional source typologies:
+
+        * Fault sources with a completely irregular surface 
+        * Segmented fault sources 
+        * Background sources
+
+* OpenQuake 0.5 - Generalize the use of different seismicity temporal occurrence models.
+    * Temporal occurrence models:
+
+        * Poisson
+        * Brownian Time Passage
 
 
-Back to [[Blue prints|BluePrints]]
+### Suggested Implementation
+
+* OpenQuake 0.5 - Extend the Unified PSHA Input Data model so as to support additional source typologies 
+* OpenQuake 0.5 - Generalize the use of different seismicity temporal occurrence models.
+
+Back to [[Blue Prints |BluePrints]]
