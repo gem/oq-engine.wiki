@@ -11,25 +11,25 @@ There are a number of dependencies and services that must be installed to run Op
 | *Library name*           | *Version required*      |
 | redis client | >= 2.x     |
 | redis server | >= 2.x     |
-| lxml |
-| pyyaml |	
+| lxml |  |
+| pyyaml | |
 | sphinx | 1.0.5 |
-| nose |
-| scipy |	
-| numpy |
-| shapely |
-| django |
+| nose | |
+| scipy | |
+| numpy | |
+| shapely | |
+| django | |
 | python-gflags | 1.4 |
-| paramiko |
-| fabric |
-| gdal | 
-| matplotlib |
+| paramiko | |
+| fabric | |
+| gdal | |
+| matplotlib | |
 | jpype | >= 0.5.4 |
-| guppy |
-| geohash |
+| guppy | |
+| geohash | |
 | rabbitmq | >= 2.1.1 |
 | celery | >= 2.0.3 |
-| ant |
+| ant | |
 | JDK | 1.6 |
 
 
