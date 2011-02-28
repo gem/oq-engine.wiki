@@ -1,7 +1,7 @@
 Currently we are supporting:
 
 * **[Ubuntu 11.04 64bit](https://github.com/gem/openquake/wiki/Ubuntu-11.04-64bit)** (very easy installation)
-* **Ubuntu 10.10 32bit**
+* **[Ubuntu 10.10 32bit](https://github.com/gem/openquake/wiki/Ubuntu-10.10-32bit)**
 * **Ubuntu 10.04 LTS**
 * **Gentoo Installation instructions** (as of 2011-02-09)
 * **How to get help**
