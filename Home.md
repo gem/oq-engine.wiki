@@ -6,8 +6,6 @@ OpenQuake software provides calculation and assessment of seismic hazard, risk a
 * **[Documentation](https://github.com/gem/openquake/wiki/Documentation)**
 * **[Continuous integration environment](http://openquake.globalquakemodel.org)**
 * **[Code review tool](http://gemreview.appspot.com/)**
-* **[Community page](http://openquake.org/community/)**
-
 
 To get involved in OpenQuake, please join us on IRC (irc.freenode.net) in "the #openquake channel":http://irc.freenode.net/#openquake. We also make extensive use of "our mailing list" [[http://groups.google.com/group/openquake-dev]].
 
@@ -15,4 +13,4 @@ In order to use OpenQuake, you'll need some input data. We have republished the 
 
 The seismic hazard calculations of OpenQuake are powered by OpenSHA-lite, a stripped-down and library-ified version of the OpenSHA application from [[http://www.opensha.org]]. OpenSHA-lite is available at [[http://github.com/gem/opensha]].
 
-For more information on OpenQuake, the community and extensive documentation on its installation, please visit **[[http://openquake.org]]**
+For more information on OpenQuake, the **[community](http://openquake.org/community/)** and extensive documentation on its installation, please visit **[[http://openquake.org]]**
