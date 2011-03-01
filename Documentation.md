@@ -1,8 +1,8 @@
-### Users Manual
-The first public release of OpenQuake is a development release and does not include a users.
-
 ### Code Documentation 
 * Current **[code documentation](http://openquake.globalquakemodel.org/docs)**
+
+### Users Manual
+The first public release of OpenQuake is a development release and does not include a users.
 
 ### Developers Manual
 Welcome to the OpenQuake documentation guide. This guide is a practical introduction for developers of OpenQuake. It explores the concepts behind OpenQuake, the framework for constructing an application, and the tools for developing, testing, and publishing software within the OpenQuake project.
