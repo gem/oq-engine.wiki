@@ -6,7 +6,7 @@ Currently we are supporting:
 * **"Gentoo Installation instructions":https://github.com/gem/openquake/wiki/Gentoo-Installation-instructions**
 * **"Running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake**
 
-Note: the above tutorials refers to an installation on your _**local environment**_. We also tried an installation on a chrooted environment. Check this guide for a _**chrooted installation**_. 
+Note: the above tutorials refers to an installation on your _**local environment**_. We also tried an installation on a chrooted environment. Check this "guide":https://github.com/gem/openquake/wiki/Chroot-environment for a _**chrooted installation**_. 
 
 If you are running Mac OSX we recommend that you develop with a "virtual environment":https://github.com/gem/openquake/wiki/Virtual-Environment.
 
