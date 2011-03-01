@@ -1,3 +1,81 @@
 *Instructions for Ubuntu 10.04 LTS 32bit*
 
 Within a chrooted environment you can install and run OpenQuake without affecting your local environment. First of all we need to create the environment. Open a terminal, and type:
+
+<pre>
+sudo apt-get install debootstrap
+sudo mkdir -p /var/chroot/ubuntu-lucid
+sudo debootstrap --variant=buildd --arch i386 lucid \
+     /var/chroot/ubuntu-lucid http://archive.ubuntu.com/ubuntu
+# wait that the bootstrap of the chroot environment finishes
+sudo echo "[lucidchroot]
+description=Ubuntu lucid
+directory=/var/chroot/ubuntu-lucid
+priority=3
+root-groups=root
+type=directory
+">>/etc/schroot/schroot.conf
+
+schroot -l # to see if lucidchroot exists
+schroot -c lucidchroot # to access to the chroot
+cd $HOME
+</pre>
+
+We are now in the *chroot environment* and we can install the minimal Ubuntu packages through apt:
+
+<pre>
+apt-get install language-pack-en # type Y to continue
+apt-get install ubuntu-minimal
+echo "deb http://archive.ubuntu.com/ubuntu lucid main universe" > /etc/apt/sources.list
+apt-get update
+</pre>
+
+If you have RabbitMQ already running stop it (with /etc/init.d/rabbitmq-server stop outside the chroot), and type:
+
+<pre>
+mkdir /root/src ; cd /root/src
+</pre>
+
+You can now follow the Ubuntu tutorial "here":https://github.com/gem/openquake/wiki/Installation, but skipping:
+
+<pre>
+echo "export JAVA_HOME=/usr/lib/jvm/java-6-openjdk" >> $HOME/.bashrc
+</pre>
+
+It’s time now to start the services. We have two options here, with or without screen. If you don’t know how to use the package screen follow these instructions:
+
+<pre>
+redis-server > /dev/null &
+cd /root/src/openquake
+JAVA_HOME=/usr/lib/jvm/default-java celeryd 2> /dev/null &
+JAVA_HOME=/usr/lib/jvm/default-java python run_tests.py
+</pre>
+
+Otherwise, if you want to use screen, install/launch it with:
+
+<pre>
+apt-get install screen
+screen
+</pre>
+
+And start Redis server with:
+
+<pre>
+redis-server
+</pre>
+
+In another screen launch Celery inside the OpenQuake directory:
+
+<pre>
+cd /to/your/openquake/dir/
+JAVA_HOME=/usr/lib/jvm/default-java celeryd
+</pre>
+
+Finally we can run the tests suite. Open another screen and type:
+
+<pre>
+JAVA_HOME=/usr/lib/jvm/default-java python run_tests.py
+</pre>
+
+Remember that for further assistance you can get help through our mailing list or on irc.freenode.net (freenode network) at #openquake.
+Back to "Installation":https://github.com/gem/openquake/wiki/Installation
