@@ -1,5 +1,5 @@
 ### Users Manual
-The first public release of OpenQuake is a development release and does not include a users 
+The first public release of OpenQuake is a development release and does not include a users.
 
 ### Code Documentation 
 * Current **[code documentation](http://openquake.globalquakemodel.org/docs)**
