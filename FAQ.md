@@ -1,0 +1,1 @@
+If you have any problem during the installation of OpenQuake, please check this list before asking on IRC/ML.
