@@ -1,0 +1,3 @@
+*Instructions for Ubuntu 10.04 LTS 32bit*
+
+Within a chrooted environment you can install and run OpenQuake without affecting your local environment. First of all we need to create the environment. Open a terminal, and type:
