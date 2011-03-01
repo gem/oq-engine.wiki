@@ -104,7 +104,7 @@ IOError: Socket closed
 
 This is because RabbitMQ server is not properly configured. Please look at the "Installation":https://github.com/gem/openquake/wiki/Installation page to learn how to properly configure RabbitMQ.
 
-celery.exceptions.ImproperlyConfigured: Celery needs to be configured to run celeryd.
+bq. *celery.exceptions.ImproperlyConfigured: Celery needs to be configured to run celeryd.*
 
 A more detailed stack trace: 
 
@@ -149,5 +149,4 @@ import gflags_validators ImportError: No module named gflags_validators
 
 Make sure you have the proper version of python-gflags installed. Check out the "Installation":https://github.com/gem/openquake/wiki/Installation page for more information.
 
-If everything went well, you can visit the "running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake page to learn which services you need to start and how to run a smoke test or the tests suite. Remember that for any problem you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
 Back to "Documentation":https://github.com/gem/openquake/wiki/Documentation
