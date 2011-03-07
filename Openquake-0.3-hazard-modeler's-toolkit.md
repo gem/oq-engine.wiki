@@ -1,6 +1,6 @@
-##PSHA Hazard Modeller's Toolkit
+##PSHA Hazard Modeler's Toolkit
 ### Introduction
-The Modeller's Toolkit is the second fundamental component developed by GEM together with the hazard modelling community. This toolkit is intended to become a fundamental instrument for the creation of PSHA input models. These models will be one of the inputs to the OpenQuake Hazard engine. The output from the Modeller's Toolkit is the _PSHA Input Model_, which contains two components: 1) the _Seismic Source System _describes the full composition of the seismic source model, which includes the corresponding attributes for each source and the respective weighting in the Logic Tree ; 2) the _GMPE System_ identifies the GMPEs intended for use in the hazard analysis and their respective weights in the Logic Tree.
+The Modeler's Toolkit is the second fundamental component developed by GEM together with the hazard modelling community. This toolkit is intended to become a fundamental instrument for the creation of PSHA input models. These models will be one of the inputs to the OpenQuake Hazard engine. The output from the Modeler's Toolkit is the _PSHA Input Model_, which contains two components: 1) the _Seismic Source System _describes the full composition of the seismic source model, which includes the corresponding attributes for each source and the respective weighting in the Logic Tree ; 2) the _GMPE System_ identifies the GMPEs intended for use in the hazard analysis and their respective weights in the Logic Tree.
 
 [[Notes | http://manage.gempad.globalquakemodel.org/6]] 
 
@@ -34,7 +34,7 @@ The tool is also intended to provide the user with some basic GIS tools such as:
 
 With the above capabilities the user should be able to make a selection of a region containing earthquake activity (from the earthquake catalog) and fault sources (observations), and pass that selection to be computed against a list of pre-coded algorithms that will generate (in a logic-tree format) PSHA input models. Our intention is to initially incorporate basic functionalities and progressively extend them. An initial version of the toolkit is planned to be included in version 0.3 of OpenQuake.
 
-work-flow for GEM's modeler's toolkit:
+work-flow for GEM's Hazard Modeler's Toolkit:
 
 [[http://openquake.org/wp-content/uploads/2011/03/Hazard-Modelers-Toolkit-Workflow-image.jpg]]
 
