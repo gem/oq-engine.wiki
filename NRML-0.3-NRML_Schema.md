@@ -11,8 +11,6 @@ One of the goal of GEM is to implement a standard format for data exchange for R
 A coordinated effort will be made to review using rietveld and collate commentary to the ML. Then, apply proposed (consensus) changes, and update all relevant xml, xml schemas and parsers.
 
 * User stories:
-    * Support SHAML input format to engine.
-    * Add shaML schema to github.
     * Add serialization method to shaml codec.
     * Extend shaML schema for Loss and Loss Ratio Curves.
     * Serialize Hazard Curves from memcache to shaML.
