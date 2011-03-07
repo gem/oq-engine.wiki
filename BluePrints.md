@@ -80,9 +80,8 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 
 ###Release 0.1 
 * [[NRML-0.1-NRML_Schema]]
-* [[NRML-0.2-NRML_Schema]]
 * [[NRML-0.3-NRML_Schema]]
-* [[NRML-0.4-NRML_Schema]]
+* [[NRML-0.5-NRML_Schema]]
 
 ##[[RiskLib]]
 
