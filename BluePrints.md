@@ -30,10 +30,10 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 * [[OpenQuake-Hazard UHS Calculator]]
 
 ###Release 0.5
-* [[OpenQuake-0.5-Hazard Modeller's Toolkit]]
+* [[OpenQuake-0.5-Hazard Modeler's Toolkit]]
 
 ###Release 0.7
-* [[OpenQuake-0.7-Hazard Modeller's Toolkit]]
+* [[OpenQuake-0.7-Hazard Modeler's Toolkit]]
 
 ###Release 1.x
 * [[OpenQuake-1.0-Ground Motion Field Calculator]]
