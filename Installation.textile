@@ -10,7 +10,7 @@ Note: the above tutorials refers to an installation on your _**local environment
 
 If you are running *Mac OSX* we recommend that you develop with a "virtual environment":https://github.com/gem/openquake/wiki/Virtual-Environment.
 
-We currently are not supporting *windows OS*, however we can recommend !this(https://github.com/gem/openquake/wiki/Windows-OS)! workaround
+We currently are not supporting *windows OS*, however we can recommend "this":https://github.com/gem/openquake/wiki/Windows-OS workaround
 
 **Dependencies**
 
