@@ -1,4 +1,4 @@
-We currently are not supporting an installation of OpenQuake on Windows operating systems, however we can recommend this workaround.
+We are currently not supporting an installation of OpenQuake on Windows operating systems, however we can recommend this workaround.
 
 If you are running a Windows operating system, we suggest that you use a virtual machine with an installation of Ubuntu to run OpenQuake.
 
