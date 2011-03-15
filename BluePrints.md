@@ -46,7 +46,7 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 * [[OpenQuake-0.1-Risk-Probabilistic_Event_Based_Risk_Assessment]]
 
 ###Release 0.3
-* [[OpenQuake-0.3-Risk-Classical_PSHA_Based_Risk_Assessment]]
+* [[OpenQuake 0.3 Risk Classical_PSHA_Based_Risk_Assessment]]
 
 ###Release 0.4
 * [[OpenQuake-0.4-Risk-Deterministic_Event_Based_Risk_Assessment]]
