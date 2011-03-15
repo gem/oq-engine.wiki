@@ -50,7 +50,7 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 
 ###Release 0.4
 * [[OpenQuake-0.4-Risk-Deterministic_Event_Based_Risk_Assessment]]
-* [[OpenQuake 0.4_Risk Continuous_Vulnerability_Functionn]]
+* [[OpenQuake-0.4_Risk-Continuous_Vulnerability_Function]]
 
 ###Release 0.5
 * [[OpenQuake-0.5-Risk-Fragility_Consequence_Function_Based_Risk_Assessment]]
