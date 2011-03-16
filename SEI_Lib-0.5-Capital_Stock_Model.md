@@ -28,4 +28,4 @@ Values of Capital Stocks will be estimated under alternative methods, namely, a 
 The model should integrate into OpenQuake as a set of models similar to the existing Hazard & Risk models. It should be possible to run as a sub-task in an existing openquake / RiskLib job.
 
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]
