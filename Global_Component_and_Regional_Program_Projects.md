@@ -17,3 +17,5 @@ GEM Regional Programmes involve local experts using GEM software and tools, who 
 For more information vist the [[GEM | http://www.globalquakemodel.org/]]
 
 Back to [[Blueprints|BluePrints]]
+
+Back to [Wiki Home](https://github.com/gem/openquake/wiki)
