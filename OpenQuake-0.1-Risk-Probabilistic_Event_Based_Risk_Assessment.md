@@ -24,4 +24,4 @@ The risk engine starts by computing the losses for each ground motion field, and
 * Suggested Implementation
 
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]
