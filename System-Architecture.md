@@ -13,3 +13,7 @@ The diagram above is a simplified illustration of how computations are performed
 * The worker will also store resultant data (if any) in the available KVS, where it can be accessed by the application code.
 
 Back to [Documentation](https://github.com/gem/openquake/wiki/Documentation)
+
+Back to [[Blueprints|BluePrints]]
+
+Back to [Wiki Home](https://github.com/gem/openquake/wiki)
