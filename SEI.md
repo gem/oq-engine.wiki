@@ -7,4 +7,6 @@ issues of vulnerability, adaptation, mitigation and coping strategies.
 * Building tools for addressing specific topics (t.b.d.) 
 * Developing a graphical tool for improving communication of SEI 
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]
+
+Back to [Wiki Home](https://github.com/gem/openquake/wiki)
