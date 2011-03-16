@@ -39,4 +39,4 @@ In more complicated cases (i.e. PSHA input models based on a Logic Tree structur
 * OpenQuake 0.5 - Extend the Unified PSHA Input Data model so as to support additional source typologies 
 * OpenQuake 0.5 - Generalize the use of different seismicity temporal occurrence models.
 
-Back to [[Blue Prints |BluePrints]]
+Back to [[Blueprints |BluePrints]]
