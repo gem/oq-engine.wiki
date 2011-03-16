@@ -13,17 +13,7 @@ A coordinated effort will be made to review using rietveld and collate commentar
 * User stories:
     * Support SHAML input format to engine.
     * Add shaML schema to github.
-    * Add serialization method to shaml codec.
-    * Extend shaML schema for Loss and Loss Ratio Curves.
-    * Serialize Hazard Curves from memcache to shaML.
-    * Rename shaML.
-    * Extend shaML to support ground-motion probability mass functions.
-    * Review and refactor shaML schema.
-    * Refactor exposure and vulnerability parser to read from the new schema.
-    * Serialize PMFs from memcache to shaML.
-    * Extend shaML for ERF logic trees.
-    * Extend shaML for GMPE logic trees.
-    * Define nrML schema containing input data for deterministic ground motion field calculation.
+ 
 
 * Suggested Implementation
 

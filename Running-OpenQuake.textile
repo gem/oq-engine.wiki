@@ -1,0 +1,55 @@
+There are three services needed to run OpenQuake: _Redis_, _RabbitMQ_ and _Celery_.
+
+Skip this step if you are using Ubuntu. Otherwise open a new terminal, and type:
+
+<pre>
+sudo redis-server
+</pre>
+
+Skip this step if you are using Ubuntu. Otherwise open a new terminal, and type:
+
+<pre>
+sudo rabbitmq-server
+</pre>
+
+To start Celery, you must be inside your OpenQuake directory. Open a new terminal, and type:
+
+<pre>
+cd /to/your/openquake/dir/
+celeryd
+</pre>
+
+You should see something like:
+
+<pre>
+[...]
+[...]
+WARNING:celery:celery@YOUR_HOSTNAME has started.
+</pre>
+
+In case you see [these errors](http://pastebin.ubuntu.com/566580/) when running celeryd as a non-root user please make sure the permissions for /dev/shm are set as follows:
+
+<pre>
+sudo chmod 01777 /dev/shm/
+ls -ld /dev/shm/
+drwxrwxrwt 2 root root 40 2011-02-13 11:03 /dev/shm/
+</pre>
+
+We can now run the test suite, with:
+
+<pre>
+cd /to/your/openquake/dir/
+python run_tests.py
+</pre>
+
+Or a smoke test, with:
+
+<pre>
+cd /to/your/openquake/dir/
+python bin/openquake --config_file=smoketests/simplecase/config.gem  --debug=debug
+</pre>
+
+Further assistance you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
+your installation was successful you can now visit the "running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake page to learn which services you need to start and how to run a smoke test or the tests suite. Enjoy!
+Please help us improve the process, if you have any suggestion that could improve this documentation contact us at info@openquake.org  
+Back to "Installation":https://github.com/gem/openquake/wiki/Installation

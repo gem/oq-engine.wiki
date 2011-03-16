@@ -19,4 +19,4 @@ Using a spectrum (e.g: acceleration, displacement)  provided by the hazard engin
 * Suggested Implementation
 
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]

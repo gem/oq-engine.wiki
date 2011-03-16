@@ -26,4 +26,4 @@ New feature:
 * Add support for M-R-epsilon disaggregation
 * Add support for geographic disaggregation
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]

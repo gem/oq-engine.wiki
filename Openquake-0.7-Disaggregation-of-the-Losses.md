@@ -11,4 +11,4 @@ The disaggregation of losses will allow users to identify what are the sources t
     * Probabilistic event-based risk calculator (for both disaggregation methods)
 
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]

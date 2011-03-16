@@ -1,0 +1,54 @@
+*Ubuntu 10.10 32bit*
+
+There are some dependencies that can be installed through _apt_, some must be installed through _pip_ and some other must be compiled manually. First of all, we install the apt dependencies. Open a terminal and type:
+
+<pre>
+sudo apt-get install python-setuptools python-nose python-guppy python-jpype \
+    python-lxml g++ python-dev fabric python-numpy python-shapely python-scipy \
+    python-paramiko python-gdal python-matplotlib checkinstall rabbitmq-server \
+    openjdk-6-jdk ant wget python-yaml python-django python-redis redis-server
+</pre>
+
+Then we are going to install the pip dependencies. To get the latest pip installation available we use _easy_install_:
+
+<pre>
+sudo easy_install pip
+sudo pip install python-gflags==1.4 celery sphinx
+</pre>
+
+_geohash_ and _redis_ (server part) must be compiled manually. For geohash, type:
+
+<pre>
+wget http://python-geohash.googlecode.com/files/python-geohash-0.7.1.tar.gz
+tar xfvz python-geohash-0.7.1.tar.gz
+cd python-geohash-0.7.1
+sudo python setup.py install
+</pre>
+
+_RabbitMQ_, another library needed in the OpenQuake architecture, has already been installed through apt, but needs to be configured. We must add a user and a virtualhost for celery. These are the commands needed:
+
+<pre>
+sudo rabbitmqctl add_user celeryuser celery
+sudo rabbitmqctl add_vhost celeryvhost
+sudo rabbitmqctl set_permissions -p celeryvhost celeryuser ".*" ".*" ".*"
+</pre>
+
+In order to have the Java side working correctly, we must set some parameters for _JPype_. Basically, we must point JPype to the current JDK installation, and set up the maximum amount of heap space we can use in OpenQuake. *Remember to set an heap space that is less than the amount of your physical memory.*
+
+<pre>
+echo "export JAVA_HOME=/usr/lib/jvm/java-6-openjdk" >> $HOME/.bashrc
+cd /to/your/openquake/dir/
+edit openquake/java.py, line 52: def jvm(max_mem=4000)
+</pre>
+
+We also need to build the Java OpenQuake classes for the hazard stuff.
+
+<pre>
+cd /to/your/openquake/dir/
+ant build-openquake-jar
+</pre>
+
+Further assistance you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
+your installation was successful you can now visit the "running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake page to learn which services you need to start and how to run a smoke test or the tests suite. Enjoy!
+Please help us improve the process, if you have any suggestion that could improve this documentation contact us at info@openquake.org  
+Back to "Installation":https://github.com/gem/openquake/wiki/Installation

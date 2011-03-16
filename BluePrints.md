@@ -13,8 +13,8 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 
 ###System IT Infrastructure & Architecture
 
-* [[System_Architecture]]
 * [[GEM’s_IT_Infrastructure]]
+* [[System Architecture]]
 
 
 ##[[Hazard]]
@@ -25,15 +25,15 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 * [[OpenQuake-0.1-Hazard Stochastic PSHA Calculator]]
 
 ###Release 0.3
-* [[OpenQuake-0.3-Hazard Modeller's Toolkit]]
+* [[OpenQuake-0.3-Hazard Modeler's Toolkit]]
 * [[OpenQuake-0.3-Hazard-Disaggregation_Calculator]]
 * [[OpenQuake-Hazard UHS Calculator]]
 
 ###Release 0.5
-* [[OpenQuake-0.5-Hazard Modeller's Toolkit]]
+* [[Openquake-0.5-hazard-modeler's-toolkit]]
 
 ###Release 0.7
-* [[OpenQuake-0.7-Hazard Modeller's Toolkit]]
+* [[Openquake-0.7-hazard-modeler's-toolkit]]
 
 ###Release 1.x
 * [[OpenQuake-1.0-Ground Motion Field Calculator]]
@@ -43,15 +43,17 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 ###Release 0.1
 * [[OpenQuake-0.1-Risk-Input]]
 * [[OpenQuake-0.1-Risk-Output]]
-* [[OpenQuake-0.1-Risk-Classical_PSHA_Based_Risk_Assessment]]
 * [[OpenQuake-0.1-Risk-Probabilistic_Event_Based_Risk_Assessment]]
 
 ###Release 0.3
-* [[OpenQuake-0.3-Risk-Deterministic_Event_Based_Risk_Assessment]]
-* [[OpenQuake-0.3-Risk-Continuous_Vulnerability_Function]]
-* [[OpenQuake-0.3-Risk-Fragility_Consequence_Function_Based_Risk_Assessment]]
+* [[OpenQuake 0.3 Risk Classical_PSHA_Based_Risk_Assessment]]
+
+###Release 0.4
+* [[OpenQuake-0.4-Risk-Deterministic_Event_Based_Risk_Assessment]]
+* [[OpenQuake-0.4_Risk-Continuous_Vulnerability_Function]]
 
 ###Release 0.5
+* [[OpenQuake 0.5 Risk Fragility_Consequence_Function_Based_Risk_Assessment]]
 * [[OpenQuake-0.5-Risk-Non_Linear_Static_Methods]]
 * [[OpenQuake-0.5-Risk-Wesson_et_al_Calculator]]
 
@@ -80,6 +82,8 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 
 ###Release 0.1 
 * [[NRML-0.1-NRML_Schema]]
+* [[NRML 0.3 NRML_Schema]]
+* [[NRML-0.5-NRML_Schema]]
 
 ##[[RiskLib]]
 

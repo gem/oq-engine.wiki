@@ -68,4 +68,4 @@ There's a number of features we're planning to implement within the next few mon
 
 
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]

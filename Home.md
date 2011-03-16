@@ -2,15 +2,31 @@
 
 OpenQuake software provides calculation and assessment of seismic hazard, risk and socio-economic impact of earthquakes via the data, methods and standards that are being developed by **[GEM](http://www.globalquakemodel.org)** and its collaborators on global and regional scale. Within this wiki you can find:
 
-* The **[blueprints](https://github.com/gem/openquake/wiki/BluePrints)** for ongoing development
-* The **[continuous integration environment](http://openquake.globalquakemodel.org)**
-* Current **[code documentation](http://openquake.globalquakemodel.org/docs)**
-* The **[code review](http://gemreview.appspot.com/)** tool
+* **[Blueprints](https://github.com/gem/openquake/wiki/BluePrints)**
+    * [Overview](https://github.com/gem/openquake/wiki/BluePrints)
+    * [GEM IT Infrastructure](https://github.com/gem/openquake/wiki/GEM_IT_Infrastructure)
+    * [System Architecture](https://github.com/gem/openquake/wiki/System-Architecture)
+    * [Hazard](https://github.com/gem/openquake/wiki/Hazard)
+    * [Risk](https://github.com/gem/openquake/wiki/Risk)
+    * [Social and Economic Impact](https://github.com/gem/openquake/wiki/SEI)
+    * [NRML Schema](https://github.com/gem/openquake/wiki/NRML_Schema)
+    * [RiskLib](https://github.com/gem/openquake/wiki/RiskLib)
+    * [Global Component and Regional Program Projects](https://github.com/gem/openquake/wiki/Global_Component_and_Regional_Program_Projects)
+* **[Documentation](https://github.com/gem/openquake/wiki/Documentation)**
+    * [System Architecture](https://github.com/gem/openquake/wiki/System-Architecture)
+    * [Source Code](https://github.com/gem/openquake/wiki/Source-Code)
+    * [Code Guidelines](https://github.com/gem/openquake/wiki/Code-Guidelines)
+    * [Installation](https://github.com/gem/openquake/wiki/Installation)
+    * [Running OpenQuake](https://github.com/gem/openquake/wiki/Running-OpenQuake)
+    * [FAQ](https://github.com/gem/openquake/wiki/FAQ)
 
-To get involved in OpenQuake, please join us on IRC (irc.freenode.net) in "the #openquake channel":http://irc.freenode.net/#openquake. We also make extensive use of "our mailing list" [[http://groups.google.com/group/openquake-dev]].
+* **[Continuous integration environment](http://openquake.globalquakemodel.org)**
+* **[Code review tool](http://gemreview.appspot.com/)**
+
+To get involved in OpenQuake, please join us on IRC (irc.freenode.net) in the #openquake channel by using an IRC client or via web at [[http://webchat.freenode.net]]. We also make use of our mailing list [[http://groups.google.com/group/openquake-dev]].
 
 In order to use OpenQuake, you'll need some input data. We have republished the USGS National Seismic Hazard Mapping Project dataset (including bug fixes to be compatible with the OpenQuake converter library), available at [[http://github.com/gem/usgs-nshm]]
 
 The seismic hazard calculations of OpenQuake are powered by OpenSHA-lite, a stripped-down and library-ified version of the OpenSHA application from [[http://www.opensha.org]]. OpenSHA-lite is available at [[http://github.com/gem/opensha]].
 
-For more information on OpenQuake, the community and extensive documentation on its installation, please visit **[[http://openquake.org]]**
+For more information on OpenQuake, the **[community](http://openquake.org/community/)** and extensive documentation on its installation, please visit **[[http://openquake.org]]**
