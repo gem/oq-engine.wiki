@@ -59,5 +59,5 @@ OPTIONS:
     * JSON (YAML-subset)
     
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]
 
