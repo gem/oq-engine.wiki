@@ -10,4 +10,6 @@
 - Loss maps (conditional loss, mean loss) 
 - Loss statistics (mean loss, standard deviation of loss etc.)
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]
+
+Back to [Wiki Home](https://github.com/gem/openquake/wiki)
