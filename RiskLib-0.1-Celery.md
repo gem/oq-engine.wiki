@@ -8,4 +8,4 @@ The result of the task can be stored for later retrieval (called its “tombston
 
 You can find more information at: [[http://ask.github.com/celery/index.html]]
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]
