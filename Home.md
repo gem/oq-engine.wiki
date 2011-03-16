@@ -4,6 +4,13 @@ OpenQuake software provides calculation and assessment of seismic hazard, risk a
 
 * **[Blueprints](https://github.com/gem/openquake/wiki/BluePrints)**
 * **[Documentation](https://github.com/gem/openquake/wiki/Documentation)**
+    * [System Architecture](https://github.com/gem/openquake/wiki/System-Architecture)
+    * [Source Code](https://github.com/gem/openquake/wiki/Source-Code)
+    * [Code Guidelines](https://github.com/gem/openquake/wiki/Code-Guidelines)
+    * [Installation](https://github.com/gem/openquake/wiki/Installation)
+    * [Running OpenQuake](https://github.com/gem/openquake/wiki/Running-OpenQuake)
+    * [FAQ](https://github.com/gem/openquake/wiki/FAQ)
+
 * **[Continuous integration environment](http://openquake.globalquakemodel.org)**
 * **[Code review tool](http://gemreview.appspot.com/)**
 
