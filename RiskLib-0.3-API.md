@@ -74,4 +74,4 @@ When any of the POST actions are performed an OpenQuake Job will need to be crea
 
 It would be easiest to create the API as a WSGI framework, because it makes it very easy to hang middleware off the chain (making things like authentication absolutely trivial). A good place to look would be the OpenStack Nova API which was turned into a WSGI framework for the Austin release.
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]
