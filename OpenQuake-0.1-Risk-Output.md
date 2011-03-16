@@ -32,4 +32,4 @@ Interfaces need to be created that will allow the risk engine to export the resu
 The output component should be developed once all other schema, data and computational components have been put in place.
 
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]
