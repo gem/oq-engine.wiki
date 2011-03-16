@@ -9,4 +9,4 @@ New features:
 1. Tools for the creation of gridded seismicity models based on: historical seismicity, instrumental seismicity, strain rate models, active fault data
      * Seismicity smoothing algorithms
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]
