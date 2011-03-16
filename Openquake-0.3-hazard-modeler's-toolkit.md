@@ -55,4 +55,4 @@ work-flow for GEM's Hazard Modeler's Toolkit:
 ### Suggested Implementation
 
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]
