@@ -21,3 +21,4 @@
 
 Back to [[Blue prints|BluePrints]]
  
+Back to [Wiki Home](https://github.com/gem/openquake/wiki)
