@@ -7,4 +7,4 @@ New features:
 1. Tools for the creation of source model logic tree
 1. Tools for the creation of ground motion model logic tree
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]
