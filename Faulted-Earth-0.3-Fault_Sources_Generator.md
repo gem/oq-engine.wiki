@@ -38,4 +38,4 @@ Figure 1: work-flow for the Faulted Source Fault Source Generator Tool:
 The tool should use an instance of GeoNode, or it should be based on an centralized GEM GeoNode instance. Consider a neat tool called readygxp (http://github.com/opengeo/readygxp) which gives us an all-purpose web mapping client template that includes the GeoNode stack.
 
 
-Back to [[Blue prints|BluePrints]]
+Back to [[Blueprints|BluePrints]]
