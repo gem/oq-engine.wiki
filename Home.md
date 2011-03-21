@@ -6,12 +6,7 @@ OpenQuake software provides calculation and assessment of seismic hazard, risk a
     * [Overview](https://github.com/gem/openquake/wiki/BluePrints)
     * [GEM IT Infrastructure](https://github.com/gem/openquake/wiki/GEM_IT_Infrastructure)
     * [System Architecture](https://github.com/gem/openquake/wiki/System-Architecture)
-    * [Hazard](https://github.com/gem/openquake/wiki/Hazard)
-    * [Risk](https://github.com/gem/openquake/wiki/Risk)
-    * [Social and Economic Impact](https://github.com/gem/openquake/wiki/SEI)
-    * [NRML Schema](https://github.com/gem/openquake/wiki/NRML_Schema)
-    * [RiskLib](https://github.com/gem/openquake/wiki/RiskLib)
-    * [Global Component and Regional Program Projects](https://github.com/gem/openquake/wiki/Global_Component_and_Regional_Program_Projects)
+    * [Blueprints](https://github.com/gem/openquake/wiki/BluePrints)(https://github.com/gem/openquake/wiki/Global_Component_and_Regional_Program_Projects)
 * **[Documentation](https://github.com/gem/openquake/wiki/Documentation)**
     * [System Architecture](https://github.com/gem/openquake/wiki/System-Architecture)
     * [Source Code](https://github.com/gem/openquake/wiki/Source-Code)
