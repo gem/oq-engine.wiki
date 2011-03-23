@@ -19,4 +19,4 @@ _What do we test?_
 * Code completeness (coverage and smoketests)
 * Code quality (pylint, pep8, ect.)
 
-Back to [Documentation](https://github.com/gem/openquake/wiki/Documentation)
+Back to [Wiki Home](https://github.com/gem/openquake/wiki)
