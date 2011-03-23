@@ -34,8 +34,7 @@ To get involved in OpenQuake, please join us on IRC (irc.freenode.net) in the #o
 
 In order to use OpenQuake, you'll need some input data. We have republished the USGS National Seismic Hazard Mapping Project dataset (including bug fixes to be compatible with the OpenQuake converter library), available at [[http://github.com/gem/usgs-nshm]]
 
-The seismic hazard calculations of OpenQuake are powered by OpenSHA-lite, a stripped-down and library-ified version of the OpenSHA application from [[http://www.opensha.org]]. OpenSHA-lite is available at [[http://github.com/gem/opensha]].
+The seismic hazard calculations of OpenQuake are powered by OpenSHA-lite, a stripped-down and library-ified version of the OpenSHA application from <a href="http://www.opensha.org" target="_blank">OpenSHA.org</a> and <a http://github.com/gem/opensha" target="_blank">OpenSHA-lite</a>
 
-For more information on OpenQuake, the **<a href="http://openquake.org/community/" target="_blank">OpenQuake Community</a>
-** and extensive documentation on its installation, please visit **<a href="http://openquake.org" target="_blank">OpenQuake.org</a>
+You can find more infrormation about the project at **<a href="http://openquake.org" target="_blank">OpenQuake.org</a>
 **
