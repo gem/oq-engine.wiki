@@ -49,6 +49,7 @@ cd /to/your/openquake/dir/
 python bin/openquake --config_file=smoketests/simplecase/config.gem  --debug=debug
 </pre>
 
+Ok, so now you have successfully installed OpenQuake, you have run the smocktests and everything is in order, you might be asking now what? You may want to begin to modify the config.gem file to add your own data to be used in the calculation, or change the bounding box of the calculation area. We are currently in the process of creating a user manual that will be a complet guide to using OpenQuake.
 Further assistance you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
 Please help us improve the process, if you have any suggestion that could improve this documentation contact us at info@openquake.org  
 
