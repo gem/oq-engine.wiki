@@ -10,10 +10,6 @@ Currently we are supporting:
 
 Note: the above tutorials refers to an installation on your _**local environment**_. We also tried an installation on a chrooted environment. Check this "guide":https://github.com/gem/openquake/wiki/Chroot-environment for a _**chrooted installation**_. 
 
-We currently are not supporting *Mac OS X*, however we can recommend "this":https://github.com/gem/openquake/wiki/Mac-OS-X workaround
-
-We currently are not supporting *Windows*, however we can recommend "this":https://github.com/gem/openquake/wiki/Windows-OS workaround
-
 **Dependencies**
 
 There are a number of dependencies and services that must be installed to run OpenQuake. This is the list of dependencies needed, along with the version required, if necessary:
