@@ -14,4 +14,4 @@ In order to commit to the Github code repository the following steps must be tak
 * Create a clone of the OpenQuake code repository
 * Once you have some code to commit, submit a [pull request](https://github.com/gem/openquake/pull/new/master). This will trigger a merge bot to run a build that checks for quality, if it passes the code will then be reviewed by a developer and then submitted to the master branch, and will be included in the next project release
 
-Back to [Documentation](https://github.com/gem/openquake/wiki/Documentation)
+Back to [Wiki Home](https://github.com/gem/openquake/wiki)
