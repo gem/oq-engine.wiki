@@ -36,4 +36,6 @@ In order to use OpenQuake, you'll need some input data. We have republished the 
 
 The seismic hazard calculations of OpenQuake are powered by OpenSHA-lite, a stripped-down and library-ified version of the OpenSHA application from [[http://www.opensha.org]]. OpenSHA-lite is available at [[http://github.com/gem/opensha]].
 
-For more information on OpenQuake, the **[community](http://openquake.org/community/)** and extensive documentation on its installation, please visit **[[http://openquake.org]]**
+For more information on OpenQuake, the **<a href="http://openquake.org/community/" target="_blank">OpenQuake Community</a>
+** and extensive documentation on its installation, please visit **<a href="http://openquake.org" target="_blank">OpenQuake.org</a>
+**
