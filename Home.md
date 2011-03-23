@@ -1,6 +1,6 @@
 ## Welcome to the OpenQuake wiki!
 
-OpenQuake software provides calculation and assessment of seismic hazard, risk and socio-economic impact of earthquakes via the data, methods and standards that are being developed by **[GEM](http://www.globalquakemodel.org)** (Global Earthquake Model) and its collaborators on global and regional scale. Within this wiki you can find:
+OpenQuake software provides calculation and assessment of seismic hazard, risk and socio-economic impact of earthquakes via the data, methods and standards that are being developed by **<a href="http://www.globalquakemodel.org" target="_blank">GEM</a>** (Global Earthquake Model) and its collaborators on global and regional scale. Within this wiki you can find:
 
 * **[Blueprints](https://github.com/gem/openquake/wiki/BluePrints)**
     * [Overview](https://github.com/gem/openquake/wiki/BluePrints)
@@ -26,9 +26,9 @@ OpenQuake software provides calculation and assessment of seismic hazard, risk a
     * [Running OpenQuake](https://github.com/gem/openquake/wiki/Running-OpenQuake)
     * [FAQ](https://github.com/gem/openquake/wiki/FAQ)
 
-* **[Current code documentation](http://openquake.globalquakemodel.org:8000/docs/)**
-* **[Continuous integration environment](http://openquake.globalquakemodel.org)**
-* **[Code review tool](http://gemreview.appspot.com/)**
+* **<a href="http://openquake.globalquakemodel.org:8000/docs/" target="blank">Current code documentation</a>**
+* **<a href="http://openquake.globalquakemodel.org" target="blank">Continuous integration environment</a>**
+* **<a href="http://gemreview.appspot.com/" target="blank">Code review tool</a>**
 
 To get involved in OpenQuake, please join us on IRC (irc.freenode.net) in the #openquake channel by using an IRC client or via web at [[http://webchat.freenode.net]]. We also make use of our mailing list [[http://groups.google.com/group/openquake-dev]].
 
