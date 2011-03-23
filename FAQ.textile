@@ -149,4 +149,4 @@ import gflags_validators ImportError: No module named gflags_validators
 
 Make sure you have the proper version of python-gflags installed. Check out the "Installation":https://github.com/gem/openquake/wiki/Installation page for more information.
 
-Back to "Documentation":https://github.com/gem/openquake/wiki/Documentation
+Back to "Wiki Home":https://github.com/gem/openquake/wiki
