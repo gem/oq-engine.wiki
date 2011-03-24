@@ -41,7 +41,7 @@ echo "export JAVA_HOME=/usr/lib/jvm/java-6-openjdk" >> $HOME/.bashrc
 
 Now you need to configure how much memory the java virtual machine should use by setting the OQ_JVM_MAXMEM environment variable. For example
 
-<pre>export OQ_JVM_MAXMEM=3072</pre>
+<pre>echo "export OQ_JVM_MAXMEM=3072" >> $HOME/.bashrc</pre>
 
 will configure the JVM to use 3GB of memory. Common configurations are: 512, 1024 etc.
 
