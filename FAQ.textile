@@ -149,9 +149,9 @@ import gflags_validators ImportError: No module named gflags_validators
 
 Make sure you have the proper version of python-gflags installed. Check out the "Installation":https://github.com/gem/openquake/wiki/Installation page for more information.
 
-bq. *Exception on [GET] => ERR unknown command '<some value>'*
+bq. *Exception on [GET] => ERR unknown command 'some value' (error with JRedis)*
 
-This Java error might appear in response to a Redis 'get' command. You can use the following test code to confirm the error:
+A Java error like this might appear in response to a Redis 'get' command. You can use the following test code to confirm the error:
 
 <pre>import java.net.InetSocketAddress;
 
@@ -160,6 +160,10 @@ import org.jredis.connector.ConnectionSpec;
 import org.jredis.ri.alphazero.JRedisClient;
 import org.jredis.ri.alphazero.connection.DefaultConnectionSpec;
 
+/**
+ * Note: You may need to adjust to connection spec, host, and port
+ * parameters to suit your environment.
+ */
 public class RedisTest {
     
     public static void main (String [] args) {
@@ -186,15 +190,15 @@ The full error should look something like this:
 	at org.jredis.ri.alphazero.connection.SynchConnection.serviceRequest(SynchConnection.java:170)
 	at org.jredis.ri.alphazero.JRedisClient.serviceRequest(JRedisClient.java:151)
 	at org.jredis.ri.alphazero.JRedisSupport.get(JRedisSupport.java:950)
-	at RedisTest.main(RedisTest.java:21)</pre>
+	at RedisTest.main(RedisTest.java:25)</pre>
 
 Cause:
 
-This error appears to be caused by an incompatibility between the JRedis library used for OpenQuake and the installed version of the Redis server. This error appeared with redis-server version 2.2.2.
+This error appears to be caused by an incompatibility between the JRedis library used for OpenQuake and the installed version of the Redis server. In our tests, this error appeared with redis-server version 2.2.2.
 
 Solution:
 
-Try a known-working version of redis-server (version 2.0.4).
+Try uninstalling redis-server and reinstall a known-working version, such as 2.0.4.
 
 
 Back to "Wiki Home":https://github.com/gem/openquake/wiki
