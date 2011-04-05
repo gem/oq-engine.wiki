@@ -149,4 +149,52 @@ import gflags_validators ImportError: No module named gflags_validators
 
 Make sure you have the proper version of python-gflags installed. Check out the "Installation":https://github.com/gem/openquake/wiki/Installation page for more information.
 
+bq. *Exception on [GET] => ERR unknown command '<some value>'*
+
+This Java error might appear in response to a Redis 'get' command. You can use the following test code to confirm the error:
+
+<pre>import java.net.InetSocketAddress;
+
+import org.jredis.RedisException;
+import org.jredis.connector.ConnectionSpec;
+import org.jredis.ri.alphazero.JRedisClient;
+import org.jredis.ri.alphazero.connection.DefaultConnectionSpec;
+
+public class RedisTest {
+    
+    public static void main (String [] args) {
+        InetSocketAddress addr = new InetSocketAddress("localhost", 6379);
+        ConnectionSpec cs = DefaultConnectionSpec.newSpec();
+        cs.setAddress(addr.getAddress())
+            .setPort(addr.getPort())
+            .setReconnectCnt(2)
+            .setDatabase(0);
+        JRedisClient client = new JRedisClient(cs);
+        
+        try {
+            client.set("test_key", "test_value");
+            String value = new String(client.get("test_key"));
+            System.out.println(value);
+        } catch (RedisException e) {
+            e.printStackTrace();
+        }
+    }
+}</pre>
+
+The full error should look something like this:
+<pre>Exception on [GET] => ERR unknown command 'test_value'
+	at org.jredis.ri.alphazero.connection.SynchConnection.serviceRequest(SynchConnection.java:170)
+	at org.jredis.ri.alphazero.JRedisClient.serviceRequest(JRedisClient.java:151)
+	at org.jredis.ri.alphazero.JRedisSupport.get(JRedisSupport.java:950)
+	at RedisTest.main(RedisTest.java:21)</pre>
+
+Cause:
+
+This error appears to be caused by an incompatibility between the JRedis library used for OpenQuake and the installed version of the Redis server. This error appeared with redis-server version 2.2.2.
+
+Solution:
+
+Try a known-working version of redis-server (version 2.0.4).
+
+
 Back to "Wiki Home":https://github.com/gem/openquake/wiki
