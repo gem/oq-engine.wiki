@@ -70,7 +70,6 @@ sigmaML: double
 
 PSSS: this is the PSHA seismic source system
 
-The HIEC needs the following 
 
 ### User stories:
 * Some user should be able to  X.
