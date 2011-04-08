@@ -19,48 +19,50 @@ Groups : We need a group of user that permissions to populate the DB
 A postgis enabled database need to be created with the following namespaces:
 HIEC: this is the Hazard Instrumental Earthquake Catalog 
 HIEC needs the following columns:
-<p>
+<br>
 eventID: int
-<p>
+</br><br>
 Agency: text
-<p>
+</br><br>
 Identifier: int
-<p>
+</br><br>
 year: int
-<p>
+</br><br>
 month: int
-<p>
+</br><br>
 hour: int
-<p>
+</br><br>
 minute: int
-<p>
+</br><br>
 second: int
-<p>
+</br><br>
 tiemError: int
-<p>
+</br><br>
 long: double
-<p>
+</br><br>
 lat: double
-<p>
+</br><br>
 semiMajor90: double
-<p>
+</br><br>
 semiMinor90: double
-<p>
+</br><br>
 ErrorStrick: int
-<p>
+</br><br>
 depth: double
-<p>
+</br><br>
 depthError: double
-<p>
+</br><br>
 Mw: double
-<p>
+</br><br>
 SigmaMw: double
-<p>
+</br><br>
 Ms: double
-<p>
+</br><br>
 sigmaMs: double
-<p>
+</br><br>
 md: double
+
+
 
 
 PSSS: this is the PSHA seismic source system
