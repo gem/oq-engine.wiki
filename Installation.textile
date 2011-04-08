@@ -13,7 +13,7 @@ There are a number of dependencies and services that must be installed to run Op
 
 | *Library name*           | *Version required*      |
 | redis client | >= 2.x     |
-| redis server | >= 2.x     |
+| redis server | >= 2.0.4   |
 | lxml |  |
 | pyyaml | |
 | sphinx | 1.0.5 |
