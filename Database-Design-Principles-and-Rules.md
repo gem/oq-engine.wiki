@@ -61,9 +61,12 @@ Ms: double
 sigmaMs: double
 </br><br>
 md: double
-
-
-
+</br><br>
+sigmamb: double
+</br><br>
+ML: double
+</br><br>
+sigmaML: double
 
 PSSS: this is the PSHA seismic source system
 
