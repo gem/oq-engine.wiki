@@ -26,7 +26,7 @@ Here is a selection of these best practices in a nut shell:
 ## Name spaces
 
 Every database design artefact e.g. table, function, sequence etc. shall be defined in an appropriate project name space. In the postgres database these name spaces are called "schemas".
-Every project shall be allocated a 5-letter schema for each database they plan to deliver into the GEM model facility.
+Every project shall be allocated a 5-letter prefix/schema name for each database they plan to deliver into the GEM model facility.
 Example: the earthquake catalog database is allocated the `eqcat` name space (or postgres `schema`).
 
     CREATE SCHEMA eqcat;
@@ -34,7 +34,7 @@ Example: the earthquake catalog database is allocated the `eqcat` name space (or
     ...
     );
 
-TODO: link to schema documentation
+Please see also the [postgres manual page on schemas](http://www.postgresql.org/docs/8.4/static/ddl-schemas.html "Postgres manual page on schemas")
 
 ## Table spaces
 
@@ -154,3 +154,4 @@ PSSS: this is the PSHA seismic source system
 Describe here how the component or module will be implemented. Please be detailed, but note that it is only a suggestion, actual implementation details will be hammered out at the Design Summit and also on the mailing list. Use complete sentences and paragraph breaks.
 
 Back to [[Blue prints|BluePrints]]
+
