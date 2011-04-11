@@ -85,10 +85,11 @@ Issues:  The PHSA input model has multiple geometry types.
 Because the PSHA input model has multiple geometries that are referenced by it's attributes there are a number of solutions to handle this issue on the database level. This issue and some solutions are describers [here](http://docs.geoserver.org/stable/en/user/styling/sld-tipstricks/mixed-geometries.html ), some solutions are summarized below:
 
 Restructuring the data:
-    Split the table into point lines and polygons, this could be considered the most common approach, but we must consider that the attributes are referencing multiple geometries.
-    Separate geometry columns
-    Add geometry type column  (preferred approach)
-    Create views
-Or Using non-standard SLD functions (not recommended)
+<br>
+* Split the table into point lines and polygons, this could be considered the most common approach, but we must consider that the attributes are referencing multiple geometries.
+* Separate geometry columns
+* Add geometry type column  (preferred approach)
+* Create views
+* Use non-standard SLD functions (not recommended)
 
 Back to [[Blue prints|BluePrints]]
