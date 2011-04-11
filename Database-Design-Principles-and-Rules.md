@@ -5,11 +5,12 @@
 Due to the global scope and nature of the GEM project a number of databases will be developed independently and eventually delivered to the GEM model facility.
 
 Upon delivery these databases will need to be integrated and operated by the GEM model facility in consideration of some of the following questions and challenges:
-- what degree of interoperability between these databases is required, are there e.g. cross-cutting data and/or queries needed by GEM components?
-- what is the envisaged RAM/storage capacity required by these databases? How do we scale in case that more capacity is needed? How do we prevent capacity resource starvation?
-- what users and components are allowed what kind of access to what databases? How fine-grained does the authorisation model need to be?
-- what are the computational requirements of these databases? How do we ensure a fair utilisation of computational resources? What constitutes fairness?
-- how de we make sure that database administrators and architects can read, revise and maintain the schemas of these disparate databases with reasonable effort? How about adding and revising queries etc. in the process of integration and tuning?
+
+ - what degree of interoperability between these databases is required, are there e.g. cross-cutting data and/or queries needed by GEM components?
+ - what is the envisaged RAM/storage capacity required by these databases? How do we scale in case that more capacity is needed? How do we prevent capacity resource starvation?
+ - what users and components are allowed what kind of access to what databases? How fine-grained does the authorisation model need to be?
+ - what are the computational requirements of these databases? How do we ensure a fair utilisation of computational resources? What constitutes fairness?
+ - how de we make sure that database administrators and architects can read, revise and maintain the schemas of these disparate databases with reasonable effort? How about adding and revising queries etc. in the process of integration and tuning?
 
 It will be difficult to provide answers to most of the questions above *a priori*.
 However, if some best practices are observed, the resulting database designs will be have the qualities needed for a secure deployment as well as the subsequent scaling and tuning in the data center.
