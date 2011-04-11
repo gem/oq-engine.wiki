@@ -46,7 +46,8 @@ All table spaces shall be prefixed with the project's schema name e.g.:
     ...
     );
 
-TODO: link to table space documentation
+Please see also the [postgres manual page on table spaces](http://www.postgresql.org/docs/8.4/static/manage-ag-tablespaces.html "Postgres manual page on table spaces")
+
 
 ## Database users
 
@@ -62,7 +63,11 @@ Every database user shall be prefixed by the `schema` name of the project that i
 
 If at all possible have separate users for components that only read the database versus the ones that read *and* write.
 
+Please see also the [postgres manual page on roles](http://www.postgresql.org/docs/8.4/static/user-manag.html "Postgres manual page on roles")
+
 ## Security considerations
+
+Please see also the [postgres manual page on permissions](http://www.postgresql.org/docs/8.4/static/sql-grant.html "Postgres manual page on permissions")
 
 ## Naming rules
 
