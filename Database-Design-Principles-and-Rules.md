@@ -79,6 +79,16 @@ PSSS: this is the PSHA seismic source system
 
 ### Suggested Implementation
 
-Describe here how the component or module will be implemented. Please be detailed, but note that it is only a suggestion, actual implementation details will be hammered out at the Design Summit and also on the mailing list. Use complete sentences and paragraph breaks.
+Currently we are planning to use OpenGeo technologies to plot PSHA input models. To do this the NRML schema will need to be parsed into a PostGIS database. This DB will be accessed by the GeoServer API which will apply the appropriate SLD (style layer descriptor) (the SLD will provide the appropriate thematic representation of the layer) and then the layers is passed (when requested) to the client and rendered by OpenLayers. The SLD can only accept one geometry type per layer. Because of this each layer can only be a point, line or polygon.
+Issues:  The PHSA input model has multiple geometry types.  
+
+Because the PSHA input model has multiple geometries that are referenced by it's attributes there are a number of solutions to handle this issue on the database level. This issue and some solutions are describers here:  http://docs.geoserver.org/stable/en/user/styling/sld-tipstricks/mixed-geometries.html 
+
+Restructuring the data:
+    Split the table into point lines and polygons, this could be considered the most common approach, but we must consider that the attributes are referencing multiple geometries.
+    Separate geometry columns
+    Add geometry type column
+    Create views
+Or Using non-standard SLD functions.
 
 Back to [[Blue prints|BluePrints]]
