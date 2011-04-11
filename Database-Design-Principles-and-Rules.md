@@ -72,8 +72,10 @@ PSSS: this is the PSHA seismic source system
 
 
 ### User stories:
-* Some user should be able to  X.
-* Some user needs to be able to Y.
+* Create a Earthquake catalog namespace in PostGIS
+* Create a PSHA seismic source system namespace in PostGIS
+* Populate PostGIS Earthquake namespace with data
+* Populate PostGIS PSHA seismic source system namespace with data namespace with data
 
 ### Suggested Implementation
 
