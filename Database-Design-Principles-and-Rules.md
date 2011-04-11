@@ -1,6 +1,6 @@
 In order to begin development of a Hazard Modeller's Toolkit user interface, a PostGIS database is needed to serve the UI with data for visualization. The purpose of this blueprint is to describe the database that is needed with the above context. 
 
-[[link_to_notes (this goes to etherpad)]] 
+[Notes](http://manage.gempad.globalquakemodel.org/38)
 
 ### Assumptions
 * There is a requirement to visualize earthquake catalog data in a UI 
