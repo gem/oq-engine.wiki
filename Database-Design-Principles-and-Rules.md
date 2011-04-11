@@ -151,12 +151,25 @@ PSSS: this is the PSHA seismic source system
 
 
 ### User stories:
-* Some user should be able to  X.
-* Some user needs to be able to Y.
+* Create a Earthquake catalog namespace in PostGIS
+* Create a PSHA seismic source system namespace in PostGIS
+* Populate PostGIS Earthquake namespace with data
+* Populate PostGIS PSHA seismic source system namespace with data namespace with data
 
 ### Suggested Implementation
 
-Describe here how the component or module will be implemented. Please be detailed, but note that it is only a suggestion, actual implementation details will be hammered out at the Design Summit and also on the mailing list. Use complete sentences and paragraph breaks.
+Currently we are planning to use OpenGeo technologies to plot PSHA input models. To do this the NRML schema will need to be parsed into a PostGIS database. This DB will be accessed by the GeoServer API which will apply the appropriate SLD (style layer descriptor) (the SLD will provide the appropriate thematic representation of the layer) and then the layers is passed (when requested) to the client and rendered by OpenLayers. The SLD can only accept one geometry type per layer. Because of this each layer can only be a point, line or polygon.
+Issues:  The PHSA input model has multiple geometry types.  
+
+Because the PSHA input model has multiple geometries that are referenced by it's attributes there are a number of solutions to handle this issue on the database level. This issue and some solutions are describers [here](http://docs.geoserver.org/stable/en/user/styling/sld-tipstricks/mixed-geometries.html ), some solutions are summarized below:
+
+Restructuring the data:
+<br>
+* Split the table into point lines and polygons, this could be considered the most common approach, but we must consider that the attributes are referencing multiple geometries.
+* Separate geometry columns
+* Add geometry type column  (preferred approach)
+* Create views
+* Use non-standard SLD functions (not recommended)
 
 Back to [[Blue prints|BluePrints]]
 
