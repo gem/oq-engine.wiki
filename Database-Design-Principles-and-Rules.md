@@ -13,7 +13,7 @@ Upon delivery these databases will need to be integrated and operated by the GEM
  - how de we make sure that database administrators and architects can read, revise and maintain the schemas of these disparate databases with reasonable effort? How about adding and revising queries etc. in the process of integration and tuning?
 
 It will be difficult to provide answers to most of the questions above *a priori*.
-However, if some best practices are observed, the resulting database designs will be have the qualities needed for a secure deployment as well as the subsequent scaling and tuning in the data center.
+However, if some best practices are observed, the resulting database designs will be have the qualities needed for a secure deployment as well as the subsequent scaling and tuning in the data centre.
 
 Here is a selection of these best practices in a nut shell:
 
@@ -42,9 +42,9 @@ In order to facilitate capacity scaling as well as tuning all tables shall be cr
 All table spaces shall be prefixed with the project's schema name e.g.:
 
     CREATE TABLESPACE eqcat_bigtables LOCATION '/mnt/eqcat/ns/bigtables';
-    CREATE TABLE eqcat.catalog TABLESPACE eqcat_bigtables (
+    CREATE TABLE eqcat.catalog (
     ...
-    );
+    ) TABLESPACE eqcat_bigtables;
 
 Please see also the [postgres manual page on table spaces](http://www.postgresql.org/docs/8.4/static/manage-ag-tablespaces.html "Postgres manual page on table spaces")
 
@@ -54,8 +54,6 @@ Please see also the [postgres manual page on table spaces](http://www.postgresql
 In order to facilitate proper database security (authentication, authorisation and auditing) as well as database administration and operation (logs, tuning) each project shall introduce a database user for each major subsystem or component.
 
 All database access permissions and authorisations will be tied to these database users.
-
-Database log entries carry the name of the database user as well, which is valuable when troubleshooting (e.g. transaction dead locks) so please be as fine-grained as possible.
 
 Every database user shall be prefixed by the `schema` name of the project that introduces it. Example:
 
@@ -67,11 +65,55 @@ Please see also the [postgres manual page on roles](http://www.postgresql.org/do
 
 ## Security considerations
 
+All database user accounts must be secured e.g. by setting appropriate passwords.
+Only the minimal permissions required for a working system should be granted to any one database user.
+
+When in doubt whether to "reuse" an existing database user or introduce another one, do the latter.
+
+Maintain a list of all database users that are in use in the system. Maintain a list of all access permissions granted to a database user.
+The latter should ideally be an idempotent SQL script that can be executed (via psql) to define a users access permissions.
+
 Please see also the [postgres manual page on permissions](http://www.postgresql.org/docs/8.4/static/sql-grant.html "Postgres manual page on permissions")
 
 ## Naming rules
 
-## Other rules
+SQL is case insensitive, but please stick to lower case for data definition language (DDL) artefacts.
+Use underscores as opposed to camel case. Database tables and columns should ideally consist of three words at a maximum.
+
+Avoid lengthy DDL artefact names. When in doubt define *and document* project-specific acronyms and stick to these.
+The same entities should be named the same in all databases e.g. `lon` and `lat` as opposed to `longitude` and `latitude`.
+
+Have a project dictionary listing all
+ * acronyms
+ * terms that have a project-specific meaning
+
+Every index shall be prefixed by the schema and the table name. Assuming the following table definition:
+
+    CREATE TABLE eqcat.catalog (
+        id SERIAL PRIMARY KEY,
+        catnum INTEGER,
+        creation_date TIMESTAMP
+    ) TABLESPACE eqcat_bigtables;
+
+[An index](XXX) should be created like so:
+
+    CREATE INDEX eqcat_catalog_idx_catnum_creation_date
+    ON eqcat.catalog(catnum, creation_date);
+
+Please note how the name lists the columns that are being indexed.
+
+## Other rules and recommendations
+
+Avoid compound database table keys if at all possible.
+
+### Rules for tables
+
+Each table shall have a [`serial`](XXX) surrogate key defined as follows:
+
+    CREATE TABLE eqcat.catalog (
+        id SERIAL PRIMARY KEY,
+        ...
+    ) TABLESPACE eqcat_bigtables;
 
 
 ***
@@ -79,7 +121,7 @@ Please see also the [postgres manual page on permissions](http://www.postgresql.
 
 In order to begin development of a Hazard Modeller's Toolkit user interface, a PostGIS database is needed to serve the UI with data for visualization. The purpose of this blueprint is to describe the database that is needed with the above context. 
 
-[Notes](http://manage.gempad.globalquakemodel.org/38)
+[[link_to_notes (this goes to etherpad)]] 
 
 ### Assumptions
 * There is a requirement to visualize earthquake catalog data in a UI 
@@ -147,31 +189,16 @@ ML: double
 </br><br>
 sigmaML: double
 
-PSHA: this is the PSHA seismic source system
-
-
+PSSS: this is the PSHA seismic source system
 
 
 ### User stories:
-* Create a Earthquake catalog namespace in PostGIS
-* Create a PSHA seismic source system namespace in PostGIS
-* Populate PostGIS Earthquake namespace with data
-* Populate PostGIS PSHA seismic source system namespace with data namespace with data
+* Some user should be able to  X.
+* Some user needs to be able to Y.
 
 ### Suggested Implementation
 
-Currently we are planning to use OpenGeo technologies to plot PSHA input models. To do this the NRML schema will need to be parsed into a PostGIS database. This DB will be accessed by the GeoServer API which will apply the appropriate SLD (style layer descriptor) (the SLD will provide the appropriate thematic representation of the layer) and then the layers is passed (when requested) to the client and rendered by OpenLayers. The SLD can only accept one geometry type per layer. Because of this each layer can only be a point, line or polygon.
-Issues:  The PHSA input model has multiple geometry types.  
-
-Because the PSHA input model has multiple geometries that are referenced by it's attributes there are a number of solutions to handle this issue on the database level. This issue and some solutions are describers [here](http://docs.geoserver.org/stable/en/user/styling/sld-tipstricks/mixed-geometries.html ), some solutions are summarized below:
-
-Restructuring the data:
-<br>
-* Split the table into point lines and polygons, this could be considered the most common approach, but we must consider that the attributes are referencing multiple geometries.
-* Separate geometry columns
-* Add geometry type column  (preferred approach)
-* Create views
-* Use non-standard SLD functions (not recommended)
+Describe here how the component or module will be implemented. Please be detailed, but note that it is only a suggestion, actual implementation details will be hammered out at the Design Summit and also on the mailing list. Use complete sentences and paragraph breaks.
 
 Back to [[Blue prints|BluePrints]]
 
