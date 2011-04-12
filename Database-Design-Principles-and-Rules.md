@@ -41,7 +41,7 @@ Please see also the [postgres manual page on schemas](http://www.postgresql.org/
 In order to facilitate capacity scaling as well as tuning all tables shall be created in a table space.
 All table spaces shall be prefixed with the project's schema name e.g.:
 
-    CREATE TABLESPACE eqcat_bigtables LOCATION '/mnt/eqcat/ns/bigtables';
+    CREATE TABLESPACE eqcat_bigtables LOCATION '/mnt/eqcat/ts/bigtables';
     CREATE TABLE eqcat.catalog (
     ...
     ) TABLESPACE eqcat_bigtables;
@@ -116,6 +116,8 @@ Each table shall have a [`serial`](http://www.postgresql.org/docs/8.4/static/dat
     ) TABLESPACE eqcat_bigtables;
 
 
+***
+***
 ***
 
 
