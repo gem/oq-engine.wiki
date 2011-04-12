@@ -95,7 +95,7 @@ Every index shall be prefixed by the schema and the table name. Assuming the fol
         creation_date TIMESTAMP
     ) TABLESPACE eqcat_bigtables;
 
-[An index](XXX) should be created like so:
+[An index](http://www.postgresql.org/docs/8.4/static/sql-createindex.html) should be created like so:
 
     CREATE INDEX eqcat_catalog_idx_catnum_creation_date
     ON eqcat.catalog(catnum, creation_date);
@@ -108,7 +108,7 @@ Avoid compound database table keys if at all possible.
 
 ### Rules for tables
 
-Each table shall have a [`serial`](XXX) surrogate key defined as follows:
+Each table shall have a [`serial`](http://www.postgresql.org/docs/8.4/static/datatype-numeric.html#DATATYPE-SERIAL) surrogate key defined as follows:
 
     CREATE TABLE eqcat.catalog (
         id SERIAL PRIMARY KEY,
