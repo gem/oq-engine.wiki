@@ -135,65 +135,6 @@ In order to begin development of a Hazard Modeller's Toolkit user interface, a P
 
 ### Design
 
-Name of Sever : GEMsun02
-Backup and maintenance plans : 
-User names :
-Groups : We need a group of user that permissions to populate the DB
-A postgis enabled database need to be created with the following namespaces:
-HIEC: this is the Hazard Instrumental Earthquake Catalog 
-HIEC needs the following columns:
-<br>
-eventID: int
-</br><br>
-Agency: text
-</br><br>
-Identifier: int
-</br><br>
-year: int
-</br><br>
-month: int
-</br><br>
-hour: int
-</br><br>
-minute: int
-</br><br>
-second: int
-</br><br>
-tiemError: int
-</br><br>
-long: double
-</br><br>
-lat: double
-</br><br>
-semiMajor90: double
-</br><br>
-semiMinor90: double
-</br><br>
-ErrorStrick: int
-</br><br>
-depth: double
-</br><br>
-depthError: double
-</br><br>
-Mw: double
-</br><br>
-SigmaMw: double
-</br><br>
-Ms: double
-</br><br>
-sigmaMs: double
-</br><br>
-md: double
-</br><br>
-sigmamb: double
-</br><br>
-ML: double
-</br><br>
-sigmaML: double
-
-PSSS: this is the PSHA seismic source system
-
-
 ### User stories:
 * Some user should be able to  X.
 * Some user needs to be able to Y.
