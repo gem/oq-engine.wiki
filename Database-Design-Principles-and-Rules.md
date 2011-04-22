@@ -125,16 +125,17 @@ Introduce a [sequence](http://www.postgresql.org/docs/8.4/static/functions-seque
 
 #### Using a time stamp
 
-Have a `last_update` time stamp in each seismic source database table and refresh it upon each update. See e.g. the `pshai.source` table in [`openquake.sql`](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) and the associated [`refresh_last_update()` trigger function in `functions.sql`](https://github.com/gem/openquake/blob/master/db/schema/functions.sql).
+Have a `last_update` time stamp in each seismic source database table and refresh it upon each update. See e.g. the `pshai.source` table in [`openquake.sql`](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) and the associated `refresh_last_update()` trigger function in [`functions.sql`](https://github.com/gem/openquake/blob/master/db/schema/functions.sql).
 
 ### Separate schema definitions from code, indexes and security settings
 
 In order to facilitate gradual database installations and/or upgrades the following should be in separate files
+
 - [database functions (stored procedures)](https://github.com/gem/openquake/blob/master/db/schema/functions.sql)
 - [index definitions](https://github.com/gem/openquake/blob/master/db/schema/indexes.sql)
 - [users and access permissions](https://github.com/gem/openquake/blob/master/db/schema/security.sql)
 
-### Have a deplyment script
+### Have a deployment script
 
 Make it possible for developers and/or any other stake holders to deploy the schema for the purpose of development, testing and learning. Have a [deployment script](https://github.com/gem/openquake/blob/master/bin/create_oq_schema).
 
