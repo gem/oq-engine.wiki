@@ -106,7 +106,7 @@ Please note how the name lists the columns that are being indexed.
 
 Avoid compound database table keys if at all possible.
 
-### Rules for tables
+### Surrogate keys
 
 Each table shall have a [`serial`](http://www.postgresql.org/docs/8.4/static/datatype-numeric.html#DATATYPE-SERIAL) surrogate key defined as follows:
 
@@ -115,6 +115,32 @@ Each table shall have a [`serial`](http://www.postgresql.org/docs/8.4/static/dat
         ...
     ) TABLESPACE eqcat_bigtables;
 
+### Track revisions or update times
+
+We plan to store the results of seismic calculations. However, changes to certain source model properties may invalidate the stored results. It is hence important that all source model changes in the database can be tracked somehow.
+
+#### The sequence variant
+
+Introduce a [sequence](http://www.postgresql.org/docs/8.4/static/functions-sequence.html) in all seismic source database tables and draw a new value from it upon each update (e.g. in an `BEFORE` update trigger).
+
+#### Using a time stamp
+
+Have a `last_update` time stamp in each seismic source database table and refresh it upon each update. See e.g. the `pshai.source` table in [`openquake.sql`](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) and the associated [`refresh_last_update()` trigger function in `functions.sql`](https://github.com/gem/openquake/blob/master/db/schema/functions.sql).
+
+### Separate schema definitions from code, indexes and security settings
+
+In order to facilitate gradual database installations and/or upgrades the following should be in separate files
+- [database functions (stored procedures)](https://github.com/gem/openquake/blob/master/db/schema/functions.sql)
+- [index definitions](https://github.com/gem/openquake/blob/master/db/schema/indexes.sql)
+- [users and access permissions](https://github.com/gem/openquake/blob/master/db/schema/security.sql)
+
+### Have a deplyment script
+
+Make it possible for developers and/or any other stake holders to deploy the schema for the purpose of development, testing and learning. Have a [deployment script](https://github.com/gem/openquake/blob/master/bin/create_oq_schema).
+
+## Examples
+
+Please see the [current OpenQuake database schema definition](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) for more examples.
 
 ***
 
