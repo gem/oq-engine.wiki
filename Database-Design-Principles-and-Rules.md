@@ -119,7 +119,7 @@ Have a [separate file](https://github.com/gem/openquake/blob/master/db/schema/co
         - surface wave magnitude (Ms)
         - moment magnitude (Mw)';
 
-That way schema diagrams and documentation can be reverse engineered from the actual database using various toools.
+That way schema diagrams and documentation can be reverse engineered from the actual database using various tools.
 
 ### Project/model dictionary
 
@@ -140,12 +140,12 @@ Enough said :-)
 
 ### Err on the side of simplicity
 
-The agile ideas apply to database schema design as well :-) Your schema design should be simple and specific. Also, schema are a living, breathing thing, they grow with the system.
+The agile ideas apply to database schema design as well :-) Your schema design should be simple and specific. Also, schemas are a living, breathing thing, they grow with the system.
 Don't try to define everything straight-away but build the schema in a number of iterations/increments as needed by the features that are added to the system.
 
 ### Avoid overly generic schemas
 
-Dare to be specific :-) Overly generic schema have a high cognitive cost (i.e. they are difficult to grok) and that usually propagates to all the software that makes use of such a schema resulting in bugs, unmaintanable code and all the other problems you do *not* want to have.
+Dare to be specific :-) Overly generic schema have a high cognitive cost (i.e. they are difficult to grok) and that usually propagates to all the software that makes use of such a schema resulting in bugs, unmaintainable code and all the other problems you do *not* want to have.
 
 ### Surrogate keys
 
