@@ -156,6 +156,20 @@ Each table shall have a [`serial`](http://www.postgresql.org/docs/8.4/static/dat
         ...
     ) TABLESPACE eqcat_bigtables;
 
+### Ropes and knots
+
+Run a tidy ship and tie things down :-) e.g. by introducing appropriate constraints where applicable. Example:
+
+    -- seismic input type
+    si_type VARCHAR NOT NULL DEFAULT 'simple'
+        CONSTRAINT si_type_val CHECK (si_type IN ('complex', 'point', 'simple')),
+
+This way all the code that accesses the database can rely on the fact that the `si_type` column can have only three possible values and there is no need to repeat this check all over the place.
+
+Another example: if you know beforehand that a property must be unique in some context then state it:
+
+    CREATE UNIQUE INDEX admin_oq_user_user_name_uniq_idx ON admin.oq_user(user_name);
+
 ### Track revisions or update times
 
 We plan to store the results of seismic calculations along with the calculation inputs (source models). However, changes to certain source model properties may invalidate the stored results.
