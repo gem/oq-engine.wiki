@@ -77,7 +77,7 @@ Please see also the [postgres manual page on permissions](http://www.postgresql.
 
 ## Naming rules
 
-Stick to sensible naming rules and be consistent but [do not be excessive :-)](http://www.dilbert.com/strips/comic/2011-04-23/).
+Stick to sensible naming rules and be consistent but [do not be excessive :-)](http://www.dilbert.com/strips/comic/2011-04-23/)
 
 SQL is case insensitive, but please stick to lower case for data definition language (DDL) artefacts.
 Use underscores as opposed to camel case. Database tables and columns should ideally consist of three words at a maximum.
@@ -99,7 +99,7 @@ Every index shall be prefixed by the schema and the table name. Assuming the fol
 
 [An index](http://www.postgresql.org/docs/8.4/static/sql-createindex.html) should be created like so:
 
-    CREATE INDEX eqcat_catalog_idx_catnum_creation_date
+    CREATE INDEX eqcat_catalog_catnum_creation_date_idx
     ON eqcat.catalog(catnum, creation_date);
 
 Please note how the name lists the columns that are being indexed.
