@@ -198,6 +198,12 @@ In order to facilitate gradual database installations and/or upgrades the follow
 
 Make it possible for developers and/or any other stake holders to deploy the schema for the purpose of development, testing and learning. Have a [deployment script](https://github.com/gem/openquake/blob/master/bin/create_oq_schema).
 
+### Keep schema version information in the database
+
+Keep version information pertaining to the database schema in the database. This facilitates the writing of schema and data migration code at a later stage.
+
+See e.g. the `revision_info` table in [`openquake.sql`](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) and the [rows we insert into it](https://github.com/gem/openquake/blob/master/db/schema/load.sql) upon database creation.
+
 ## Examples
 
 Please see the [current OpenQuake database schema definition](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) for more examples.
