@@ -102,9 +102,50 @@ Every index shall be prefixed by the schema and the table name. Assuming the fol
 
 Please note how the name lists the columns that are being indexed.
 
+## Documentation
+
+Be absolutely fanatic about documentation and invest in it! Database schemas are a reflection of a system's domain model and should be understood by all project stake holders (developers, administrators, scientists etc.).
+
+### Built-in schema documentation
+
+Have a [separate file](https://github.com/gem/openquake/blob/master/db/schema/comments.sql) with built-in schema documentation i.e. something along the lines of:
+
+    COMMENT ON SCHEMA pshai IS 'PSHA input model';
+    COMMENT ON TABLE pshai.mfd_evd IS 'Magnitude frequency distribution, evenly discretized.';
+    COMMENT ON COLUMN pshai.mfd_evd.magnitude_type IS 'Magnitude type i.e. one of:
+        - body wave magnitude (Mb)
+        - duration magnitude (Md)
+        - local magnitude (Ml)
+        - surface wave magnitude (Ms)
+        - moment magnitude (Mw)';
+
+That way schema diagrams and documentation can be reverse engineered from the actual database using various toools.
+
+### Project/model dictionary
+
+Have a dictionary of all terms that are particular to the project and/or system domain model. This facilitates communication and helps avoid misunderstandings.
+
+Try coming up with a tool that parses the built-in schema documentation and generates the dictionary from it (partially).
+
+### A picture is worth a thousand words
+
+Use database diagrams (e.g. [entity relationship](http://en.wikipedia.org/wiki/Entity-relationship_model)) to document the schema!
+Ideally, you should have an [overview diagram](https://github.com/gem/openquake/wiki/images/db/pshai.png) that depicts how things hang together and a number of [more detailed diagrams](https://github.com/gem/openquake/wiki/images/db/ssources.png) showing more information.
+
 ## Other rules and recommendations
 
-Avoid compound database table keys if at all possible.
+### Avoid compound database table keys if at all possible.
+
+Enough said :-)
+
+### Err on the side of simplicity
+
+The agile ideas apply to database schema design as well :-) Your schema design should be simple and specific. Also, schema are a living, breathing thing, they grow with the system.
+Don't try to define everything straight-away but build the schema in a number of iterations/increments as needed by the features that are added to the system.
+
+### Avoid overly generic schemas
+
+Dare to be specific :-) Overly generic schema have a high cognitive cost (i.e. they are difficult to grok) and that usually propagates to all the software that makes use of such a schema resulting in bugs, unmaintanable code and all the other problems you do *not* want to have.
 
 ### Surrogate keys
 
@@ -117,15 +158,16 @@ Each table shall have a [`serial`](http://www.postgresql.org/docs/8.4/static/dat
 
 ### Track revisions or update times
 
-We plan to store the results of seismic calculations. However, changes to certain source model properties may invalidate the stored results. It is hence important that all source model changes in the database can be tracked somehow.
+We plan to store the results of seismic calculations along with the calculation inputs (source models). However, changes to certain source model properties may invalidate the stored results.
+It is hence important to be able to perceive/track changes to source model properties in the database. There is a number of ways to achieve this. What follows are just two variants.
 
 #### The sequence variant
 
-Introduce a [sequence](http://www.postgresql.org/docs/8.4/static/functions-sequence.html) in all seismic source database tables and draw a new value from it upon each update (e.g. in an `BEFORE` update trigger).
+Add a [sequence](http://www.postgresql.org/docs/8.4/static/functions-sequence.html) to all seismic source model tables and draw a new value from it upon each update (e.g. in an `BEFORE` update trigger).
 
 #### Using a time stamp
 
-Have a `last_update` time stamp in each seismic source database table and refresh it upon each update. See e.g. the `pshai.source` table in [`openquake.sql`](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) and the associated `refresh_last_update()` trigger function in [`functions.sql`](https://github.com/gem/openquake/blob/master/db/schema/functions.sql).
+Have a `last_update` time stamp in each seismic source model table and refresh it upon each update. See e.g. the `pshai.source` table in [`openquake.sql`](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) and the associated `refresh_last_update()` trigger function in [`functions.sql`](https://github.com/gem/openquake/blob/master/db/schema/functions.sql).
 
 ### Separate schema definitions from code, indexes and security settings
 
@@ -134,6 +176,7 @@ In order to facilitate gradual database installations and/or upgrades the follow
 - [database functions (stored procedures)](https://github.com/gem/openquake/blob/master/db/schema/functions.sql)
 - [index definitions](https://github.com/gem/openquake/blob/master/db/schema/indexes.sql)
 - [users and access permissions](https://github.com/gem/openquake/blob/master/db/schema/security.sql)
+- [built-in schema documentation](https://github.com/gem/openquake/blob/master/db/schema/comments.sql)
 
 ### Have a deployment script
 
