@@ -77,6 +77,8 @@ Please see also the [postgres manual page on permissions](http://www.postgresql.
 
 ## Naming rules
 
+Stick to sensible naming rules and be consistent but [do not be excessive :-)](http://www.dilbert.com/strips/comic/2011-04-23/).
+
 SQL is case insensitive, but please stick to lower case for data definition language (DDL) artefacts.
 Use underscores as opposed to camel case. Database tables and columns should ideally consist of three words at a maximum.
 
