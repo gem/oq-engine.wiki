@@ -13,7 +13,7 @@ Upon delivery these databases will need to be integrated and operated by the GEM
  - how de we make sure that database administrators and architects can read, revise and maintain the schemas of these disparate databases with reasonable effort? How about adding and revising queries etc. in the process of integration and tuning?
 
 It will be difficult to provide answers to most of the questions above *a priori*.
-However, if some best practices are observed, the resulting database designs will be have the qualities needed for a secure deployment as well as the subsequent scaling and tuning in the data centre.
+However, if some best practices are observed, the resulting database designs will have the qualities needed for a secure deployment as well as the subsequent scaling and tuning in the data centre.
 
 Here is a selection of these best practices in a nut shell:
 
@@ -21,7 +21,7 @@ Here is a selection of these best practices in a nut shell:
 1. tablespace everything: all database tables should be mapped to a table space.
 1. userspace everything: all major components in a project should have an appropriate *database* user and use it when connecting to the database.
 1. secure everything: all access permissions to tables must be defined explicitly for the appropriate *database* users.
-1. define everything: all database design artefacts should adhere to certain naming conventions. All database tables should adhere to certain *design* conventions. Entities appearing in many databases should all be named the same way.
+1. have conventions for everything: all database design artefacts should adhere to certain naming conventions. All database tables should adhere to certain *design* conventions. Entities appearing in many databases should all be named the same way.
 
 ## Name spaces
 
@@ -41,10 +41,10 @@ Please see also the [postgres manual page on schemas](http://www.postgresql.org/
 In order to facilitate capacity scaling as well as tuning all tables shall be created in a table space.
 All table spaces shall be prefixed with the project's schema name e.g.:
 
-    CREATE TABLESPACE eqcat_bigtables LOCATION '/mnt/eqcat/ts/bigtables';
+    CREATE TABLESPACE eqcat_ts LOCATION '/mnt/eqcat/ts/main';
     CREATE TABLE eqcat.catalog (
     ...
-    ) TABLESPACE eqcat_bigtables;
+    ) TABLESPACE eqcat_ts;
 
 Please see also the [postgres manual page on table spaces](http://www.postgresql.org/docs/8.4/static/manage-ag-tablespaces.html "Postgres manual page on table spaces")
 
@@ -71,18 +71,19 @@ Only the minimal permissions required for a working system should be granted to 
 When in doubt whether to "reuse" an existing database user or introduce another one, do the latter.
 
 Maintain a list of all database users that are in use in the system. Maintain a list of all access permissions granted to a database user.
-The latter should ideally be an idempotent SQL script that can be executed (via psql) to define a users access permissions.
+The latter should ideally be an idempotent SQL script that can be executed (via psql) to define a user's access permissions.
 
 Please see also the [postgres manual page on permissions](http://www.postgresql.org/docs/8.4/static/sql-grant.html "Postgres manual page on permissions")
 
 ## Naming rules
 
-Stick to sensible naming rules and be consistent but [do not be excessive :-)](http://www.dilbert.com/strips/comic/2011-04-23/)
+Stick to sensible naming rules and be consistent [but not excessive :-)](http://www.dilbert.com/strips/comic/2011-04-23/)
 
 SQL is case insensitive, but please stick to lower case for data definition language (DDL) artefacts.
 Use underscores as opposed to camel case. Database tables and columns should ideally consist of three words at a maximum.
 
 Avoid lengthy DDL artefact names. When in doubt define *and document* project-specific acronyms and stick to these.
+
 The same entities should be named the same in all databases e.g. `lon` and `lat` as opposed to `longitude` and `latitude`.
 
 Have a project dictionary listing all
@@ -95,7 +96,7 @@ Every index shall be prefixed by the schema and the table name. Assuming the fol
         id SERIAL PRIMARY KEY,
         catnum INTEGER,
         creation_date TIMESTAMP
-    ) TABLESPACE eqcat_bigtables;
+    ) TABLESPACE eqcat_ts;
 
 [An index](http://www.postgresql.org/docs/8.4/static/sql-createindex.html) should be created like so:
 
@@ -156,7 +157,7 @@ Each table shall have a [`serial`](http://www.postgresql.org/docs/8.4/static/dat
     CREATE TABLE eqcat.catalog (
         id SERIAL PRIMARY KEY,
         ...
-    ) TABLESPACE eqcat_bigtables;
+    ) TABLESPACE eqcat_ts;
 
 ### Ropes and knots
 
