@@ -1,4 +1,4 @@
-The calculation of the intensity measure level such as spectral acceleration or displacement that an exposed asset is subjected to depends on the characteristics of the asset. This set of methods combines a capacity curve (non-linear response of asset when subject to static loading) with a response spectrum to find the non-linear response, or "performance point" of the asset. Once the performance point is found, the "fragility & consequence function based risk assessment" methods can be used to calculate damage and loss. 
+This set of methods combines a capacity curve (non-linear response of an asset when subject to static loading) with a response spectrum to find the non-linear response, or "performance point" of the asset. Once the performance point is found, the "fragility & consequence function based risk assessment" methods can be used to calculate damage and loss. 
 
 [[Notes | http://manage.gempad.globalquakemodel.org/24]] 
 
