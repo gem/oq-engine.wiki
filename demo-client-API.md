@@ -30,7 +30,7 @@ Form parameters:
 Allows the user to start a combined hazard/risk OpenQuake engine calculation given the chosen geometry and a small selection of calculation parameters.
 
 TODO:
-* what hazard/risk calculation parameters should be supported by the GUI?
+ * what hazard/risk calculation parameters should be supported by the GUI?
 
 [[http://openquake.gemsun02.ethz.ch/openquake/hazard_risk_calc/]]
 
@@ -52,7 +52,7 @@ Response data:
 ### GET
 
 TODO:
-* clarify whether maps should be rendered using fixed or stretched classifications.
+ * clarify whether maps should be rendered using fixed or stretched classifications.
 
 Allows clients to obtain the results of the given OpenQuake calculation.
 
@@ -70,5 +70,5 @@ Response data (TODO: add min/max for stretched classifications):
     }
 
 Response codes:
-* 400: when result not available yet
-* 200: when the result is available
+ * 400: when result not available yet
+ * 200: when the result is available
