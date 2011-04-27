@@ -23,7 +23,7 @@ The Fault Source Generator tool will need to allow for input geometry that repre
 
 Figure 1: work-flow for the Faulted Source Fault Source Generator Tool:
 
-[[http://openquake.org/wp-content/uploads/2011/02/Fault-Source-Workflow-image.jpg]]
+[[http://openquake.org/wp-content/uploads/2011/04/Fault-Source-Workflow-image.jpg]]
 
 ### User stories:
 * Implement an instance of a web mapping client template for example readygxp
