@@ -11,7 +11,7 @@ OpenQuake has a time-based release schedule:
 
 If you would like to create a blueprint item for the OpenQuake project, contact us at info@openquake.org.
 
-###System IT Infrastructure & Architecture
+###GEM IT System Architecture and Infrastructure
 
 * [[GEM-IT-System-Architecture]]
 * [[GEM-IT-Infrastructure]]
