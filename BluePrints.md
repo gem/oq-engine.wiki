@@ -15,7 +15,7 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 
 * [[GEM’s_IT_Infrastructure]]
 * [[System Architecture]]
-* [[Database-Design-Principles-and-Rules]]
+* [[GEM-Database-Design-Principles-and-Rules]]
 
 
 ##[[Hazard]]
