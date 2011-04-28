@@ -1,4 +1,4 @@
-One of the goal of GEM is to implement a standard format for data exchange for Risk and Hazard. GEM inherited shaml from that was developed during GEM1 but never went through a "formal" review process. In order to meet the objective it has been determined that a NRML schema be developed in order to encompass a wide variety of risk and hazard data formats. 
+One of the goals of GEM is to implement a standard format for data exchange for Hazard and Risk. GEM inherited shaml from what was developed during GEM1 but never went through a "formal" review process. In order to meet the objectives it has been determined that the NRML schema be developed in order to encompass a wide variety of Risk and Hazard data formats. 
 
 [[Notes | http://manage.gempad.globalquakemodel.org/30]] 
 
@@ -32,6 +32,12 @@ The shaML refactoer to nrML is a work in progress as the requirements for implem
 
 * Schema
 [nrml.xsd](https://github.com/gem/openquake/blob/master/docs/schema/nrml.xsd)
+[nrml_common.xsd](https://github.com/gem/openquake/blob/master/docs/schema/nrml_common.xsd)
+[nrml_hazard.xsd](https://github.com/gem/openquake/blob/master/docs/schema/nrml_hazard.xsd)
+[nrml_risk.xsd](https://github.com/gem/openquake/blob/master/docs/schema/nrml_risk.xsd)
+[nrml_seismic.xsd](https://github.com/gem/openquake/blob/master/docs/schema/nrml_seismic.xsd)
 
+* Examples
+[Some examples](https://github.com/gem/openquake/tree/master/docs/schema/examples)
 
 Back to [[Blueprints|BluePrints]]
