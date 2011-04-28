@@ -101,7 +101,7 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 ##[GEM-Openquake-Database](https://github.com/gem/openquake/wiki/GEM-Database-Design-Principles-and-Rules)
 
 ###Release 0.3 
-* [[Hazard-Instrumental-Earthquake-Catalog]]
+* [[Hazard Instrumental Earthquake Catalog]]
 * [[PSHA-Input-Database]]
 
 ##[[Global Component and Regional Program Projects]]
