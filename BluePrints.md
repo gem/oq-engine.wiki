@@ -105,7 +105,7 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 * [[Hazard-Instrumental-Earthquake-Catalog]]
 * [[PSHA-Input-Database]]
 
-##[[Global_Component_and_Regional_Program_Projects]]
+##[[Global Component and Regional Program Projects]]
 
 ###Release 0.3
 * [[Faulted Earth-0.3-Fault_Sources_Generator]]
