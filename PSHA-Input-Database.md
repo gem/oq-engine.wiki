@@ -2,15 +2,15 @@ This is where you type your two or three sentence summary of the design goal.
 
 [Notes](http://manage.gempad.globalquakemodel.org/40)
 
-![administrative database tables ](https://github.com/gem/openquake/wiki/images/db/admin.png)
+![administrative database tables ](https://github.com/gem/openquake/wiki/images/db/admin.png)  
 _administrative database table_  
 <br />
   
-![PSHA input model database tables (overview) ](https://github.com/gem/openquake/wiki/images/db/pshai.png )
+![PSHA input model database tables (overview) ](https://github.com/gem/openquake/wiki/images/db/pshai.png )  
 _PSHA input model database tables (overview)_  
 <br />
 
-![PSHA input model detail: ruptures and related tables ](https://github.com/gem/openquake/wiki/images/db/ruptures.png)
+![PSHA input model detail: ruptures and related tables ](https://github.com/gem/openquake/wiki/images/db/ruptures.png)  
 _PSHA input model detail: ruptures and related tables_  
 <br />
 
