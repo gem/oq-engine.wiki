@@ -99,6 +99,12 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 * [[RiskLib-0.3-Hazard_Basic_Framework]]
 * [[RiskLib-0.3-Risk_Basic_Framework]]
 
+##[[GEM-Openquake-Database]]
+
+###Release 0.3 
+* [[Hazard-Instrumental-Earthquake-Catalog]]
+* [[PSHA-Input-Database]]
+
 ##[[Global_Component_and_Regional_Program_Projects]]
 
 ###Release 0.3
