@@ -1,6 +1,8 @@
 This is where you type your two or three sentence summary of the design goal. 
 
-[[link_to_notes (this goes to etherpad)]] 
+[Notes](http://manage.gempad.globalquakemodel.org/39)
+
+![Diagrame](https://github.com/gem/openquake/wiki/images/db/eqcat.png)
 
 ### Assumptions
 * Assumption X
