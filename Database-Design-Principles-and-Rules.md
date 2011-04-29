@@ -23,6 +23,31 @@ Here is a selection of these best practices in a nut shell:
 1. secure everything: all access permissions to tables must be defined explicitly for the appropriate *database* users.
 1. have conventions for everything: all database design artefacts should adhere to certain naming conventions. All database tables should adhere to certain *design* conventions. Entities appearing in many databases should all be named the same way.
 
+## Deployment considerations
+
+### Revisions
+
+Your database (design) should work with
+ * [PostgreSQL 8.4](http://www.postgresql.org/docs/current/static/release-8-4-8.html)
+ * [PostGIS 1.5](http://postgis.refractions.net/news/20100311/)
+
+## GIS considerations
+
+### Geometry versus geography
+
+When choosing between the geometry and the geography types please bear in mind
+
+ - geography types are ideally suited for simple measurements and relationship
+   checks on data covering *large* areas. Conversely, geometry types are
+   preferable when operating on smaller areas (like a town, region or small
+   country).
+ - geometry types have the advantage of a much richer set of functions, faster
+   relationship checks and of wider tool support.
+
+Please note that the geography type was only introduced in PostGIS `rev. 1.5`.
+The *geometry versus geography* recommendations are likely to change if and
+when we switch to PostGIS `rev. 2` or above.
+
 ## Name spaces
 
 Every database design artefact e.g. table, function, sequence etc. shall be defined in an appropriate project name space. In the postgres database these name spaces are called "schemas".
