@@ -1,6 +1,6 @@
 Diagram of GEM’s IT infrastructure
 
-[[http://openquake.org/wp-content/uploads/2011/01/IT-infrastructure_2.png]]
+[[http://openquake.org/wp-content/uploads/2011/03/IT-infrastructure.png]]
 
 Back to [[Blueprints|BluePrints]]
 

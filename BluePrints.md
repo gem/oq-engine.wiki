@@ -11,10 +11,11 @@ OpenQuake has a time-based release schedule:
 
 If you would like to create a blueprint item for the OpenQuake project, contact us at info@openquake.org.
 
-###System IT Infrastructure & Architecture
+###GEM IT System Architecture and Infrastructure
 
-* [[GEM’s_IT_Infrastructure]]
-* [[System Architecture]]
+* [[GEM-IT-System-Architecture]]
+* [[GEM-IT-Infrastructure]]
+* [[GEM-Database-Design-Principles-and-Rules]]
 
 
 ##[[Hazard]]
@@ -82,8 +83,7 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 
 ###Release 0.1 
 * [[NRML-0.1-NRML_Schema]]
-* [[NRML 0.3 NRML_Schema]]
-* [[NRML-0.5-NRML_Schema]]
+* [[NRML 0.2 NRML Schema]]
 
 ##[[RiskLib]]
 
@@ -98,7 +98,13 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 * [[RiskLib-0.3-Hazard_Basic_Framework]]
 * [[RiskLib-0.3-Risk_Basic_Framework]]
 
-##[[Global_Component_and_Regional_Program_Projects]]
+##[GEM-Openquake-Database](https://github.com/gem/openquake/wiki/GEM-Database-Design-Principles-and-Rules)
+
+###Release 0.3 
+* [[Hazard Instrumental Earthquake Catalog]]
+* [[PSHA-Input-Database]]
+
+##[[Global Component and Regional Program Projects]]
 
 ###Release 0.3
-* [[Faulted Earth-0.3-Fault_Sources_Generator]]
+* [[Faulted Earth 0.3 Fault Sources Generator]]
