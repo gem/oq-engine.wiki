@@ -28,6 +28,7 @@ Here is a selection of these best practices in a nut shell:
 ### Revisions
 
 Your database (design) should work with
+
  * [PostgreSQL 8.4](http://www.postgresql.org/docs/current/static/release-8-4-8.html)
  * [PostGIS 1.5](http://postgis.refractions.net/news/20100311/)
 
