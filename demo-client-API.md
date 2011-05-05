@@ -1,11 +1,11 @@
 The OpenQuake django server application exposes the following set of api
 endpoints for use by the GeoExt client.
 
-    ^openquake/ ^model_upload/$
+    ^openquake/ ^input_upload/$
     ^openquake/ ^hazard_risk_calc/$
     ^openquake/ ^hazard_risk_result/$
 
-## <u>model_upload</u>
+## <u>input_upload</u>
 
 ### POST
 
@@ -14,14 +14,14 @@ Makes use of a multipart/form-data
 
 Form parameters:
 
- *  input_file: the file content
+ *  input_files: as [described here](http://davidwalsh.name/multiple-file-upload)
 
  The content type of the returned data needs to be text/html.
 
-[[http://openquake.gemsun02.ethz.ch/openquake/model_upload/]]
+[[http://openquake.gemsun02.ethz.ch/openquake/input_upload/]]
 
-    {"status": "success", "msg": "Model upload successful",
-     "ruptures": [33, 17], "sources": [49, 51]}
+    {"status": "success", "msg": "Upload successful",
+     "files": [{"id": 1, "name": "src-a.xml"}, {"id": 2, "name": "src-b.xml"}]}
 
 ## <u>hazard_risk_calc</u>
 
