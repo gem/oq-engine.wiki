@@ -21,6 +21,7 @@ Form parameters:
 [[http://openquake.gemsun02.ethz.ch/openquake/input_upload/]]
 
     {"status": "success", "msg": "Upload successful",
+     "upload": 22,
      "files": [{"id": 1, "name": "src-a.xml"}, {"id": 2, "name": "src-b.xml"}]}
 
 ## <u>hazard_risk_calc</u>
@@ -37,13 +38,39 @@ TODO:
 
     {
         "model": "openquake.calculationparams",
+        "upload": 22,
         "fields": {
-            "x": 3,
-            "y": 0,
-            "z": 1,
-            "aoi": "POLYGON((-180 -90,180 -90,180 90,-180 90,-180 -90))"
+            "job_type": "classical",
+            "region_grid_spacing": 0.1,
+            "min_magnitude": 6.1,
+            "investigation_time": 50.0,
+            "component": "average",
+            "imt": "pga",
+            "period": 12.0,
+            "truncation_type": "none",
+            "truncation_level": 1.0,
+            "reference_vs30_value": 10.0,
+            "imls": [1.0, 2.0, 3.0],
+            "poes": [1.0, 2.0, 3.0],
+            "realizations": 2,
+            "histories": 5,
+            "gm_correlated": false,
+            "region": "POLYGON((-180 -90,180 -90,180 90,-180 90,-180 -90))"
         }
     }
+
+Please note:
+
+ * job_type may be one of the following: 'classical', 'probabilistic', 'deterministic'
+ * min_magnitude and investigation_time are only set for classical and probabilistic job types
+ * component may be one of the following: 'average', 'gmroti50'
+ * imt (intensity measure type) may be one of the following: 'pga', 'sa', 'pgv', 'pgd'
+ * period is only set if the intensity measure type is 'sa'
+ * truncation_type may be one of the following: 'none', '1-sided', '2-sided'
+ * imls (intensity measure levels) and poes (probabilities of exceedence) are only set for classical job types
+ * realizations (number of logic tree samples) is only set for classical and probabilistic job types
+ * histories (number of seismicity histories) is only set for probabilistic job types
+ * gm_correlated (ground motion correlation flag) is only set for probabilistic and deterministic job types
 
 Response data:
 
