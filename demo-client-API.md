@@ -71,6 +71,7 @@ Please note:
  * realizations (number of logic tree samples) is only set for classical and probabilistic job types
  * histories (number of seismicity histories) is only set for probabilistic job types
  * gm_correlated (ground motion correlation flag) is only set for probabilistic and deterministic job types
+ * float values listed above must always be positive
 
 Response data:
 
