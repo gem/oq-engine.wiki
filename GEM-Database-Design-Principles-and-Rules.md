@@ -131,6 +131,41 @@ Every index shall be prefixed by the schema and the table name. Assuming the fol
 
 Please note how the name lists the columns that are being indexed.
 
+### Use lower case and underscores
+
+All names should be in lower case.  Use underscores as opposed to camel case.
+Database tables and columns should ideally consist of three words at a maximum.
+
+### Primary keys
+
+Every table needs to have a primary key with the name `id`. Example:
+
+    CREATE TABLE a.xxx (
+        id SERIAL PRIMARY KEY,
+    ) TABLESPACE a_ts;
+
+### Foreign keys
+
+    CREATE TABLE a.xxx (
+        id SERIAL PRIMARY KEY,
+    ) TABLESPACE a_ts;
+
+    CREATE TABLE a.yyy (
+        id SERIAL PRIMARY KEY,
+        xxx_id INTEGER
+    ) TABLESPACE a_ts;
+
+    ALTER TABLE a.yyy ADD CONSTRAINT a_yyy_xxx_fk
+    FOREIGN KEY (xxx_id) REFERENCES a.xxx(id) ON DELETE <behaviour>;
+
+All foreign keys should be defined as above
+
+ * define foreign key constraints outside of tables in order to facilitate ETL operations etc.
+ * the foreign key column should be called <target-table-name>_id
+ * the foreign key constraint should be called
+   <postgres-schema>_<source-table-name>_<target-table-name>_fk
+ * define the `ON DELETE` behaviour as appropriate to the tables at hand.
+
 ## Documentation
 
 Be absolutely fanatic about documentation and invest in it! Database schemas are a reflection of a system's domain model and should be understood by all project stake holders (developers, administrators, scientists etc.).
