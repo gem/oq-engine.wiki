@@ -1,9 +1,9 @@
 The OpenQuake django server application exposes the following set of api
 endpoints for use by the GeoExt client.
 
-    ^openquake/ ^input_upload/$
-    ^openquake/ ^hazard_risk_calc/$
-    ^openquake/ ^hazard_risk_result/$
+    ^mtapi/ ^input_upload/$
+    ^mtapi/ ^hazard_risk_calc/$
+    ^mtapi/ ^hazard_risk_result/$
 
 ## <u>input_upload</u>
 
@@ -18,7 +18,7 @@ Form parameters:
 
  The content type of the returned data needs to be text/html.
 
-[[http://openquake.gemsun02.ethz.ch/openquake/input_upload/]]
+[[http://openquake.gemsun02.ethz.ch/mtapi/input_upload/]]
 
     {"status": "success", "msg": "Upload successful",
      "upload": 22,
@@ -34,10 +34,10 @@ TODO:
 
  * what hazard/risk calculation parameters should be supported by the GUI?
 
-[[http://openquake.gemsun02.ethz.ch/openquake/hazard_risk_calc/]]
+[[http://openquake.gemsun02.ethz.ch/mtapi/hazard_risk_calc/]]
 
     {
-        "model": "openquake.calculationparams",
+        "model": "mtapi.calculationparams",
         "upload": 22,
         "fields": {
             "job_type": "classical",
@@ -86,13 +86,13 @@ TODO:
 
 Allows clients to obtain the results of the given OpenQuake calculation.
 
-[[http://openquake.gemsun02.ethz.ch/openquake/hazard_risk_result/123/]]
+[[http://openquake.gemsun02.ethz.ch/mtapi/hazard_risk_result/123/]]
 
 Response data (TODO: add min/max for stretched classifications):
 
     {
         "pk": 123,
-        "model": "openquake.calculationresults",
+        "model": "mtapi.calculationresults",
         "fields": {
             "hazardcurves": ["123-hazardcurve.svg-1", "123-hazardcurve.svg-2"],
             "losscurves": ["123-losscurve.svg"],
