@@ -13,7 +13,7 @@ Form parameters:
 
  *  user manually enters observation attributes into Django form. There are 5 observation type forms, for the current demo releas the tool will only include the Slip observation form. 
 
-<pre>
+```python
 class TempFormSlip(models.Model):
     OBS_TYPE = (
         ('0','Displacement'),
@@ -47,4 +47,4 @@ class TempFormSlip(models.Model):
     vertical_slip_rate = models.CharField(max_length=100, default='pref, min, max')
     site = models.CharField(max_length=100, default='-42.375, 176.543')
     notes = models.TextField()
-</pre>
+```
