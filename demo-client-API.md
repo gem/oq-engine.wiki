@@ -42,6 +42,7 @@ Response codes:
 
  * 404: when result not available yet
  * 200: when the result is available
+ * 500: in case of failure
 
 ## <u>hazard_risk_calc</u>
 
@@ -115,3 +116,4 @@ Response codes:
 
  * 404: when result not available yet
  * 200: when the result is available
+ * 500: in case of failure
