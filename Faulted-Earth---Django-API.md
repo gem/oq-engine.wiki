@@ -7,7 +7,7 @@ endpoints for use by the GeoExt client.
 
 ### POST
 
-Allows the user to upload an observations form that describes a set of atributes for a fault section.
+Allows the user to upload the contents of the observations form that describes a set of atributes for a fault section.
 
 Form parameters:
 
