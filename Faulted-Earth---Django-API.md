@@ -11,7 +11,7 @@ Allows the user to upload an observations form that describes a set of atributes
 
 Form parameters:
 
- *  user manually enters observation attributes into Django form. There are 5 observation type forms, for the current demo releas the tool will only include the Slip observation form. 
+ *  user manually enters observation attributes into Django form. There are 5 observation type forms, for the current demo releas the tool will only include the Slip observation form. Currently the only slip type defined is 'normal'.
 
 ```python
 class TempFormSlip(models.Model):
