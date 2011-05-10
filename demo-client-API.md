@@ -40,7 +40,7 @@ or
 
 Response codes:
 
- * 400: when result not available yet
+ * 404: when result not available yet
  * 200: when the result is available
 
 ## <u>hazard_risk_calc</u>
@@ -113,5 +113,5 @@ Response data (TODO: add min/max for stretched classifications):
 
 Response codes:
 
- * 400: when result not available yet
+ * 404: when result not available yet
  * 200: when the result is available
