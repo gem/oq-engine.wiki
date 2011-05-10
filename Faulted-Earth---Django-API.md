@@ -3,7 +3,7 @@ endpoints for use by the GeoExt client.
 
     ^observations/ ^obsform/$
 
-## <u>input_upload</u>
+## <u>observation/obsform</u>
 
 ### POST
 
