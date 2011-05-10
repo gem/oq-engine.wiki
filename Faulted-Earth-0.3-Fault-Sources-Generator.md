@@ -42,6 +42,9 @@ Figure 1: work-flow for the Faulted Source Fault Source Generator Tool:
 
 [[http://openquake.org/wp-content/uploads/2011/04/Fault-Source-Workflow-image.png]]
 
+The tool requires a Django server API for the observation forms that can be found here:[Django server api](https://github.com/gem/openquake/wiki/Faulted-Earth---Django-API)
+
+
 ### User stories:
 * Implement an instance of a web mapping client template for example readygxp
 * Implement an instance of GeoNode (or build upon a centralized GEM GeoNode instance)
