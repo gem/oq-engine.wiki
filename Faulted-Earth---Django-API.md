@@ -1,20 +1,17 @@
-The OpenQuake django server application exposes the following set of api
+The Faulted Earth django server application exposes the following set of api
 endpoints for use by the GeoExt client.
 
-    ^mtapi/ ^input_upload/$
-    ^mtapi/ ^hazard_risk_calc/$
-    ^mtapi/ ^hazard_risk_result/$
+    ^observations/ ^obsform/$
 
 ## <u>input_upload</u>
 
 ### POST
 
-Allows the user to upload a NRML file with seismic input model data.
-Makes use of a multipart/form-data
+Allows the user to upload an observations form that describes a set of atributes for a fault section.
 
 Form parameters:
 
- *  input_files: as [described here](http://davidwalsh.name/multiple-file-upload)
+ *  user manually enters observation attributes into Django form 
 
  The content type of the returned data needs to be text/html.
 
