@@ -2,6 +2,7 @@ The OpenQuake django server application exposes the following set of api
 endpoints for use by the GeoExt client.
 
     ^mtapi/ ^input_upload/$
+    ^mtapi/ ^input_upload_result/$
     ^mtapi/ ^hazard_risk_calc/$
     ^mtapi/ ^hazard_risk_result/$
 
@@ -20,9 +21,27 @@ Form parameters:
 
 [[http://openquake.gemsun02.ethz.ch/mtapi/input_upload/]]
 
-    {"status": "success", "msg": "Upload successful",
-     "upload": 22,
+    { "status": "success", "msg": "Upload processing started", "id": 22 }
+
+## <u>input_upload_result</u>
+
+### GET
+
+Allows clients to obtain the results of the given seismic input upload/
+
+[[http://openquake.gemsun02.ethz.ch/mtapi/input_upload_result/123/]]
+
+    {"status": "success", "msg": "All uploaded files processed", "id": 123,
      "files": [{"id": 1, "name": "src-a.xml"}, {"id": 2, "name": "src-b.xml"}]}
+or
+
+    {"status": "failure", "msg": "Processing of uploaded files failed",
+     "id": 123,
+
+Response codes:
+
+ * 400: when result not available yet
+ * 200: when the result is available
 
 ## <u>hazard_risk_calc</u>
 
@@ -75,7 +94,7 @@ Please note:
 
 Response data:
 
-    {"status": "success", "msg": "Calculation started", "id": 123}
+    { "status": "success", "msg": "Calculation started", "id": 123 }
 
 ## <u>hazard_risk_result</u>
 
@@ -83,22 +102,14 @@ Response data:
 
 TODO:
 
- * clarify whether maps should be rendered using fixed or stretched classifications.
-
 Allows clients to obtain the results of the given OpenQuake calculation.
 
 [[http://openquake.gemsun02.ethz.ch/mtapi/hazard_risk_result/123/]]
 
 Response data (TODO: add min/max for stretched classifications):
 
-    {
-        "pk": 123,
-        "model": "mtapi.calculationresults",
-        "fields": {
-            "hazardcurves": ["123-hazardcurve.svg-1", "123-hazardcurve.svg-2"],
-            "losscurves": ["123-losscurve.svg"],
-        }
-    }
+    { "status": "success", "msg": "Calculation succeeded", "id": 123 }
+    { "status": "failure", "msg": "Calculation failed", "id": 123 }
 
 Response codes:
 
