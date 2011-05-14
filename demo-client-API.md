@@ -115,10 +115,10 @@ Response data (TODO: add min/max for stretched classifications):
      "files": [{
         "id": 77, "name": "loss-map-0fcfdbc7.xml", "type": "loss map",
         "path": "/usr/openquake/spool/tmpuJnrZA/123/loss-map-0fcfdbc7.xml",
-        "shapefile": "/usr/openquake/spool/tmpuJnrZA/123/77/loss-map-0fcfdbc7.shp" }, {
+        "shapefile": "http://localhost:8080/geoserver-geonode-dev/rest/workspaces/geonode/datastores/123/77-loss-map-0fcfdbc7.shp"}, {
         "id": 78, "name": "hazardmap-0.01-mean.xml", "type": "hazard map",
         "path": "/usr/openquake/spool/tmpuJnrZA/123/hazardmap-0.01-mean.xml",
-        "shapefile": "/usr/openquake/spool/tmpuJnrZA/123/78/hazardmap-0.01-mean.shp" }]}
+        "shapefile": "http://localhost:8080/geoserver-geonode-dev/rest/workspaces/geonode/datastores/123/78-hazardmap-0.01-mean.shp"}]}
 
 Please note that in case of success the generated shapefiles will be registered with the `geonode` server before passing back the results above.
 
