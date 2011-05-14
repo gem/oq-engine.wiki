@@ -50,7 +50,7 @@ Response codes:
 
 Allows the user to start a combined hazard/risk OpenQuake engine calculation given the chosen geometry and a small selection of calculation parameters.
 
-Once the OpenQuake engine completes the calculation, a `shapefile` will be produced for each hazard/loss map and registered with the `geonode` server as described under the ("Adding a directory of existing Shapefiles" section on this page)[http://docs.geoserver.org/latest/en/user/restconfig/rest-config-examples/rest-config-examples-curl.html].
+Once the OpenQuake engine completes the calculation, a `shapefile` will be produced for each hazard/loss map and registered with the `geonode` server as described under the ("Adding a directory of existing Shapefiles" section on this page)[http://docs.geoserver.org/latest/en/user/restconfig/rest-config-examples/rest-config-examples-curl.html#adding-a-directory-of-existing-shapefiles].
 
 TODO:
 
