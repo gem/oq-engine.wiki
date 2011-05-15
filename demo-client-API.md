@@ -112,13 +112,17 @@ Allows clients to obtain the results of the given OpenQuake calculation.
 Response data (TODO: add min/max for stretched classifications):
 
     { "status": "success", "msg": "Calculation succeeded", "id": 123,
-     "files": [{
+      "files": [{
         "id": 77, "name": "loss-map-0fcfdbc7.xml", "type": "loss map",
-        "path": "/usr/openquake/spool/tmpuJnrZA/123/loss-map-0fcfdbc7.xml",
-        "shapefile": "http://localhost:8080/geoserver-geonode-dev/rest/workspaces/geonode/datastores/123/77-loss-map-0fcfdbc7.shp"}, {
+        "min": 2.718281, "max": 3.141593,
+        "layer": {
+            "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows"
+            "layer": "geonode:77-loss-map-0fcfdbc7"}}, {
         "id": 78, "name": "hazardmap-0.01-mean.xml", "type": "hazard map",
-        "path": "/usr/openquake/spool/tmpuJnrZA/123/hazardmap-0.01-mean.xml",
-        "shapefile": "http://localhost:8080/geoserver-geonode-dev/rest/workspaces/geonode/datastores/123/78-hazardmap-0.01-mean.shp"}]}
+        "min": 0.060256, "max": 9.780226
+        "layer": {
+            "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows"
+            "layer": "geonode:hazardmap-0.01-mean"}}]}
 
 Please note that in case of success the generated shapefiles will be registered with the `geonode` server before passing back the results above.
 
