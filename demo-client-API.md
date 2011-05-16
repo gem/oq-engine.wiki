@@ -36,7 +36,7 @@ Allows clients to obtain the results of the given seismic input upload/
 or
 
     {"status": "failure", "msg": "Processing of uploaded files failed",
-     "id": 123,
+     "id": 123}
 
 Response codes:
 
@@ -129,7 +129,6 @@ Please note that in case of success the generated shapefiles will be registered 
 In case of failure the returned json data will look as follows:
 
     { "status": "failure", "msg": "Calculation failed", "id": 123 }
-
 
 Response codes:
 
