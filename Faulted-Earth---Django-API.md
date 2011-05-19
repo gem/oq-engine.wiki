@@ -6,7 +6,7 @@ endpoints for use by the GeoExt client.
 
 **connects an existing observation to a selected fault**
 
-* ```obsform/**id**/```
+* GET ```obsform/**id**/```
 
 
 
