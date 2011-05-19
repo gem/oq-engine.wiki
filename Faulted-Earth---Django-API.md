@@ -1,7 +1,14 @@
 The Faulted Earth django server application exposes the following set of api
 endpoints for use by the GeoExt client.
 
-    ^observations/ ^obsform/$
+* ``` observations/ ```
+* ``` obsform/ ```
+
+**connects an existing observation to a selected fault**
+
+* ```obsform/**id**/```
+
+
 
 ## <u>observation/obsform</u>
 
