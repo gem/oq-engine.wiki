@@ -122,7 +122,7 @@ Response data (TODO: add min/max for stretched classifications):
         "min": 0.060256, "max": 9.780226
         "layer": {
             "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows"
-            "layer": "geonode:78-hazardmap-0.01-mean"}}]}
+            "layer": "geonode:78-hazardmap-0-01-mean"}}]}
 
 Please note that in case of success the generated shapefiles will be registered with the `geonode` server before passing back the results above.
 
