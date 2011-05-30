@@ -50,7 +50,7 @@ Response codes:
 
 Allows the user to start a combined hazard/risk OpenQuake engine calculation given the chosen geometry and a small selection of calculation parameters.
 
-Once the OpenQuake engine completes the calculation, a `shapefile` will be produced for each hazard/loss map and registered with the `geonode` server as described under the ("Adding a directory of existing Shapefiles" section on this page)[http://docs.geoserver.org/latest/en/user/restconfig/rest-config-examples/rest-config-examples-curl.html#adding-a-directory-of-existing-shapefiles].
+Once the OpenQuake engine completes the calculation, the hazard and loss map data will be written to the `hazard_map_data` and `loss_map_data` database tables respectively.
 
 TODO:
 
@@ -111,20 +111,23 @@ Allows clients to obtain the results of the given OpenQuake calculation.
 
 Response data (TODO: add min/max for stretched classifications):
 
-    { "status": "success", "msg": "Calculation succeeded", "id": 123,
-      "files": [{
-        "id": 77, "name": "loss-map-0fcfdbc7.xml", "type": "loss map",
-        "min": 2.718281, "max": 3.141593,
-        "layer": {
-            "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows"
-            "layer": "geonode:77-loss-map-0fcfdbc7"}}, {
-        "id": 78, "name": "hazardmap-0.01-mean.xml", "type": "hazard map",
-        "min": 0.060256, "max": 9.780226
-        "layer": {
-            "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows"
-            "layer": "geonode:78-hazardmap-0-01-mean"}}]}
+  { "status": "success", "msg": "Calculation succeeded", "id": 123,
+    "files": [{
+      "id": 77, "name": "loss-map-0fcfdbc7.xml", "type": "loss map",
+      "min": 2.718281, "max": 3.141593,
+      "layer": {
+          "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows"
+          "layer": "geonode:lossmap",
+          "filter: "map_id=77"}}, {
+      "id": 78, "name": "hazardmap-0.01-mean.xml", "type": "hazard map",
+      "min": 0.060256, "max": 9.780226
+      "layer": {
+          "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows" 
+          "layer": "geonode:hazardmap",
+          "filter": "map_id=78"}}]} 
 
-Please note that in case of success the generated shapefiles will be registered with the `geonode` server before passing back the results above.
+Please note that in case of success the hazard and loss map data will be written to the `hazard_map_data` and `loss_map_data` tables respectively.
+Both tables will have a foreign key to the respective hazard/loss map (see the "filter" field above).
 
 In case of failure the returned json data will look as follows:
 
