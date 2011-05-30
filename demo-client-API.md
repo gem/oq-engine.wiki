@@ -111,20 +111,20 @@ Allows clients to obtain the results of the given OpenQuake calculation.
 
 Response data (TODO: add min/max for stretched classifications):
 
-  { "status": "success", "msg": "Calculation succeeded", "id": 123,
-    "files": [{
-      "id": 77, "name": "loss-map-0fcfdbc7.xml", "type": "loss map",
-      "min": 2.718281, "max": 3.141593,
-      "layer": {
-          "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows"
-          "layer": "geonode:lossmap",
-          "filter: "map_id=77"}}, {
-      "id": 78, "name": "hazardmap-0.01-mean.xml", "type": "hazard map",
-      "min": 0.060256, "max": 9.780226
-      "layer": {
-          "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows" 
-          "layer": "geonode:hazardmap",
-          "filter": "map_id=78"}}]} 
+    { "status": "success", "msg": "Calculation succeeded", "id": 123,
+      "files": [{
+        "id": 77, "name": "loss-map-0fcfdbc7.xml", "type": "loss map",
+        "min": 2.718281, "max": 3.141593,
+        "layer": {
+            "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows"
+            "layer": "geonode:lossmap",
+            "filter: "map_id=77"}}, {
+        "id": 78, "name": "hazardmap-0.01-mean.xml", "type": "hazard map",
+        "min": 0.060256, "max": 9.780226
+        "layer": {
+            "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows" 
+            "layer": "geonode:hazardmap",
+            "filter": "map_id=78"}}]} 
 
 Please note that in case of success the hazard and loss map data will be written to the `hazard_map_data` and `loss_map_data` tables respectively.
 Both tables will have a foreign key to the respective hazard/loss map (see the "filter" field above).
