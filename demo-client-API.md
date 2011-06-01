@@ -117,13 +117,13 @@ Response data (TODO: add min/max for stretched classifications):
         "min": 2.718281, "max": 3.141593,
         "layer": {
             "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows"
-            "layer": "geonode:lossmap",
+            "layer": "geonode:loss_map_data",
             "filter: "output_id=77"}}, {
         "id": 78, "name": "hazardmap-0.01-mean.xml", "type": "hazard map",
         "min": 0.060256, "max": 9.780226
         "layer": {
             "ows": "http://gemsun02.ethz.ch/geoserver-geonode-dev/ows" 
-            "layer": "geonode:hazardmap",
+            "layer": "geonode:hazard_map_data",
             "filter": "output_id=78"}}]} 
 
 Please note that in case of success the hazard and loss map data will be written to the `hazard_map_data` and `loss_map_data` tables respectively.
