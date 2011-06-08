@@ -1,6 +1,6 @@
 Currently we are supporting:
 
-* **"Ubuntu 11.04 64bit":https://github.com/gem/openquake/wiki/Ubuntu-11.04-64bit**
+* **"Ubuntu 11.04":https://github.com/gem/openquake/wiki/Ubuntu-11.04-64**  (the recommended and easiest installation)
 * **"Ubuntu 10.10 32bit":https://github.com/gem/openquake/wiki/Ubuntu-10.10-32bit**
 
 Note: There are some other installation options within the "Legacy-Installations":https://github.com/gem/openquake/wiki/Legacy-Installation page that are not actively supported. The above tutorials refers to an installation on your _**local environment**_. We also tried an installation on a chrooted environment. Check this "guide":https://github.com/gem/openquake/wiki/Chroot-environment for a _**chrooted installation**_. 
