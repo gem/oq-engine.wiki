@@ -19,7 +19,7 @@ OpenQuake software provides calculation and assessment of seismic hazard, risk a
         * [Code Test Coverage](https://github.com/gem/openquake/wiki/Code-Guidelines)
     * [Installation](https://github.com/gem/openquake/wiki/Installation)
         * [Ubuntu 11.04](https://github.com/gem/openquake/wiki/Ubuntu-11.04)
-        * [Ubuntu 10.10 32bit](https://github.com/gem/openquake/wiki/Ubuntu-10.10-32bit)
+        * [Ubuntu 10.10 32bit (not supported)](https://github.com/gem/openquake/wiki/Ubuntu-10.10-32bit)
         * [Legacy-Installations (not supported)](https://github.com/gem/openquake/wiki/Legacy-Installation)
     * [Running OpenQuake](https://github.com/gem/openquake/wiki/Running-OpenQuake)
     * [FAQ](https://github.com/gem/openquake/wiki/FAQ)

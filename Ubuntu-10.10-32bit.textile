@@ -1,3 +1,5 @@
+Please note: due to our limited resources we only support the current Ubuntu production release (11.04). Please proceed to the "Ubuntu 11.04 installation page":https://github.com/gem/openquake/wiki/Ubuntu-11.04
+
 *Ubuntu 10.10 32bit*
 
 There are some dependencies that can be installed through _apt_, some must be installed through _pip_ and some other must be compiled manually. First of all, we install the apt dependencies. Open a terminal and type:
