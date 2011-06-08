@@ -43,7 +43,7 @@ and add your input models there. Feel free to add sub-directories with meaningfu
 <pre>
 cd /usr/openquake
 mkdir models
-cp -a <some-path>/smoketests/classical_psha_simple models
+cp -a &lt;some-path&gt;/smoketests/classical_psha_simple models
 </pre>
 
 The command that follows should be run (once) after every Ubuntu system restart:
