@@ -1,6 +1,4 @@
-*Ubuntu 11.04*
-
-**Upgrading from a previous installation**
+## Upgrading from a previous installation
 
 If you are installing the OpenQuake packages for the very first time please ignore this section and proceed to "First time installation".
 
@@ -13,7 +11,7 @@ sudo apt-get update
 sudo apt-get install python-oq
 </pre>
 
-**First time installation**
+## First time installation
 
 Please install the OpenQuake packages as follows:
 
@@ -32,9 +30,9 @@ echo "export OQ_JVM_MAXMEM=3072" >> $HOME/.bashrc
 source $HOME/.bashrc
 </pre>
 
-**Using the engine**
+## Using the engine
 
-Please change to the ``/usr/openquake`` directory:
+Please change to the `/usr/openquake` directory:
 
 <pre>
 cd /usr/openquake
@@ -67,9 +65,9 @@ In case of errors and/or a hung-up calculation please take a look at the log fil
 less /tmp/celeryd.log
 </pre>
 
-Tip: look for errors at the end of the log file (e.g. by typing the letter ``G``).
+Tip: look for errors at the end of the log file (e.g. by typing the letter `G`).
 
-**Getting help**
+## Getting help
 
 Help is available either through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) in the #openquake channel.
 
