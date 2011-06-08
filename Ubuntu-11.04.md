@@ -69,7 +69,7 @@ Tip: look for errors at the end of the log file (e.g. by typing the letter `G`).
 
 ## Getting help
 
-Help is available either through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) in the #openquake channel.
+Help is available either through our [mailing list](http://groups.google.com/group/openquake-dev) or on `irc.freenode.net` (freenode network) in the `#openquake` channel.
 
 When asking for help please let us know what version of OpenQuake you are running. The version information can be obtained as follows:
 
@@ -77,7 +77,7 @@ When asking for help please let us know what version of OpenQuake you are runnin
 openquake --version
 </pre>
 
-The output should look similar to
+The output should be similar to
 
 <pre>
 OpenQuake version 0.3.9, released 2011-06-06T10:54:54
