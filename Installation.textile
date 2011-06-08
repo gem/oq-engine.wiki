@@ -43,7 +43,7 @@ sudo rabbitmqctl add_vhost celeryvhost
 sudo rabbitmqctl set_permissions -p celeryvhost celeryuser ".*" ".*" ".*"
 </pre>
 
-In order to have the Java side working correctly, we must set some parameters for _JPype_. Make sure you have the _JAVA_HOME_ environment variable pointing to the JDK you are using. Then we must set up the maximum amount of heap space we can use in OpenQuake. *Remember to set an heap space that is less than the amount of your physical memory.*
+In order to have the Java side working correctly, we must set some parameters for _JPype_. Make sure you have the _JAVA_HOME_ environment variable pointing to the JDK you are using. Then we must set up the maximum amount of heap space we can use in OpenQuake. *Remember to set a heap space that is less than the amount of your physical memory.*
 
 <pre>
 cd /to/your/openquake/dir/
