@@ -46,7 +46,7 @@ mkdir models
 cp -a <some-path>/smoketests/classical_psha_simple models
 </pre>
 
-The command that follows should be run only _once_ after the Ubuntu system starts:
+The command that follows should be run (once) after every Ubuntu system restart:
 
 <pre>
 cd /usr/openquake && nohup celeryd --purge > /tmp/celeryd.log 2>&1 3>&1 &
