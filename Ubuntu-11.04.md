@@ -65,7 +65,7 @@ In case of errors and/or a hung-up calculation please take a look at the log fil
 less /tmp/celeryd.log
 </pre>
 
-Tip: look for errors at the end of the log file (e.g. by typing the letter `G`).
+Tip: look for errors at the end of the log file (e.g. by typing the letter `G` while viewing the log file using the `less` utility).
 
 ## Getting help
 
