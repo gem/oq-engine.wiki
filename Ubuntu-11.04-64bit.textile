@@ -1,28 +1,85 @@
-*Ubuntu 11.04 64bit*
+*Ubuntu 11.04*
+
+**Upgrading from a previous installation**
+
+If you are installing the OpenQuake packages for the very first time please ignore this section and proceed to "First time installation".
+
+If you installed the OpenQuake packages prior to 07-Jun-2011 please upgrade them as follows:
 
 <pre>
-apt-get install python-software-properties  
-add-apt-repository ppa:openquake/ppa  
-apt-get update  
-apt-get install oqp
+sudo apt-get remove --purge oqp
+sudo apt-get remove --purge liboqj-java
+sudo apt-get update
+sudo apt-get install python-oq
 </pre>
 
-_RabbitMQ_ will be configured to add a user and a virtualhost for celery if needed. Please copy
+**First time installation**
 
-<pre>/usr/share/pyshared/openquake/celeryconfig.py</pre>
+Please install the OpenQuake packages as follows:
 
-to a directory that’s in your PYTHONPATH and edit it so it reflects your python-celery setup if needed. Please note also that you can configure how much memory the java virtual machine should use by setting the OQ_JVM_MAXMEM environment variable. For example
+<pre>
+sudo apt-get install python-software-properties
+sudo add-apt-repository ppa:openquake/ppa
+sudo apt-get update
+sudo apt-get install python-oq
+</pre>
 
-<pre>export OQ_JVM_MAXMEM=3072</pre>
+Then add the required configuration settings to the user profile:
 
-will configure the JVM to use 3GB of memory.
-In case you want to run celeryd manually but get "failures when starting it as a non-root":http://pastebin.ubuntu.com/566580/ user please make sure the permissions for /dev/shm are set as follows:
+<pre>
+echo "export JAVA_HOME=/usr/lib/jvm/java-6-openjdk/jre" >> $HOME/.bashrc
+echo "export OQ_JVM_MAXMEM=3072" >> $HOME/.bashrc
+source $HOME/.bashrc
+</pre>
 
-<pre>sudo chmod 01777 /dev/shm/
-ls -ld /dev/shm/
-drwxrwxrwt 2 root root 40 2011-02-13 11:03 /dev/shm/</pre>
+**Using the engine**
 
-Further assistance you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
-When your installation is completed successfully please visit the "running Openquake page":https://github.com/gem/openquake/wiki/Running-OpenQuake to learn which services you need to start and how to run a smoke test or the tests suite. Enjoy!
-Please help us improve the process, if you have any suggestion that could improve this documentation contact us at info@openquake.org  
-Back to "Installation":https://github.com/gem/openquake/wiki/Installation
+Please change to the `/usr/openquake` directory:
+
+<pre>
+cd /usr/openquake
+</pre>
+
+and add your input models here. Feel free to add sub-directories with meaningful names e.g.:
+
+<pre>
+cd /usr/openquake
+mkdir models
+cp -a <some-path>/smoketests/classical_psha_simple models
+</pre>
+
+The command that follows should be run only _once_ after the Ubuntu system starts:
+
+<pre>
+cd /usr/openquake && celeryd 2>&1 3>&1 > /tmp/celeryd.log &
+</pre>
+
+Assuming you have a valid input model in `/usr/openquake/models/classical_psha_simple` you may start a calculation by running a command like:
+
+<pre>
+openquake --config_file=models/classical_psha_simple/config.gem
+</pre>
+
+In case of errors and/or a hung-up calculation please take a look at the log file:
+
+<pre>
+less /tmp/celeryd.log
+</pre>
+
+**Getting help**
+
+Help is available either through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) in the #openquake channel.
+
+When asking for help please let us know what version of OpenQuake you are running. The version can be obtained as follows:
+
+<pre>
+openquake --version
+</pre>
+
+The output should look similar to
+
+<pre>
+OpenQuake version 0.3.9, released 2011-06-06T10:54:54
+</pre>
+
+In case you ask for help on the mailing list please attach the (zipped) `/tmp/celeryd.log` file to the email.
