@@ -43,12 +43,9 @@ sudo rabbitmqctl add_vhost celeryvhost
 sudo rabbitmqctl set_permissions -p celeryvhost celeryuser ".*" ".*" ".*"
 </pre>
 
-In order to have the Java side working correctly, we must set some parameters for _JPype_. Make sure you have the _JAVA_HOME_ environment variable pointing to the JDK you are using. Then we must set up the maximum amount of heap space we can use in OpenQuake. *Remember to set a heap space that is less than the amount of your physical memory.*
+In order to have the Java side working correctly, we must set some parameters for _JPype_. Make sure you have the _JAVA_HOME_ environment variable pointing to the JDK you are using.
 
-<pre>
-cd /to/your/openquake/dir/
-edit openquake/java.py, line 52: def jvm(max_mem=4000)
-</pre>
+Then we must set up the maximum amount of Java heap space we can use in OpenQuake. To do so, define an environment variable called _OQ_JVM_MAXMEM_ (for example: OQ_JVM_MAXMEM=2048). *Remember to set a heap space that is less than the amount of your physical memory.*
 
 We also need to build the Java OpenQuake classes for the hazard stuff.
 
