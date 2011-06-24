@@ -15,6 +15,7 @@ The uniform hazard spectrum (UHS) is a critical output from probabilistic seismi
 ## Design
 
 The UHS can be implemented in two possible ways:
+
 1. The full PSHA calculation is performed independently for each spectral period defined by the user. The results are then aggregated into the UHS at the end of the calculation
 
 2. For each event in the earthquake rupture forecast, the corresponding ground motion for all of the user defined spectral periods is calculated, and the probability calculations performed at each stage.
