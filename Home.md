@@ -23,7 +23,7 @@ OpenQuake software provides calculation and assessment of seismic hazard, risk a
     * [FAQ](https://github.com/gem/openquake/wiki/FAQ)
 
 * **<a href="http://openquake.globalquakemodel.org:8000/docs/" target="blank">Current code documentation</a>**
-* **<a href="http://openquake.globalquakemodel.org" target="blank" target="_blank">Continuous integration environment</a>**
+* **<a href="http://wiki.hudson-ci.org/display/HUDSON/Meet+Hudson" target="blank" target="_blank">Continuous integration environment</a>**
 * **<a href="http://gemreview.appspot.com/" target="blank" target="_blank">Code review tool</a>**
 
 To get involved in OpenQuake, please join us on IRC (irc.freenode.net) in the #openquake channel by using an IRC client or via web at [[http://webchat.freenode.net]]. We also make use of our mailing list [[http://groups.google.com/group/openquake-dev]].
