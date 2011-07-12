@@ -1,6 +1,6 @@
 **Code Development**
-The OpenQuake project uses Launchpad as a web based development and maintenance management system. It can be viewed [here]
-(https://launchpad.net/openquake)
+The OpenQuake project uses [Launchpad](https://launchpad.net/) as a web based development and maintenance management system. It can be viewed [here]
+(https://launchpad.net/openquake).
 
 **Source Code Guidlines**
 For the code that is written in Python we ask that code contribution follow the [Pep 8](http://www.python.org/dev/peps/pep-0008/) guidelines.
