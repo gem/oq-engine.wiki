@@ -1,9 +1,5 @@
 **Code Development**
 
-<a http://github.com/gem/opensha" target="_blank">OpenSHA-lite</a>
-
-<a https://launchpad.net/" target="_blank">Launchpad</a>
-
 The OpenQuake project uses [Launchpad](https://launchpad.net/) as a web based development and maintenance management system. It can be viewed [here]
 (https://launchpad.net/openquake).
 
