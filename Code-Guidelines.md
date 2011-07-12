@@ -1,6 +1,6 @@
 **Code Development**
 
-The OpenQuake project uses [Launchpad](https://launchpad.net/){:target="_blank"} as a web based development and maintenance management system. It can be viewed [here]
+The OpenQuake project uses [Launchpad](https://launchpad.net/){target="_blank"} as a web based development and maintenance management system. It can be viewed [here]
 (https://launchpad.net/openquake).
 
 **Source Code Guidlines**
