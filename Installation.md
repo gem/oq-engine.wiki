@@ -2,7 +2,7 @@
 
 [[http://openquake.org/wp-content/uploads/2011/07/Misc-Mac-Logo-icon.png]] [Mac OSX](https://github.com/gem/openquake/wiki/Mac-OS-X)
 
-[[http://openquake.org/wp-content/uploads/2011/07/windows.png]] [Windows](http://openquake.org/wp-content/uploads/2011/07/windows.png)
+[[http://openquake.org/wp-content/uploads/2011/07/windows.png]] [Windows](https://github.com/gem/openquake/wiki/Windows-OS)
 
 ### Note:
 The current release is a development release of OpenQuake and does not include a user interface.  
