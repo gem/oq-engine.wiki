@@ -5,7 +5,7 @@ If users do not wish to natively install OpenQuake on their operating system we 
 ## Getting started
 Download and intall the SSH client of your choice, for windows operating systems we suggest <a href="http://download.cnet.com/PuTTY/3000-7240_4-10808581.html?tag=mncol;1" target="_blank">Putty</a>. For Mac OSX you can use the terminal.
 
-Access your cloud account by typing the following text followed by your password:
+Within a SSH client, access your cloud account by typing the following text followed by your password:
 
 <pre>
 ssh YOURACOUNT@IPADDRESS
@@ -26,13 +26,13 @@ and add your input models there. Feel free to add sub-directories with meaningfu
 
 <pre>
 cd /usr/openquake/YOURACCOUNT/
-mkdir models
-cp -a &lt;some-path&gt;/smoketests/classical_psha_simple models
+mkdir YOURWORKINGDIR
+cp -a &lt;some-path&gt;/smoketests/classical_psha_simple YOURWORKINGDIR
 </pre>
 
-<p>To copy files in and out of the cloud server you can use any FTP application such as [Filezilla](http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1).
+<p>To copy files in and out of the cloud server you can use any FTP application such as <a href="http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1" target="_blank">Filezilla</a>.
 The connection configuration could look similar to this:</p>
-![FTP settings](http://openquake.org/wp-content/uploads/2011/07/FTP_sample.png)
+![FTP settings](http://openquake.org/wp-content/uploads/2011/07/FTP_settings.png)
 
 <p>Once you are connected to cloud server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'</p>
 <p>you can also download completed results the same way by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output'</p>
@@ -44,6 +44,8 @@ Assuming you have a valid input model in the `/usr/openquake/YOURACCOUT/WORKINGD
 cd /usr/openquake
 openquake --config_file=YOURACCOUNT/WORKINGDIR/config.gem
 </pre>
+
+To view the results of a calculation, 
 
 In case of errors and/or a hung-up calculation please take a look at the log file:
 
