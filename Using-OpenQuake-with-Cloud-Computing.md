@@ -18,25 +18,24 @@ ssh wyss@173.75.183.121
 173.75.183.121's password:
 </pre>
 
-Please change to the `/usr/openquake` directory:
+Please change to your user account working directory:
 
 <pre>
-cd /usr/openquake
+cd /usr/openquake/YOURACCOUNT/
 </pre>
 
 and add your input models there. Feel free to add sub-directories with meaningful names e.g.:
 
 <pre>
-cd /usr/openquake
+cd /usr/openquake/YOURACCOUNT/
 mkdir models
 cp -a &lt;some-path&gt;/smoketests/classical_psha_simple models
 </pre>
 
-The command that follows should be run (once) after every Ubuntu system restart:
+To copy files in and out of the server you can use any FTP application such as [Filezilla](http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1).
+The connection configuration could look similar to this:
+![FTP settings](http://openquake.org/wp-content/uploads/2011/07/FTP_sample.png)
 
-<pre>
-cd /usr/openquake && nohup celeryd --purge > /tmp/celeryd.log 2>&1 3>&1 &
-</pre>
 
 Assuming you have a valid input model in the `/usr/openquake/models/classical_psha_simple` directory you may start a calculation by running a command like:
 
