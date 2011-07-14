@@ -1,8 +1,12 @@
+## Overview
+
+If users do not wish to natively install OpenQuake on their operating system we are offering another solution that uses cloud computing technology. The only prerequisite is a connection to the internet and a SSH client. To get started send us an email requesting an elastic computing account at info at openquake.org. Once we supply you with an account user name and password, please follow the instructions here.
+
+## Getting started
+
+
 ## Using the engine with an elastic computing account
 
-If users are not able to natively install OpenQuake on their operating system we are offering another solution that uses elastic computing technology. The only prerequisite is a connection to the internet. To get started send us an email requesting an elastic computing account at info at openquake.org. Once we supply you with an account user name and password, please follow the instructions here.
-
- 
 
 Please change to the `/usr/openquake` directory:
 
