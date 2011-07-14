@@ -3,9 +3,7 @@
 If users do not wish to natively install OpenQuake on their operating system we are offering another solution that uses cloud computing technology. The only prerequisite is a connection to the internet and a SSH client. To get started send us an email requesting an elastic computing account at info at openquake.org. Once we supply you with an account user name and password, please follow the instructions here.
 
 ## Getting started
-Download and intall the SSH client of your choice, for windows operating systems we suggest [Putty](http://download.cnet.com/PuTTY/3000-7240_4-10808581.html?tag=mncol;1). For Mac OSX you can use the terminal.
-
-## Using the engine with an elastic computing account
+<p>Download and intall the SSH client of your choice, for windows operating systems we suggest [Putty](http://download.cnet.com/PuTTY/3000-7240_4-10808581.html?tag=mncol;1). For Mac OSX you can use the terminal.</p>
 
 Access your cloud account by typing the following text followed by your password:
 
@@ -32,24 +30,25 @@ mkdir models
 cp -a &lt;some-path&gt;/smoketests/classical_psha_simple models
 </pre>
 
-To copy files in and out of the cloud server you can use any FTP application such as [Filezilla](http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1).
-The connection configuration could look similar to this:
+<p>To copy files in and out of the cloud server you can use any FTP application such as [Filezilla](http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1).
+The connection configuration could look similar to this:</p>
 ![FTP settings](http://openquake.org/wp-content/uploads/2011/07/FTP_sample.png)
 
-Once you are connected to cloud server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'
-you can also download completed results the same way by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output'
+<p>Once you are connected to cloud server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'</p>
+<p>you can also download completed results the same way by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output'</p>
 
-Assuming you have a valid input model in the `/usr/openquake/models/classical_psha_simple` directory you may start a calculation by running a command like:
+## Running calculations
+Assuming you have a valid input model in the `/usr/openquake/YOURACCOUT/WORKINGDIR/` directory you may start a calculation by running a command like:
 
 <pre>
 cd /usr/openquake
-openquake --config_file=models/classical_psha_simple/config.gem
+openquake --config_file=YOURACCOUNT/WORKINGDIR/config.gem
 </pre>
 
 In case of errors and/or a hung-up calculation please take a look at the log file:
 
 <pre>
-less /tmp/celeryd.log
+less /var/log/celeryd.log
 </pre>
 
 Tip: look for errors at the end of the log file (e.g. by typing the letter `G` while viewing the log file using the `less` utility).
