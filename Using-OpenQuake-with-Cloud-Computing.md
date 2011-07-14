@@ -45,7 +45,13 @@ cd /usr/openquake
 openquake --config_file=YOURACCOUNT/WORKINGDIR/config.gem
 </pre>
 
-To view the results of a calculation, 
+To view the results of a calculation:
+<pre>
+cd /usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output
+ls
+</pre>
+
+or use a FTP client to interact with the results as mentioned above.
 
 In case of errors and/or a hung-up calculation please take a look at the log file:
 
