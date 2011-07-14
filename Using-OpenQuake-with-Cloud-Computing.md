@@ -3,10 +3,20 @@
 If users do not wish to natively install OpenQuake on their operating system we are offering another solution that uses cloud computing technology. The only prerequisite is a connection to the internet and a SSH client. To get started send us an email requesting an elastic computing account at info at openquake.org. Once we supply you with an account user name and password, please follow the instructions here.
 
 ## Getting started
-Download and intall the SSH client of your choice, for windows operating systems we suggest [Putty](http://download.cnet.com/PuTTY/3000-7240_4-10808581.html?tag=mncol;1){target_blank}
+Download and intall the SSH client of your choice, for windows operating systems we suggest [Putty](http://download.cnet.com/PuTTY/3000-7240_4-10808581.html?tag=mncol;1). For Mac OSX you can use the terminal.
 
 ## Using the engine with an elastic computing account
 
+Access your cloud account by typing the following text followed by your password:
+
+<pre>
+ssh YOURACOUNT@IPADDRESS
+</pre>
+Example:
+<pre>
+ssh wyss@173.75.183.121
+173.75.183.121's password:
+</pre>
 
 Please change to the `/usr/openquake` directory:
 
