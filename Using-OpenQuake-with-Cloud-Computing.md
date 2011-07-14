@@ -32,10 +32,12 @@ mkdir models
 cp -a &lt;some-path&gt;/smoketests/classical_psha_simple models
 </pre>
 
-To copy files in and out of the server you can use any FTP application such as [Filezilla](http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1).
+To copy files in and out of the cloud server you can use any FTP application such as [Filezilla](http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1).
 The connection configuration could look similar to this:
 ![FTP settings](http://openquake.org/wp-content/uploads/2011/07/FTP_sample.png)
 
+Once you are connected to cloud server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'
+you can also download completed results the same way by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output'
 
 Assuming you have a valid input model in the `/usr/openquake/models/classical_psha_simple` directory you may start a calculation by running a command like:
 
