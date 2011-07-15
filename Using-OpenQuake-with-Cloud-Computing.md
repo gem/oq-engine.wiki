@@ -53,7 +53,7 @@ The connection configuration could look similar to this:</p>
 This setting can be adjusted like this:
 ![Filezilla settings](http://openquake.org/wp-content/uploads/2011/07/Filezilla.png)
 
-## Running calculations
+### Running calculations
 
 **note:** to run a calculation you MUST be in the **/usr/openquake** directory
 <p>Assuming you have a valid input model in the `/usr/openquake/YOURACCOUT/WORKINGDIR/` directory you may start a calculation by running a command like:</p>
