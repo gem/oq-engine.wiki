@@ -16,7 +16,7 @@ ssh wyss@173.75.183.121
 173.75.183.121's password:
 </pre>
 
-Please change to your user account working directory:
+Please change to your user account directory:
 
 <pre>
 cd /usr/openquake/YOURACCOUNT/
