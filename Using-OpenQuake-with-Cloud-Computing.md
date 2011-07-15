@@ -38,7 +38,7 @@ The connection configuration could look similar to this:</p>
 <p>you can also download completed results the same way by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output'</p>
 
 ## Running calculations
-Assuming you have a valid input model in the `/usr/openquake/YOURACCOUT/WORKINGDIR/` directory you may start a calculation by running a command like:
+Assuming you have a valid input model in the `/usr/openquake/YOURACCOUT/WORKINGDIR/` directory you may start a calculation (**note:** to run a calculation you MUST be in the **/usr/openquake** directory) by running a command like:
 
 <pre>
 cd /usr/openquake
