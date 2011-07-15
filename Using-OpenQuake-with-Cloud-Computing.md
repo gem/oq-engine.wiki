@@ -34,7 +34,7 @@ cp -a &lt;some-path&gt;/smoketests/classical_psha_simple YOURWORKINGDIR
 The connection configuration could look similar to this:</p>
 ![FTP settings](http://openquake.org/wp-content/uploads/2011/07/FTP_settings.png)
 
-<p>Once you are connected to cloud server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'</p>
+<p>Once you are connected to the cloud server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'</p>
 <p>you can also download completed results the same way by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output'</p>
 
 ## Running calculations
