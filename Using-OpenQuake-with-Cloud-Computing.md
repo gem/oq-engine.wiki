@@ -40,7 +40,7 @@ The connection configuration could look similar to this:</p>
 ## Running calculations
 
 **note:** to run a calculation you MUST be in the **/usr/openquake** directory
-Assuming you have a valid input model in the `/usr/openquake/YOURACCOUT/WORKINGDIR/` directory you may start a calculation by running a command like:
+<p>Assuming you have a valid input model in the `/usr/openquake/YOURACCOUT/WORKINGDIR/` directory you may start a calculation by running a command like:</p>
 
 <pre>
 cd /usr/openquake
