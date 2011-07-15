@@ -36,6 +36,8 @@ The connection configuration could look similar to this:</p>
 
 <p>Once you are connected to the cloud server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'</p>
 <p>you can also download completed results the same way by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output'</p>
+This setting can be adjusted like this:
+![Filezilla settings](http://openquake.org/wp-content/uploads/2011/07/Filezilla.png)
 
 ## Running calculations
 
