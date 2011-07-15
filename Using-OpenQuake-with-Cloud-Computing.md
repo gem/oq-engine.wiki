@@ -15,6 +15,19 @@ Example:
 ssh wyss@173.75.183.121
 173.75.183.121's password:
 </pre>
+You can change your password with:
+<pre>
+passwd
+</pre>
+
+Output:
+<pre>
+Changing password for vivek
+(current) UNIX password:
+Enter new UNIX password:
+Retype new UNIX password:
+passwd: password updated successfully
+</pre>
 
 Please change to your user account directory:
 
