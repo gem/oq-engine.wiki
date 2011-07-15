@@ -29,6 +29,7 @@ Retype new UNIX password:
 passwd: password updated successfully
 </pre>
 
+## Workflow
 Please change to your user account directory:
 
 <pre>
