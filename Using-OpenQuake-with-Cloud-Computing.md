@@ -3,7 +3,7 @@
 If users do not wish to natively install OpenQuake on their operating system we are offering another solution that uses cloud computing technology. The only prerequisite is a connection to the internet and a SSH client. To get started send us an email requesting an OpenQuake Cloud Server account at info at openquake.org. Once we supply you with an account user name and password, please follow the instructions here.
 
 ## Getting started
-Download and intall the SSH client of your choice, for windows operating systems we suggest <a href="http://download.cnet.com/PuTTY/3000-7240_4-10808581.html?tag=mncol;1" target="_blank">Putty</a>. For Mac OSX you can use the terminal.
+Download and intall the SSH client of your choice, for windows operating systems we suggest <a href="http://download.cnet.com/PuTTY/3000-7240_4-10808581.html?tag=mncol;1" target="_blank">Putty</a>. Linux and Mac OSX users can use the terminal.
 
 Within a SSH client, access your cloud account by typing the following text followed by your password:
 
