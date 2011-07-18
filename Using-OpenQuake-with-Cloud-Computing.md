@@ -34,7 +34,7 @@ passwd: password updated successfully
 <p>Mac OSX users can mount their remote OpenQuake working directory into Finder using a small application called MacFusion. This will allow you to drag and drop files into the remote server without leaving the Finder. You can also edit files remotely without downloading, editing and uploading. </p>
 <p>To get started download and install <a href="http://macfusionapp.org/" target="_blank">MacFustion</a> and <a href="http://code.google.com/p/macfuse/downloads/detail?name=MacFUSE-2.0.3%2C2.dmg&can=2&q=" target="_blank">MacFuse</a>. You can find a comprehensive guide <a href="http://www.turingtarpit.com/2009/04/mounting-remote-filesystems-on-osx-leopard-using-sshfs-macfuse-and-macfusion/" target="_blank">here</a>. Here is an example of how your MacFusion connections would look like: </p><p><img src="http://openquake.org/wp-content/uploads/2011/07/MacFusion.png" style="float:right" alt="MacFusion image" /></p>
 
-<p>For Windows users you can access the server with any FTP client, we would recommend <a href="http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1" target="_blank">Filezilla</a> . The Filezilla connection configuration could look similar to this:</p>
+<p>For Windows users you can access the server with any FTP client, we would recommend <a href="http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1" target="_blank">Filezilla</a>, <a http://wiki.filezilla-project.org/Using" target="_blank">here</a> you can find a guide to using Filezilla. The Filezilla connection configuration could look similar to this:</p>
 ![FTP settings](http://openquake.org/wp-content/uploads/2011/07/FTP_settings.png)
 
 ## Workflow
