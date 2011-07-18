@@ -37,8 +37,13 @@ passwd: password updated successfully
 <p>For Windows users you can access the server with any FTP client, we would recommend <a href="http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1" target="_blank">Filezilla</a>, <a http://wiki.filezilla-project.org/Using" target="_blank">here</a> you can find a guide to using Filezilla. The Filezilla connection configuration could look similar to this:</p>
 ![FTP settings](http://openquake.org/wp-content/uploads/2011/07/FTP_settings.png)
 
+<p>Once you are connected to the cloud server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'</p>
+<p>you can also download completed results the same way by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output'</p>
+In Filezilla this setting can be adjusted like this:
+![Filezilla settings](http://openquake.org/wp-content/uploads/2011/07/Filezilla.png)
+
 ## Workflow
-Please change to your user account directory:
+Using the Terminal or Putty, change to your user account directory:
 
 <pre>
 cd /usr/openquake/YOURACCOUNT/
@@ -51,13 +56,6 @@ cd /usr/openquake/YOURACCOUNT/
 mkdir YOURWORKINGDIR
 cp -a &lt;some-path&gt;/smoketests/classical_psha_simple YOURWORKINGDIR
 </pre>
-
-
-
-<p>Once you are connected to the cloud server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'</p>
-<p>you can also download completed results the same way by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output'</p>
-This setting can be adjusted like this:
-![Filezilla settings](http://openquake.org/wp-content/uploads/2011/07/Filezilla.png)
 
 ### Running calculations
 
