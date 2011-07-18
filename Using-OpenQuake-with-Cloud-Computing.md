@@ -29,6 +29,9 @@ Retype new UNIX password:
 passwd: password updated successfully
 </pre>
 
+<p>Mac OSX users can mount their remote OpenQuake working directory into Finder using a small application called MacFusion. This will allow you to drag and drop files into the remote server without leaving the Finder. You can also edit files remotely without downloading, editing and uploading. </p>
+<p>To get started download and install <a href="http://macfusionapp.org/" target="_blank">MacFustion</a> and <a href="http://code.google.com/p/macfuse/downloads/detail?name=MacFUSE-2.0.3%2C2.dmg&can=2&q=" target="_blank">MacFuse</a>. You can find a comprehensive guide <a href="http://www.turingtarpit.com/2009/04/mounting-remote-filesystems-on-osx-leopard-using-sshfs-macfuse-and-macfusion/" target="_blank">here</a>.
+</p>
 ## Workflow
 Please change to your user account directory:
 
