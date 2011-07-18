@@ -29,8 +29,13 @@ Retype new UNIX password:
 passwd: password updated successfully
 </pre>
 
+##Accessing the server
+
 <p>Mac OSX users can mount their remote OpenQuake working directory into Finder using a small application called MacFusion. This will allow you to drag and drop files into the remote server without leaving the Finder. You can also edit files remotely without downloading, editing and uploading. </p>
 <p>To get started download and install <a href="http://macfusionapp.org/" target="_blank">MacFustion</a> and <a href="http://code.google.com/p/macfuse/downloads/detail?name=MacFUSE-2.0.3%2C2.dmg&can=2&q=" target="_blank">MacFuse</a>. You can find a comprehensive guide <a href="http://www.turingtarpit.com/2009/04/mounting-remote-filesystems-on-osx-leopard-using-sshfs-macfuse-and-macfusion/" target="_blank">here</a>. Here is an example of how your MacFusion connections would look like: </p><p><img src="http://openquake.org/wp-content/uploads/2011/07/MacFusion.png" style="float:right" alt="MacFusion image" /></p>
+
+<p>For Windows users you can access the server with any FTP client, we would recommend <a href="http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1" target="_blank">Filezilla</a> . The Filezilla connection configuration could look similar to this:</p>
+![FTP settings](http://openquake.org/wp-content/uploads/2011/07/FTP_settings.png)
 
 ## Workflow
 Please change to your user account directory:
@@ -47,9 +52,7 @@ mkdir YOURWORKINGDIR
 cp -a &lt;some-path&gt;/smoketests/classical_psha_simple YOURWORKINGDIR
 </pre>
 
-<p>To copy files in and out of the cloud server you can use any FTP application, we would recommend MacFusion for Mac OSX users and <a href="http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1" target="_blank">Filezilla</a> for Windows users.
-The connection configuration could look similar to this:</p>
-![FTP settings](http://openquake.org/wp-content/uploads/2011/07/FTP_settings.png)
+
 
 <p>Once you are connected to the cloud server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'</p>
 <p>you can also download completed results the same way by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output'</p>
