@@ -1,11 +1,6 @@
 OpenQuake’s roadmap consists of blueprints that describe potential features to be developed. The blueprints are divided into Hazard, Risk and Socio-Economic Impact (SEI) and into the different versions that are envisaged to be released over the coming years.
 
-Blueprints are created by the science team, in collaboration with a group of developers who help guide the development process. The community can submit proposals for blueprints for specific features. Note: currently the blueprints listed below include RiskLib and NRML features which will be separated into individual projects in the beginning of 2011.
-
-OpenQuake has a time-based release schedule:
-
-* Every three months there will be a release, odd numbered releases are unstable, and even numbered releases are stable
-* Following each stable release a Design Summit will be held, where possible features for the next development cycle are discussed
+Blueprints are created by the science team, in collaboration with a group of developers who help guide the development process. Note: currently the blueprints listed below include RiskLib and NRML features which will be separated into individual projects in the beginning of 2011.
 
 ###Adding to the Blueprints
 
@@ -42,24 +37,32 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 
 ##[[Risk]]
 ###Release 0.1
-* [[OpenQuake-0.1-Risk-Input]]
-* [[OpenQuake-0.1-Risk-Output]]
-* [[OpenQuake-0.1-Risk-Probabilistic_Event_Based_Risk_Assessment]]
+* [[OpenQuake-0.1-Risk-Input v0.1]]
+* [[OpenQuake-0.1-Risk-Output v0.1]]
+* [[OpenQuake-0.1-Risk-Probabilistic_Event_Based_Risk_Calculator]]
 
 ###Release 0.3
-* [[OpenQuake 0.3 Risk Classical_PSHA_Based_Risk_Assessment]]
+* [[OpenQuake-0.3-Risk-Classical_PSHA_Based_Risk_Calculator]]
 
 ###Release 0.4
-* [[OpenQuake-0.4-Risk-Deterministic_Event_Based_Risk_Assessment]]
-* [[OpenQuake-0.4_Risk-Continuous_Vulnerability_Function]]
+* [[OpenQuake-0.4-Risk-Deterministic_Event_Based_Risk_Calculator]]
 
 ###Release 0.5
-* [[OpenQuake 0.5 Risk Fragility_Consequence_Function_Based_Risk_Assessment]]
-* [[OpenQuake-0.5-Risk-Non_Linear_Static_Methods]]
-* [[OpenQuake-0.5-Risk-Wesson_et_al_Calculator]]
+* [[OpenQuake-0.5-Risk-Benefit-Cost_Ratio_Calculator]]
+* [[OpenQuake-0.5-Risk-MTK:Input_File_Support_v0.1]]
+* [[OpenQuake-0.5-Risk-MTK:Fragility_and_Consequence_Function-based_Vulnerability]]
+
+###Release 0.6
+* [[OpenQuake-0.6-Risk-Deterministic_Event-based_Damage_Assessment_Calculator]]
 
 ###Release 0.7
-* [[OpenQuake-0.7-Disaggregation of the losses]]
+* [[OpenQuake-0.7-Risk-Non_Linear_Static_Methods]]
+* [[OpenQuake-0.7-Classical_PSHA-based_Damage_Assessment_Calculator]]
+* [[OpenQuake-0.7-Disaggregation_of_the_Losses]]
+
+###Release 0.8
+* [[OpenQuake-0.8-Risk-Continuous_Vulnerability_Function]]
+* [[OpenQuake-0.8-Risk-Wesson_et_al_Calculator]]
 
 ###Release 1.x
 * [[OpenQuake-1.x-Risk-Lifelines]]

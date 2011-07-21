@@ -1,0 +1,59 @@
+
+## Using the engine with an elastic computing account
+
+If users are not able to natively install OpenQuake on their operating system we are offering another solution that uses elastic computing technology. The only prerequisite is a connection to the internet. To get started send us an email requesting an elastic computing account at info at openquake.org. Once we supply you with an account user name and password, please follow the instructions here.
+
+ 
+
+Please change to the `/usr/openquake` directory:
+
+<pre>
+cd /usr/openquake
+</pre>
+
+and add your input models there. Feel free to add sub-directories with meaningful names e.g.:
+
+<pre>
+cd /usr/openquake
+mkdir models
+cp -a &lt;some-path&gt;/smoketests/classical_psha_simple models
+</pre>
+
+The command that follows should be run (once) after every Ubuntu system restart:
+
+<pre>
+cd /usr/openquake && nohup celeryd --purge > /tmp/celeryd.log 2>&1 3>&1 &
+</pre>
+
+Assuming you have a valid input model in the `/usr/openquake/models/classical_psha_simple` directory you may start a calculation by running a command like:
+
+<pre>
+cd /usr/openquake
+openquake --config_file=models/classical_psha_simple/config.gem
+</pre>
+
+In case of errors and/or a hung-up calculation please take a look at the log file:
+
+<pre>
+less /tmp/celeryd.log
+</pre>
+
+Tip: look for errors at the end of the log file (e.g. by typing the letter `G` while viewing the log file using the `less` utility).
+
+## Getting help
+
+Help is available either through our [mailing list](http://groups.google.com/group/openquake-dev) or on `irc.freenode.net` (freenode network) in the `#openquake` channel.
+
+When asking for help please let us know what version of OpenQuake you are running. The version information can be obtained as follows:
+
+<pre>
+openquake --version
+</pre>
+
+The output should be similar to
+
+<pre>
+OpenQuake version 0.3.9, released 2011-06-06T10:54:54
+</pre>
+
+In case you ask for help on the mailing list please attach the (zipped) `/tmp/celeryd.log` file to the email.

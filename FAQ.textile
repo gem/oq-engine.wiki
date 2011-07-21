@@ -200,5 +200,10 @@ Solution:
 
 Try uninstalling redis-server and reinstall a known-working version, such as 2.0.4.
 
+bq. *error: no module named mock*
+
+Solution:
+
+sudo apt-get install python-mock
 
 Back to "Wiki Home":https://github.com/gem/openquake/wiki

@@ -1,0 +1,1 @@
+Considering all the possible events that might occur and focusing in a single building typology, this calculator is capable of computing the probability of exceedance a number of damage state.

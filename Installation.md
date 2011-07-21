@@ -1,3 +1,9 @@
-We are currently supporting [Ubuntu 11.04](https://github.com/gem/openquake/wiki/Ubuntu-11.04) which is the easiest way to install and utilise OpenQuake.
+[[http://openquake.org/wp-content/uploads/2011/07/Linux-icon.png]] [Ubuntu 11.04](https://github.com/gem/openquake/wiki/Ubuntu-11.04)
 
-There are some other installation options within the [Legacy-Installations](https://github.com/gem/openquake/wiki/Legacy-Installation) page that are not actively supported though.
+[[http://openquake.org/wp-content/uploads/2011/07/Misc-Mac-Logo-icon.png]] [Mac OSX](https://github.com/gem/openquake/wiki/Mac-OS-X)
+
+[[http://openquake.org/wp-content/uploads/2011/07/windows.png]] [Windows](https://github.com/gem/openquake/wiki/Windows-OS)
+
+### Note:
+The current release is a development release of OpenQuake and does not include a user interface. This means that to operate the OpenQuake engine one needs to access it through a terminal command interface.
+

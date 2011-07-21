@@ -4,13 +4,12 @@ OpenQuake software provides calculation and assessment of seismic hazard, risk a
 
 * **[Blueprints](https://github.com/gem/openquake/wiki/BluePrints)**
     * [Overview](https://github.com/gem/openquake/wiki/BluePrints)
-    * [System Architecture](https://github.com/gem/openquake/wiki/System-Architecture)
+    * [GEM IT System Architecture](https://github.com/gem/openquake/wiki/GEM-IT-System-Architecture)
     * [GEM IT Infrastructure](https://github.com/gem/openquake/wiki/GEM-IT-Infrastructure)
     * [GEM-Database-Design-Principles-and-Rules](https://github.com/gem/openquake/wiki/GEM-Database-Design-Principles-and-Rules)
     * [Blueprints](https://github.com/gem/openquake/wiki/BluePrints)
 
 * **[Documentation](https://github.com/gem/openquake/wiki/Documentation)**
-    * [System Architecture](https://github.com/gem/openquake/wiki/System-Architecture)
     * [Source Code](https://github.com/gem/openquake/wiki/Source-Code)
         * [Committing code](https://github.com/gem/openquake/wiki/Source-Code)
     * [Code Guidelines](https://github.com/gem/openquake/wiki/Code-Guidelines)
@@ -19,13 +18,12 @@ OpenQuake software provides calculation and assessment of seismic hazard, risk a
         * [Code Test Coverage](https://github.com/gem/openquake/wiki/Code-Guidelines)
     * [Installation](https://github.com/gem/openquake/wiki/Installation)
         * [Ubuntu 11.04](https://github.com/gem/openquake/wiki/Ubuntu-11.04)
-        * [Ubuntu 10.10 32bit (not supported)](https://github.com/gem/openquake/wiki/Ubuntu-10.10-32bit)
         * [Legacy-Installations (not supported)](https://github.com/gem/openquake/wiki/Legacy-Installation)
     * [Running OpenQuake](https://github.com/gem/openquake/wiki/Running-OpenQuake)
     * [FAQ](https://github.com/gem/openquake/wiki/FAQ)
 
 * **<a href="http://openquake.globalquakemodel.org:8000/docs/" target="blank">Current code documentation</a>**
-* **<a href="http://openquake.globalquakemodel.org" target="blank" target="_blank">Continuous integration environment</a>**
+* **<a href="http://wiki.hudson-ci.org/display/HUDSON/Meet+Hudson" target="blank" target="_blank">Continuous integration environment</a>**
 * **<a href="http://gemreview.appspot.com/" target="blank" target="_blank">Code review tool</a>**
 
 To get involved in OpenQuake, please join us on IRC (irc.freenode.net) in the #openquake channel by using an IRC client or via web at [[http://webchat.freenode.net]]. We also make use of our mailing list [[http://groups.google.com/group/openquake-dev]].
