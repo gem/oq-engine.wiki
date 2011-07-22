@@ -83,6 +83,10 @@ less /var/log/celeryd.log
 
 Tip: look for errors at the end of the log file (e.g. by typing the letter `G` while viewing the log file using the `less` utility).
 
+## FAQ
+error:<pre>redis.exceptions.ConnectionError: Error 111 connecting localhost:6379. Connection refused.
+</pre>
+This indicated that the redis key value store (a dependency of the OpenQuake system architecture) is not running. Please contact the OATS system administrator to reset by sending an email to the OATS malling list.
 ## Getting help
 
 Help is available either through our [mailing list](http://groups.google.com/group/openquake-dev) or on `irc.freenode.net` (freenode network) in the `#openquake` channel.
