@@ -27,7 +27,6 @@ Then add the required configuration settings to the user profile:
 <pre>
 echo "export JAVA_HOME=/usr/lib/jvm/java-6-openjdk/jre" >> $HOME/.bashrc
 echo "export OQ_JVM_MAXMEM=2048" >> $HOME/.bashrc
-echo "export OQ_ENGINE_DB_NAME=openquake" >> $HOME/.bashrc
 source $HOME/.bashrc
 </pre>
 
