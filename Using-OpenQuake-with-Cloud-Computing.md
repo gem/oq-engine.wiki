@@ -3,8 +3,10 @@
 If users do not wish to natively install OpenQuake on their operating system we are offering another solution that uses cloud computing technology. The only prerequisite is a connection to the internet and a SSH client. To get started send us an email requesting an OpenQuake Alpha Testing Services account at info at openquake.org. Once we supply you with an account user name and password, please follow the instructions here.
 
 ## Getting started
-Download and intall the SSH client of your choice, for windows operating systems we suggest <a href="http://download.cnet.com/PuTTY/3000-7240_4-10808581.html?tag=mncol;1" target="_blank">Putty</a>. Linux and Mac OSX users can use the terminal.
-
+<p>Download and intall the SSH client of your choice, for windows operating systems we suggest <a href="http://download.cnet.com/PuTTY/3000-7240_4-10808581.html?tag=mncol;1" target="_blank">Putty</a>. Linux and Mac OSX users can use the terminal.</p>
+<p>The putty setting should look something like this:</p>
+![putty settings](http://openquake.org/wp-content/uploads/2011/07/putty-settings.png)
+<p><b>NOTE</b> when you enter your <b>password</b> in Putty you must type it out, copy and pasted password will not be accepted </p>
 Within a SSH client, access your cloud account by typing the following text followed by your password:
 
 <pre>
@@ -83,6 +85,10 @@ less /var/log/celeryd.log
 
 Tip: look for errors at the end of the log file (e.g. by typing the letter `G` while viewing the log file using the `less` utility).
 
+## FAQ
+error:<pre>redis.exceptions.ConnectionError: Error 111 connecting localhost:6379. Connection refused.
+</pre>
+This indicated that the redis key value store (a dependency of the OpenQuake system architecture) is not running. Please contact the OATS system administrator to reset by sending an email to the OATS malling list.
 ## Getting help
 
 Help is available either through our [mailing list](http://groups.google.com/group/openquake-dev) or on `irc.freenode.net` (freenode network) in the `#openquake` channel.
