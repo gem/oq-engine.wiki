@@ -66,7 +66,7 @@ cp -a &lt;some-path&gt;/smoketests/classical_psha_simple YOURWORKINGDIR
 
 <pre>
 cd /usr/openquake
-openquake --config_file=YOURACCOUNT/WORKINGDIR/config.gem
+openquake --config_file=YOURACCOUNT-smoketests/WORKINGDIR/config.gem --debug=debug --output_type=xml
 </pre>
 
 To view the results of a calculation:
