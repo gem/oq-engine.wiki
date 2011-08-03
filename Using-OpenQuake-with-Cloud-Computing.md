@@ -66,7 +66,7 @@ cp -a &lt;some-path&gt;/smoketests/classical_psha_simple YOURWORKINGDIR
 
 <pre>
 cd /usr/openquake
-openquake --config_file=YOURACCOUNT/WORKINGDIR/config.gem
+openquake --config_file=YOURACCOUNT-smoketests/WORKINGDIR/config.gem --debug=debug --output_type=xml
 </pre>
 
 To view the results of a calculation:
@@ -88,7 +88,7 @@ Tip: look for errors at the end of the log file (e.g. by typing the letter `G` w
 ## FAQ
 error:<pre>redis.exceptions.ConnectionError: Error 111 connecting localhost:6379. Connection refused.
 </pre>
-This indicated that the redis key value store (a dependency of the OpenQuake system architecture) is not running. Please contact the OATS system administrator to reset by sending an email to the OATS malling list.
+This indicated that the redis key value store (a dependency of the OpenQuake system architecture) is not running. Please contact the OATS system administrator via the OATS malling list.
 ## Getting help
 
 Help is available either through our [mailing list](http://groups.google.com/group/openquake-dev) or on `irc.freenode.net` (freenode network) in the `#openquake` channel.
