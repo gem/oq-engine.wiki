@@ -1,13 +1,13 @@
 ## Overview
 <p>
-If users do not wish to natively install OpenQuake on their operating system we are offering another solution that uses cloud computing technology to members of the OpenQuake community. The only prerequisite is a connection to the internet and a SSH client. To get started please apply for an account at <a href="http://openquake.org/download/alpha-testing-services/" target="blank">here</a>. Once we supply you with an account user name and password, please follow the instructions here.</p>
+If users do not wish to natively install OpenQuake on their operating system GEM-MF (Global Earthquake Model - Modle Facility) is offering another solution we are calling OATS (OpenQuake Alpha Testing Service). OATS is intended to provide members of the OpenQuake community a cloud based solution to easily access OpenQauke. The only prerequisite is a connection to the internet and a SSH client. To get started please apply for an account at <a href="http://openquake.org/download/alpha-testing-services/" target="blank">here</a>. Once we supply you with an account user name and password, please follow the instructions here.</p>
 
 ## Getting started
 <p>Download and intall the SSH client of your choice, for windows operating systems we suggest <a href="http://download.cnet.com/PuTTY/3000-7240_4-10808581.html?tag=mncol;1" target="_blank">Putty</a>. Linux and Mac OSX users can use the terminal which is included in all versions of Mac OSX and Linux distributions.</p>
 <p>The putty setting should look something like this (windows users only):</p>
 ![putty settings](http://openquake.org/wp-content/uploads/2011/07/putty-settings.png)
 <p><b>NOTE</b> when you enter your <b>password</b> in Putty you must type it out, copy and pasted password will not be accepted </p>
-Within your SSH client, access your cloud account by typing the following text followed by your password:
+Within your SSH client, access your OATS account by typing the following text followed by your password:
 
 <pre>
 ssh YOURACOUNT@IPADDRESS
@@ -39,7 +39,7 @@ passwd: password updated successfully
 <p>For Windows users you can access the server with any FTP client, we would recommend <a href="http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1" target="_blank">Filezilla</a>, <a http://wiki.filezilla-project.org/Using" target="_blank">here</a> you can find a guide to using Filezilla. The Filezilla connection configuration could look similar to this:</p>
 ![FTP settings](http://openquake.org/wp-content/uploads/2011/07/FTP_settings.png)
 
-<p>Once you are connected to the cloud server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'</p>
+<p>Once you are connected to the OATS server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'</p>
 <p>you can also download completed results the same way by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output'</p>
 In Filezilla this setting can be adjusted like this:
 ![Filezilla settings](http://openquake.org/wp-content/uploads/2011/07/Filezilla.png)
