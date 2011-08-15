@@ -7,7 +7,7 @@ If users do not wish to natively install OpenQuake on their operating system we 
 <p>The putty setting should look something like this (windows users only):</p>
 ![putty settings](http://openquake.org/wp-content/uploads/2011/07/putty-settings.png)
 <p><b>NOTE</b> when you enter your <b>password</b> in Putty you must type it out, copy and pasted password will not be accepted </p>
-Within a SSH client, access your cloud account by typing the following text followed by your password:
+Within your SSH client, access your cloud account by typing the following text followed by your password:
 
 <pre>
 ssh YOURACOUNT@IPADDRESS
