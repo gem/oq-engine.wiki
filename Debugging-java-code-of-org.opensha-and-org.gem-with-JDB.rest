@@ -1,3 +1,6 @@
+Debugging java code of org.opensha and org.gem with JDB
+=======================================================
+
 JDB is the Java Debugger with command-line interface similar to gdb and pdb. It can launch jvm by itself or connect to working one by tcp. In the case of debugging openquake the latter is only possible as the jvm is launched by python code.
 
 Setting up
