@@ -67,7 +67,7 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 * [[OpenQuake-1.x-Risk-Lifelines]]
 * [[OpenQuake-1.x-Risk-Critical_Infrastructure]]
 
-##[[Decision-Making Tools]]
+##Decision-Making Tools
 
 ###Release 0.5
 * [[OpenQuake-0.5-Decision_Making_Tools-Benefit-Cost_Ratio_Calculator]]
