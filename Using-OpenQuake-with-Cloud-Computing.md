@@ -39,10 +39,13 @@ passwd: password updated successfully
 <p>For Windows users you can access the server with any FTP client, we would recommend <a href="http://download.cnet.com/FileZilla/3000-2160_4-10308966.html?tag=mncol;1" target="_blank">Filezilla</a>, <a http://wiki.filezilla-project.org/Using" target="_blank">here</a> you can find a guide to using Filezilla. The Filezilla connection configuration could look similar to this:</p>
 ![FTP settings](http://openquake.org/wp-content/uploads/2011/07/FTP_settings.png)
 
-<p>Once you are connected to the OATS server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGTDIR/'</p>
+<p>Once you are connected to the OATS server you can upload input fils by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/'</p>
 <p>you can also download completed results the same way by navigating to the remote site such as: '/usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output'</p>
 In Filezilla this setting can be adjusted like this:
 ![Filezilla settings](http://openquake.org/wp-content/uploads/2011/07/Filezilla.png)
+<p>
+Once you have navigated to your source model directory, in Filezilla you can bookmark this location by selecting the bookmark tab and clicking on 'Add Bookmark...'</p>
+![bookmark settings](http://openquake.org/wp-content/uploads/2011/08/Screen-Shot-2011-08-31-at-10.22.42-AM.png)
 
 ## Workflow
 Using the Terminal or Putty, change to your user account directory:
