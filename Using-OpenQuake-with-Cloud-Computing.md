@@ -54,7 +54,7 @@ Using the Terminal or Putty, change to your user account directory:
 cd /usr/openquake/YOURACCOUNT/
 </pre>
 
-and add your input models there. Feel free to add sub-directories with meaningful names e.g.:
+and add your input models with Filezilla by adding sub-directories with meaningful names, or add your input models directly within your terminal e.g.:
 
 <pre>
 cd /usr/openquake/YOURACCOUNT/
