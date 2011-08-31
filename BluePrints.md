@@ -48,7 +48,6 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 * [[OpenQuake-0.4-Risk-Deterministic_Event_Based_Risk_Calculator]]
 
 ###Release 0.5
-* [[OpenQuake-0.5-Risk-Benefit-Cost_Ratio_Calculator]]
 * [[OpenQuake-0.5-Risk-MTK:Input_File_Support_v0.1]]
 * [[OpenQuake-0.5-Risk-MTK:Fragility_and_Consequence_Function-based_Vulnerability]]
 
