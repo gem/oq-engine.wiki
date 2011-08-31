@@ -1,6 +1,6 @@
 ## Welcome to the OpenQuake wiki!
 
-OpenQuake software provides calculation and assessment of seismic hazard, risk and socio-economic impact of earthquakes via the data, methods and standards that are being developed by **<a href="http://www.globalquakemodel.org" target="_blank">GEM</a>** (Global Earthquake Model) and its collaborators on global and regional scale. Within this wiki you can find:
+OpenQuake software provides calculation and assessment of seismic hazard, risk and decision-making tools via the data, methods and standards that are being developed by **<a href="http://www.globalquakemodel.org" target="_blank">GEM</a>** (Global Earthquake Model) and its collaborators on global and regional scale. Within this wiki you can find:
 
 * **[Blueprints](https://github.com/gem/openquake/wiki/BluePrints)**
     * [Overview](https://github.com/gem/openquake/wiki/BluePrints)
