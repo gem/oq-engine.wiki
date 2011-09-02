@@ -59,7 +59,7 @@ and add your input models with Filezilla by adding sub-directories with meaningf
 <pre>
 cd /usr/openquake/YOURACCOUNT/
 mkdir YOURWORKINGDIR
-cp -a &lt;some-path&gt;/smoketests/classical_psha_simple YOURWORKINGDIR
+cp -a &lt;some-path&gt;/demos_1_9_11/classical_psha_simple YOURWORKINGDIR
 </pre>
 
 ### Running calculations
@@ -69,7 +69,7 @@ cp -a &lt;some-path&gt;/smoketests/classical_psha_simple YOURWORKINGDIR
 
 <pre>
 cd /usr/openquake
-openquake --config_file=YOURACCOUNT-smoketests/WORKINGDIR/config.gem --debug=debug --output_type=xml
+openquake --config_file=YOURACCOUNT/WORKINGDIR/config.gem --debug=debug --output_type=xml
 </pre>
 
 You can view and download the calculation results in Filezilla by navigating to /usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output, or view them directly in the terminal:
