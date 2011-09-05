@@ -75,7 +75,7 @@ openquake --config_file=YOURACCOUNT/WORKINGDIR/config.gem --debug=debug --output
 
 You can view and download the calculation results in Filezilla by navigating to /usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output, or view them directly in the terminal:
 <pre>
-cd /usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output
+cd /usr/openquake/YOURACCOUNT/WORKINGDIR/computed_output
 ls
 </pre>
 
