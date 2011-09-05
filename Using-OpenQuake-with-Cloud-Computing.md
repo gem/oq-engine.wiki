@@ -48,6 +48,7 @@ Once you have navigated to your source model directory, in Filezilla you can boo
 ![bookmark settings](http://openquake.org/wp-content/uploads/2011/08/Screen-Shot-2011-08-31-at-10.22.42-AM.png)
 
 ## Workflow
+### Adding source models to your directory
 Using the Terminal or Putty, change to your user account directory:
 
 <pre>
