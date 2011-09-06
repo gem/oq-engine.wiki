@@ -98,9 +98,34 @@ completely independent of everything else. Sending part should be pluggable
 to python logging and implemented as handler (as it mostly is now). The
 receiving part ("log messages consumer") in turn should recreate log records
 and *log* them as if they were issued on a local machine in current process
-and never went through amqp. We need to make sure that each log record
-transmitted by amqp handler contains process id, hostname and original log
-record timestamp.
+and never went through amqp.
+
+For delivering log messages the name of the logger should be used as a routing
+key instead of severity. Therefore it will be possible to attach "consumer"
+to any logger of interest, or to all of them. Severity will be available
+as a log record metadata.
+
+
+### Log record data
+
+All logger names used in openquake should start with common prefix, like "oq.".
+Names of loggers related in any way to jobs should start with "oq.job.X," where
+"X" is job id value (integer or "None" if job id is not yet known or available)
+and also contain value of job id in log record data.
+
+Each log record transmitted by amqp handler should contains process id,
+hostname and original log record timestamp.
+
+We need to revise our usage of logging levels: which log records do we call
+"warning", where is the difference between "critical" and "error" and between
+"debug" and "info", etc.
+
+
+### Supervision
+
+For supervision purposes loggers with names like "oq.job.X.failed" and
+"oq.job.X.succeeded" should be introduced. Special handlers can be run
+by supervisors in order to catch such log messages and perform cleanup.
 
 
 ### Configuration
@@ -118,17 +143,3 @@ We need to make celery master process logging configurable besides using
 --logfile and --loglevel command line parameters. For example, we may place
 a logging initialization code (which would load configuration from file)
 to the celeryconfig.py.
-
-
-### Random notes
-
-* Every log record regarding a job should have job id attached.
-* We need to revise our usage of logging levels: which log records do we call
-  "warning", where is the difference between "critical" and "error" and between
-  "debug" and "info", etc.
-* We may go further and abstract away amqp even from job supervision routines.
-  Loggers named like "job.failed" and "job.succeeded" can be used to announce
-  job status change and simple handler can receive such messages and perform
-  needed actions. Such handler might than be attached in either local process
-  (in case of running CLI) or be behind amqp transport layer (in distributed
-  environment).
