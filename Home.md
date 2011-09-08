@@ -2,13 +2,6 @@
 
 OpenQuake software provides calculation and assessment of seismic hazard, risk and decision-making tools via the data, methods and standards that are being developed by **<a href="http://www.globalquakemodel.org" target="_blank">GEM</a>** (Global Earthquake Model) and its collaborators on global and regional scale. Within this wiki you can find:
 
-* **[Blueprints](https://github.com/gem/openquake/wiki/BluePrints)**
-    * [Overview](https://github.com/gem/openquake/wiki/BluePrints)
-    * [GEM IT System Architecture](https://github.com/gem/openquake/wiki/GEM-IT-System-Architecture)
-    * [GEM IT Infrastructure](https://github.com/gem/openquake/wiki/GEM-IT-Infrastructure)
-    * [GEM-Database-Design-Principles-and-Rules](https://github.com/gem/openquake/wiki/GEM-Database-Design-Principles-and-Rules)
-    * [Blueprints](https://github.com/gem/openquake/wiki/BluePrints)
-
 * **[Documentation](https://github.com/gem/openquake/wiki/Documentation)**
     * [Source Code](https://github.com/gem/openquake/wiki/Source-Code)
         * [Committing code](https://github.com/gem/openquake/wiki/Source-Code)
