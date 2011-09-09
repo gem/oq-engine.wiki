@@ -63,19 +63,39 @@ mkdir YOURWORKINGDIR
 cp -a &lt;some-path&gt;/demos_1_9_11/classical_psha_simple YOURWORKINGDIR
 </pre>
 
+### View available demo calculations
+<p>To view the demo calculations that are provided with an OATS account:</p>
+<pre>
+cd /usr/openquake/YOURACCOUT/demos_1_9_11/
+</pre>
+then
+<pre>
+ls
+</pre>
+The output should look like this:
+<pre>
+area_source_demo_hazard    deterministic_event_based_risk
+classical_psha_based       probabilistic_event_based
+classical_psha_based_risk  probabilistic_event_based_risk
+complex_fault_demo_hazard  simple_fault_demo_harzard
+deterministic_event_based
+</pre>
 ### Running calculations
-
 **note:** to run a calculation you MUST be in the **/usr/openquake** directory
+
 <p>Assuming you have a valid input model in the `/usr/openquake/YOURACCOUT/WORKINGDIR/` directory you may start a calculation by running a command like:</p>
 
 <pre>
 cd /usr/openquake
-openquake --config_file=YOURACCOUNT/WORKINGDIR/config.gem --debug=debug --output_type=xml
+openquake --config_file=YOURACCOUNT/demos_1_9_11/classical_psha_based/config.gem --debug=debug --output_type=xml
 </pre>
 
 You can view and download the calculation results in Filezilla by navigating to /usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output, or view them directly in the terminal:
 <pre>
-cd /usr/openquake/YOURACCOUNT/WORKINGDIR/computed_output
+cd /usr/openquake/YOURACCOUNT/demos_1_9_11/classical_psha_based/computed_output
+</pre>
+then
+<pre>
 ls
 </pre>
 
