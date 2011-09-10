@@ -87,7 +87,7 @@ deterministic_event_based
 
 <pre>
 cd /usr/openquake
-openquake --config_file=YOURACCOUNT/demos_1_9_11/classical_psha_based/config.gem --output_type=xml
+openquake --config_file=YOURACCOUNT/demos_1_9_11/classical_psha_based/config.gem --noinclude_defaults --output_type=xml
 </pre>
 
 You can view and download the calculation results in Filezilla by navigating to /usr/openquake/YOURACCOUNT/YOURWORKINGDIR/computed_output, or view them directly in the terminal:
