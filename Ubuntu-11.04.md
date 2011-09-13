@@ -56,7 +56,7 @@ Assuming you have a valid input model in the `/usr/openquake/models/classical_ps
 
 <pre>
 cd /usr/openquake
-openquake --config_file=models/classical_psha_simple/config.gem --output_type=xml
+openquake --config_file=models/classical_psha_simple/config.gem --noinclude_defaults --output_type=xml
 </pre>
 
 In case of errors and/or a hung-up calculation please take a look at the log file:
