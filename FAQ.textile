@@ -9,10 +9,12 @@ ant build-openquake-jar</pre>
 
 And run the tests suite (or the smoke test) again.
 
+<hr />
 bq. *RuntimeError: Unable to start JVM at src/native/common/jp_env.cpp:54*
 
 This is probably because the max_mem parameter is set too high in openquake/java.py. Try to decrease it and run the tests suite (or the smoke test) again.
 
+<hr />
 bq. *TypeError: unsupported operand type(s) for +: ‘NoneType’ and ‘str’*
 
 A more detailed stack trace:
@@ -29,6 +31,7 @@ TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'
 
 This is because the JAVA_HOME environment variable is empty. Try to export it again before launching celeryd and rerun the tests suite.
 
+<hr />
 bq. *RuntimeError: Unable to load DLL [/usr/java/jre1.5.0_05/lib/i386/client/libjvm.so]*
 
 A more detailed stack trace:
@@ -43,6 +46,7 @@ No such file or directory at src/native/common/include/jp_platform_linux.h:45
 
 This is because the JAVA_HOME environment variable is set up, but it is pointing to the wrong directory. Try to export it again and rerun the tests suite.
 
+<hr />
 bq. *ConnectionError: Error 111 connecting localhost:6379. Connection refused.*
 
 A more detailed stack trace:
@@ -59,6 +63,7 @@ redis.exceptions.ConnectionError: Error 111 connecting localhost:6379. Connectio
 
 This is because Redis server is not running. Please look at the "running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake page to learn how to start Redis.
 
+<hr />
 bq. *error: [Errno 111] Connection refused*
 
 A more detailed stack trace:
@@ -82,6 +87,7 @@ error: [Errno 111] Connection refused
 
 This is because RabbitMQ server is not running. Please look at the running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake page to learn how to start RabbitMQ.
 
+<hr />
 bq. *IOError: Socket closed*
 
 A more detailed stack trace:
@@ -104,6 +110,7 @@ IOError: Socket closed
 
 This is because RabbitMQ server is not properly configured. Please look at the "Installation":https://github.com/gem/openquake/wiki/Installation page to learn how to properly configure RabbitMQ.
 
+<hr />
 bq. *celery.exceptions.ImproperlyConfigured: Celery needs to be configured to run celeryd.*
 
 A more detailed stack trace: 
@@ -149,6 +156,7 @@ import gflags_validators ImportError: No module named gflags_validators
 
 Make sure you have the proper version of python-gflags installed. Check out the "Installation":https://github.com/gem/openquake/wiki/Installation page for more information.
 
+<hr />
 bq. *Exception on [GET] => ERR unknown command 'some value' (error with JRedis)*
 
 A Java error like this might appear in response to a Redis 'get' command. You can use the following test code to confirm the error:
@@ -200,10 +208,44 @@ Solution:
 
 Try uninstalling redis-server and reinstall a known-working version, such as 2.0.4.
 
+<hr />
 bq. *error: no module named mock*
 
 Solution:
 
 sudo apt-get install python-mock
+
+<hr />
+When the eclipse IDE is intalled it will also install the "libslf4j-java" package which may cause the following error:
+
+<pre>
+openquake --config_file=/home/oq/openquake/smoketests/area_source_demo_hazard/config.gem --output_type=xml --noinclude_defaults
+Traceback (most recent call last):
+  File "/usr/bin/openquake", line 123, in <module>
+    job.run_job(FLAGS.config_file, FLAGS.output_type)
+  File "/usr/lib/pymodules/python2.7/openquake/job/__init__.py", line 127, in run_job
+    a_job = Job.from_file(job_file, output_type)
+  File "/usr/lib/pymodules/python2.7/openquake/job/__init__.py", line 374, in from_file
+    job = Job(params, job_id, sections=sections, base_path=base_path)
+  File "/usr/lib/pymodules/python2.7/openquake/job/__init__.py", line 411, in __init__
+    setup_job_logging(self.job_id)
+  File "/usr/lib/pymodules/python2.7/openquake/job/__init__.py", line 276, in setup_job_logging
+    mdc = java.jclass('MDC')
+  File "/usr/lib/pymodules/python2.7/openquake/java.py", line 91, in jclass
+    jvm()
+  File "/usr/lib/pymodules/python2.7/openquake/java.py", line 248, in jvm
+    init_logs(level=FLAGS.debug, log_type=config.get("logging", "backend"))
+  File "/usr/lib/pymodules/python2.7/openquake/java.py", line 230, in init_logs
+    log4j_properties)
+jpype._jexception.IncompatibleClassChangeErrorPyRaisable: java.lang.NoSuchMethodError: org.apache.log4j.LogManager.getLoggerRepository()Lorg/apache/log4j/spi/LoggerRepository;
+</pre>
+
+From  <a href=http://groups.google.com/group/hector-users/browse_thread/thread/f1df809d95aa36e1">http://groups.google.com/group/hector-users/browse_thread/thread/f1df809d95aa36e1</a>:
+
+"As it turned out, the cause for this NoSuchMethodError is an incompatibility with SLF4J, which replaces log4j's LogManager class (but does not provide a getLoggerRepository method)."
+
+Solution: uninstall the libslf4j-java package.
+<hr />
+
 
 Back to "Wiki Home":https://github.com/gem/openquake/wiki
