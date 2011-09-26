@@ -216,7 +216,7 @@ Solution:
 sudo apt-get install python-mock
 
 <hr />
-When the eclipse IDE is isntalled it will also install the "libslf4j-java" package which may cause the following error:
+When the eclipse IDE is installed it will also install the "libslf4j-java" package which may cause the following error:
 
 <pre>
 openquake --config_file=/home/oq/openquake/smoketests/area_source_demo_hazard/config.gem --output_type=xml --noinclude_defaults
