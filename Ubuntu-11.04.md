@@ -26,6 +26,8 @@ Then add the required configuration settings to the user profile:
 
 <pre>
 echo "export JAVA_HOME=/usr/lib/jvm/java-6-openjdk/jre" >> $HOME/.bashrc
+echo 'export DJANGO_SETTINGS_MODULE="openquake.settings"' >> $HOME/.bashrc
+
 source $HOME/.bashrc
 </pre>
 
@@ -100,6 +102,19 @@ chmod 755 exchange-delete
 ./exchange-delete oq.signalling
 rm exchange-delete
 </pre>
+
+## Security
+
+The installation of the OpenQuake packages is geared towards inexperienced linux/ubuntu users. The main objective is to get scientists and practitioners in the field of seismology up and running as quickly and painlessly as possible.
+
+It also assumed that such a typical user will deploy all of the OpenQuake infrastructure (postgres database, redis key/value store, rabbitmq message broker) on a single system and use it in a "single user" fashion.
+
+For multi-user and/or multi-machine OpenQuake deployments a number of non-trivial configuration decisions and adjustments will need to be made.
+
+### Postgres database
+
+OpenQuake makes use of the postgres database. The OpenQuake system requires the following postgres database users to have access to the `openquake` database: oq_admin, oq_job_init, oq_job_superv and oq_reslt_writer
+
 
 ## Getting help
 
