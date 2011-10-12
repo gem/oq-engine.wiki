@@ -1,0 +1,23 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+
+from amqplib import client_0_8 as amqp
+
+def main(args):
+    host = "localhost"
+    user = "guest"
+    password = "guest"
+    vhost = "/"
+    conn = amqp.Connection(host=host, userid=user, password=password,
+        virtual_host=vhost)
+    chn = conn.channel()
+    try:
+        chn.exchange_delete(args[0])
+    except amqp.exceptions.AMQPChannelException, e:
+        if e.amqp_reply_code != 404:
+            raise
+
+
+if __name__ == '__main__':
+    import sys
+    main(sys.argv[1:])
