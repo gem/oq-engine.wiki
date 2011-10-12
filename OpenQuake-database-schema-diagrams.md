@@ -1,0 +1,10 @@
+* https://github.com/gem/openquake/wiki/images/db/admin.png
+* https://github.com/gem/openquake/wiki/images/db/eqcat.png
+* https://github.com/gem/openquake/wiki/images/db/hzrdi.png
+* https://github.com/gem/openquake/wiki/images/db/hzrdr.png
+* https://github.com/gem/openquake/wiki/images/db/oqmif.png
+* https://github.com/gem/openquake/wiki/images/db/pshai.png
+* https://github.com/gem/openquake/wiki/images/db/riskr.png
+* https://github.com/gem/openquake/wiki/images/db/ruptures.png
+* https://github.com/gem/openquake/wiki/images/db/ssources.png
+* https://github.com/gem/openquake/wiki/images/db/uiapi.png
