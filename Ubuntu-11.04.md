@@ -65,7 +65,7 @@ hazardcurve-mean.xml  hazardmap-0.1-mean.xml
 you will need to add your Ubuntu user to the `openquake` group using the following command
 
 <pre>
-sudo gpasswd --add <your-user-name> openquake
+sudo gpasswd --add your-ubuntu-user-name openquake
 </pre>
 
 then log off and log on again.
@@ -92,7 +92,7 @@ cd /usr/openquake && nohup celeryd --purge > /tmp/celeryd.log 2>&1 3>&1 &
 amqplib.client_0_8.exceptions.AMQPChannelException: (406, u"PRECONDITION_FAILED - cannot redeclare exchange 'oq.signalling' in vhost '/' with different type, durable, internal or autodelete value", (40, 10), 'Channel.exchange_declare')
 </pre>
 
-Please download the `exchange-delete` tool and use it to delete the offending exchange:
+Please download the `exchange-delete` tool and use it to delete the offending exchange as follows:
 
 <pre>
 wget https://raw.github.com/wiki/gem/openquake/exchange-delete
