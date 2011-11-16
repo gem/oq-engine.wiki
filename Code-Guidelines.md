@@ -10,7 +10,7 @@ For the code that is written in Python we ask that code contribution follow the 
 The projects source code documentation is generated using [Sphinx](http://sphinx.pocoo.org/), please reference their documentation to get started.
 
 **Test Coverage**
-OpenQuake uses [Hudson](http://wiki.hudson-ci.org/display/HUDSON/Meet+Hudson) as a code test coverage management tool.
+OpenQuake uses [Jenkins](https://wiki.jenkins-ci.org/display/JENKINS/Meet+Jenkins) as a code test coverage management tool. The OpenQuake Jenkins server is [here](http://ci.openquake.org).
 
 _How we test_
 
