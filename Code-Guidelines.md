@@ -21,7 +21,7 @@ _How we test_
 _What do we test?_
 
 * Code correctness (unit and integration testing)
-* Code completeness (coverage and smoketests)
-* Code quality (pylint, pep8, ect.)
+* Code completeness (coverage and QA tests)
+* Code quality (pylint, pep8, etc.)
 
 Back to [Wiki Home](https://github.com/gem/openquake/wiki)
