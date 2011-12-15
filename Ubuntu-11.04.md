@@ -33,7 +33,7 @@ After that you should be able to run the openquake command and check the install
 
 <pre>
 $ openquake --version
-OpenQuake version 0.4.4, released 2011-10-11T14:49:55Z
+OpenQuake version 0.4.6, released 2011-10-11T14:49:55Z
 </pre>
 
 ## Using the engine
