@@ -5,10 +5,8 @@ If you are installing the OpenQuake packages for the very first time please igno
 If you installed the OpenQuake packages prior to 07-Jun-2011 please upgrade them as follows:
 
 <pre>
-sudo apt-get remove --purge oqp
-sudo apt-get remove --purge liboqj-java
 sudo apt-get update
-sudo apt-get install python-oq
+sudo apt-get install java-oq python-oq
 </pre>
 
 ## First time installation
