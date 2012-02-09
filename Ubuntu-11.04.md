@@ -5,10 +5,8 @@ If you are installing the OpenQuake packages for the very first time please igno
 If you installed the OpenQuake packages prior to 07-Jun-2011 please upgrade them as follows:
 
 <pre>
-sudo apt-get remove --purge oqp
-sudo apt-get remove --purge liboqj-java
 sudo apt-get update
-sudo apt-get install python-oq
+sudo apt-get install java-oq python-oq
 </pre>
 
 ## First time installation
@@ -35,7 +33,7 @@ After that you should be able to run the openquake command and check the install
 
 <pre>
 $ openquake --version
-OpenQuake version 0.4.4, released 2011-10-11T14:49:55Z
+OpenQuake version 0.4.6, released 2011-10-11T14:49:55Z
 </pre>
 
 ## Post-installation chores
