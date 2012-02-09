@@ -38,6 +38,10 @@ $ openquake --version
 OpenQuake version 0.4.4, released 2011-10-11T14:49:55Z
 </pre>
 
+## Post-installation chores
+
+Please go to `/usr/openquake`
+
 ## Using the engine
 
 Please change to the `/usr/openquake` directory and run one of the demonstration calculations to verify that openquake works correctly:
@@ -115,6 +119,7 @@ For multi-user and/or multi-machine OpenQuake deployments a number of non-trivia
 
 OpenQuake makes use of the postgres database. The OpenQuake system requires the following postgres database users to have access to the `openquake` database: oq_admin, oq_job_init, oq_job_superv and oq_reslt_writer
 
+To be continued..
 
 ## Getting help
 
