@@ -1,4 +1,4 @@
-[[http://openquake.org/wp-content/uploads/2011/07/Linux-icon.png]] [Ubuntu 11.04](https://github.com/gem/openquake/wiki/Ubuntu-11.04)
+[[http://openquake.org/wp-content/uploads/2011/07/Linux-icon.png]] [Ubuntu 11.04](https://github.com/gem/openquake/wiki/Ubuntu-11.10)
 
 [[http://openquake.org/wp-content/uploads/2011/07/Misc-Mac-Logo-icon.png]] [Mac OSX](https://github.com/gem/openquake/wiki/Mac-OS-X)
 
