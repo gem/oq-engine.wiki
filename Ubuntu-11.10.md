@@ -33,10 +33,21 @@ After that you should be able to run the openquake command and check the install
 
 <pre>
 $ openquake --version
-OpenQuake version 0.4.6, released 2011-10-11T14:49:55Z
+OpenQuake version 0.5.0, released 2012-02-03T20:41:06Z
 </pre>
 
 ## Post-installation chores
+
+Add your Ubuntu user to the `openquake` group using the following command
+
+<pre>
+sudo gpasswd --add $USER openquake
+</pre>
+
+Edit the  /etc/postgresql/9.1/main/postgresql.conf configuration file to set the following option:
+<pre>
+standard_conforming_strings = off
+</pre>
 
 Please go to `/usr/openquake`
 
@@ -46,6 +57,7 @@ Please change to the `/usr/openquake` directory and run one of the demonstration
 
 <pre>
 cd /usr/openquake
+celeryd &
 openquake --config_file demos/simple_fault_demo_hazard/config.gem --output_type=xml
 </pre>
 
@@ -132,8 +144,7 @@ openquake --version
 The output should be similar to
 
 <pre>
-OpenQuake version 0.4.4, released 2011-10-11T14:49:55Z
+OpenQuake version 0.5.0, released 2012-02-03T20:41:06Z
 </pre>
 
 In case you ask for help on the mailing list please attach the (zipped) `/tmp/celeryd.log` file to the email.
-
