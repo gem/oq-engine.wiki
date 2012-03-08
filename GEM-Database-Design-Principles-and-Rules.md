@@ -29,7 +29,7 @@ Here is a selection of these best practices in a nut shell:
 
 Your database (design) should work with
 
- * [PostgreSQL 8.4](http://www.postgresql.org/docs/current/static/release-8-4-8.html)
+ * [PostgreSQL 9.1](http://www.postgresql.org/docs/9.1/static/release-9-1-3.html)
  * [PostGIS 1.5](http://postgis.refractions.net/news/20100311/)
 
 ## GIS considerations
@@ -60,7 +60,7 @@ Example: the earthquake catalog database is allocated the `eqcat` name space (or
     ...
     );
 
-Please see also the [postgres manual page on schemas](http://www.postgresql.org/docs/8.4/static/ddl-schemas.html "Postgres manual page on schemas")
+Please see also the [postgres manual page on schemas](http://www.postgresql.org/docs/9.1/static/ddl-schemas.html "Postgres manual page on schemas")
 
 ## Table spaces
 
@@ -72,7 +72,7 @@ All table spaces shall be prefixed with the project's schema name e.g.:
     ...
     ) TABLESPACE eqcat_ts;
 
-Please see also the [postgres manual page on table spaces](http://www.postgresql.org/docs/8.4/static/manage-ag-tablespaces.html "Postgres manual page on table spaces")
+Please see also the [postgres manual page on table spaces](http://www.postgresql.org/docs/9.1/static/manage-ag-tablespaces.html "Postgres manual page on table spaces")
 
 
 ## Database users
@@ -87,7 +87,7 @@ Every database user shall be prefixed by the `schema` name of the project that i
 
 If at all possible have separate users for components that only read the database versus the ones that read *and* write.
 
-Please see also the [postgres manual page on roles](http://www.postgresql.org/docs/8.4/static/user-manag.html "Postgres manual page on roles")
+Please see also the [postgres manual page on roles](http://www.postgresql.org/docs/9.1/static/user-manag.html "Postgres manual page on roles")
 
 ## Security considerations
 
@@ -99,7 +99,7 @@ When in doubt whether to "reuse" an existing database user or introduce another 
 Maintain a list of all database users that are in use in the system. Maintain a list of all access permissions granted to a database user.
 The latter should ideally be an idempotent SQL script that can be executed (via psql) to define a user's access permissions.
 
-Please see also the [postgres manual page on permissions](http://www.postgresql.org/docs/8.4/static/sql-grant.html "Postgres manual page on permissions")
+Please see also the [postgres manual page on permissions](http://www.postgresql.org/docs/9.1/static/sql-grant.html "Postgres manual page on permissions")
 
 ## Naming rules
 
@@ -124,7 +124,7 @@ Every index shall be prefixed by the schema and the table name. Assuming the fol
         creation_date TIMESTAMP
     ) TABLESPACE eqcat_ts;
 
-[An index](http://www.postgresql.org/docs/8.4/static/sql-createindex.html) should be created like so:
+[An index](http://www.postgresql.org/docs/9.1/static/sql-createindex.html) should be created like so:
 
     CREATE INDEX eqcat_catalog_catnum_creation_date_idx
     ON eqcat.catalog(catnum, creation_date);
@@ -213,7 +213,7 @@ Dare to be specific :-) Overly generic schema have a high cognitive cost (i.e. t
 
 ### Surrogate keys
 
-Each table shall have a [`serial`](http://www.postgresql.org/docs/8.4/static/datatype-numeric.html#DATATYPE-SERIAL) surrogate key defined as follows:
+Each table shall have a [`serial`](http://www.postgresql.org/docs/9.1/static/datatype-numeric.html#DATATYPE-SERIAL) surrogate key defined as follows:
 
     CREATE TABLE eqcat.catalog (
         id SERIAL PRIMARY KEY,
@@ -241,7 +241,7 @@ It is hence important to be able to perceive/track changes to source model prope
 
 #### The sequence variant
 
-Add a [sequence](http://www.postgresql.org/docs/8.4/static/functions-sequence.html) to all seismic source model tables and draw a new value from it upon each update (e.g. in an `BEFORE` update trigger).
+Add a [sequence](http://www.postgresql.org/docs/9.1/static/functions-sequence.html) to all seismic source model tables and draw a new value from it upon each update (e.g. in an `BEFORE` update trigger).
 
 #### Using a time stamp
 
