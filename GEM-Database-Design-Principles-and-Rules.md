@@ -245,16 +245,16 @@ Add a [sequence](http://www.postgresql.org/docs/9.1/static/functions-sequence.ht
 
 #### Using a time stamp
 
-Have a `last_update` time stamp in each seismic source model table and refresh it upon each update. See e.g. the `pshai.source` table in [`openquake.sql`](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) and the associated `refresh_last_update()` trigger function in [`functions.sql`](https://github.com/gem/openquake/blob/master/db/schema/functions.sql).
+Have a `last_update` time stamp in each seismic source model table and refresh it upon each update. See e.g. the `pshai.source` table in [`openquake.sql`](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) and the associated `refresh_last_update()` trigger function in [`functions.sql`](https://github.com/gem/openquake/blob/master/openquake/db/schema/functions.sql).
 
 ### Separate schema definitions from code, indexes and security settings
 
 In order to facilitate gradual database installations and/or upgrades the following should be in separate files
 
-- [database functions (stored procedures)](https://github.com/gem/openquake/blob/master/db/schema/functions.sql)
-- [index definitions](https://github.com/gem/openquake/blob/master/db/schema/indexes.sql)
-- [users and access permissions](https://github.com/gem/openquake/blob/master/db/schema/security.sql)
-- [built-in schema documentation](https://github.com/gem/openquake/blob/master/db/schema/comments.sql)
+- [database functions (stored procedures)](https://github.com/gem/openquake/blob/master/openquake/db/schema/functions.sql)
+- [index definitions](https://github.com/gem/openquake/blob/master/openquake/db/schema/indexes.sql)
+- [users and access permissions](https://github.com/gem/openquake/blob/master/openquake/db/schema/security.sql)
+- [built-in schema documentation](https://github.com/gem/openquake/blob/master/openquake/db/schema/comments.sql)
 
 ### Have a deployment script
 
@@ -264,11 +264,11 @@ Make it possible for developers and/or any other stake holders to deploy the sch
 
 Keep version information pertaining to the database schema in the database. This facilitates the writing of schema and data migration code at a later stage.
 
-See e.g. the `revision_info` table in [`openquake.sql`](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) and the [rows we insert into it](https://github.com/gem/openquake/blob/master/db/schema/load.sql) upon database creation.
+See e.g. the `revision_info` table in [`openquake.sql`](https://github.com/gem/openquake/blob/master/openquake/db/schema/openquake.sql) and the [rows we insert into it](https://github.com/gem/openquake/blob/master/openquake/db/schema/load.sql) upon database creation.
 
 ## Examples
 
-Please see the [current OpenQuake database schema definition](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) for more examples.
+Please see the [current OpenQuake database schema definition](https://github.com/gem/openquake/blob/master/openquake/db/schema/openquake.sql) for more examples.
 
 ***
 
