@@ -36,7 +36,7 @@ If you have RabbitMQ already running stop it (with /etc/init.d/rabbitmq-server s
 mkdir /root/src ; cd /root/src
 </pre>
 
-You can now follow the Ubuntu tutorial "here":https://github.com/gem/openquake/wiki/Installation, but skipping:
+You can now follow the Ubuntu tutorial "here":https://github.com/gem/oq-engine/wiki/Installation, but skipping:
 
 <pre>
 echo "export JAVA_HOME=/usr/lib/jvm/java-6-openjdk" >> $HOME/.bashrc
@@ -78,4 +78,4 @@ JAVA_HOME=/usr/lib/jvm/default-java python run_tests.py
 </pre>
 
 Remember that for further assistance you can get help through our mailing list or on irc.freenode.net (freenode network) at #openquake.
-Back to "Installation":https://github.com/gem/openquake/wiki/Installation
+Back to "Installation":https://github.com/gem/oq-engine/wiki/Installation

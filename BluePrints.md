@@ -92,7 +92,7 @@ If you would like to create a blueprint item for the OpenQuake project, contact 
 * [[RiskLib-0.3-Hazard_Basic_Framework]]
 * [[RiskLib-0.3-Risk_Basic_Framework]]
 
-##[GEM-Openquake-Database](https://github.com/gem/openquake/wiki/GEM-Database-Design-Principles-and-Rules)
+##[GEM-Openquake-Database](https://github.com/gem/oq-engine/wiki/GEM-Database-Design-Principles-and-Rules)
 
 ###Release 0.3 
 * [[Hazard Instrumental Earthquake Catalogue]]

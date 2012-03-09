@@ -14,4 +14,4 @@ The diagram above is a simplified illustration of how computations are performed
 
 Back to [[Blueprints|BluePrints]]
 
-Back to [Wiki Home](https://github.com/gem/openquake/wiki)
+Back to [Wiki Home](https://github.com/gem/oq-engine/wiki)

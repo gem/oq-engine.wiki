@@ -8,7 +8,7 @@ In order to run the bootstrap script you need to install Git, Fabric and you nee
 
 Download source code
 
-First of all, download the latest version of OpenQuake. Take a look at the "source code":https://github.com/gem/openquake/wiki/Source-Code page to know how to get the latest sources.
+First of all, download the latest version of OpenQuake. Take a look at the "source code":https://github.com/gem/oq-engine/wiki/Source-Code page to know how to get the latest sources.
 
 Using the Fabric Bootstrap
 
@@ -19,7 +19,7 @@ cd /to/your/openquake/dir/
 fab -H localhost -f tools/bootstrap_fabfile.py bootstrap
 </pre>
 
-When the script completes (it will take a while), you can start the services as explained in the "running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake page. The only difference is that you have to start Celery and trigger the tests suite inside the virtual environment. To jump into the virtual environment, open a new terminal and type:
+When the script completes (it will take a while), you can start the services as explained in the "running OpenQuake":https://github.com/gem/oq-engine/wiki/Running-OpenQuake page. The only difference is that you have to start Celery and trigger the tests suite inside the virtual environment. To jump into the virtual environment, open a new terminal and type:
 
 <pre>
 workon openquake
@@ -33,6 +33,6 @@ deactivate
 </pre>
 
 Further assistance you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
-your installation was successful you can now visit the "running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake page to learn which services you need to start and how to run a smoke test or the tests suite. Enjoy!
+your installation was successful you can now visit the "running OpenQuake":https://github.com/gem/oq-engine/wiki/Running-OpenQuake page to learn which services you need to start and how to run a smoke test or the tests suite. Enjoy!
 Please help us improve the process, if you have any suggestion that could improve this documentation contact us at info@openquake.org  
-Back to "Installation":https://github.com/gem/openquake/wiki/Installation
+Back to "Installation":https://github.com/gem/oq-engine/wiki/Installation

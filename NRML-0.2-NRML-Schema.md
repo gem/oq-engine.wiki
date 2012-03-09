@@ -31,13 +31,13 @@ To design schemas effectively it could be suggested to begin by defining high le
 The shaML refactoer to nrML is a work in progress as the requirements for implementation continue to evolve. 
 
 ## Schema
-* [nrml.xsd](https://github.com/gem/openquake/blob/master/docs/schema/nrml.xsd)
-* [nrml_common.xsd](https://github.com/gem/openquake/blob/master/docs/schema/nrml_common.xsd)
-* [nrml_hazard.xsd](https://github.com/gem/openquake/blob/master/docs/schema/nrml_hazard.xsd)
-* [nrml_risk.xsd](https://github.com/gem/openquake/blob/master/docs/schema/nrml_risk.xsd)
-* [nrml_seismic.xsd](https://github.com/gem/openquake/blob/master/docs/schema/nrml_seismic.xsd)
+* [nrml.xsd](https://github.com/gem/oq-engine/blob/master/docs/schema/nrml.xsd)
+* [nrml_common.xsd](https://github.com/gem/oq-engine/blob/master/docs/schema/nrml_common.xsd)
+* [nrml_hazard.xsd](https://github.com/gem/oq-engine/blob/master/docs/schema/nrml_hazard.xsd)
+* [nrml_risk.xsd](https://github.com/gem/oq-engine/blob/master/docs/schema/nrml_risk.xsd)
+* [nrml_seismic.xsd](https://github.com/gem/oq-engine/blob/master/docs/schema/nrml_seismic.xsd)
 
 ## Examples
-* [Some examples](https://github.com/gem/openquake/tree/master/docs/schema/examples)
+* [Some examples](https://github.com/gem/oq-engine/tree/master/docs/schema/examples)
 
 Back to [[Blueprints|BluePrints]]

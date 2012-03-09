@@ -1,4 +1,4 @@
-Please note: due to our limited resources we only support the current Ubuntu production release (11.04). Please proceed to the "Ubuntu 11.04 installation page":https://github.com/gem/openquake/wiki/Ubuntu-11.04
+Please note: due to our limited resources we only support the current Ubuntu production release (11.04). Please proceed to the "Ubuntu 11.04 installation page":https://github.com/gem/oq-engine/wiki/Ubuntu-11.04
 
 *Ubuntu 10.10 32bit*
 
@@ -55,6 +55,6 @@ ant build-openquake-jar
 </pre>
 
 Further assistance you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
-When your installation is completed successfully please visit the "running Openquake page":https://github.com/gem/openquake/wiki/Running-OpenQuake to learn which services you need to start and how to run a smoke test or the tests suite. Enjoy!
+When your installation is completed successfully please visit the "running Openquake page":https://github.com/gem/oq-engine/wiki/Running-OpenQuake to learn which services you need to start and how to run a smoke test or the tests suite. Enjoy!
 Please help us improve the process, if you have any suggestion that could improve this documentation contact us at info@openquake.org
-Back to "Installation":https://github.com/gem/openquake/wiki/Installation
+Back to "Installation":https://github.com/gem/oq-engine/wiki/Installation

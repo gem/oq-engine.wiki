@@ -2,7 +2,7 @@ This is where you type your two or three sentence summary of the design goal.
 
 [Notes](http://manage.gempad.globalquakemodel.org/39)
 
-![Diagrame](https://github.com/gem/openquake/wiki/images/db/eqcat.png)
+![Diagrame](https://github.com/gem/oq-engine/wiki/images/db/eqcat.png)
 
 ### Assumptions
 * Assumption X

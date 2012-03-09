@@ -61,7 +61,7 @@ File "/usr/lib/pymodules/python2.6/redis/client.py", line 62, in connect
 redis.exceptions.ConnectionError: Error 111 connecting localhost:6379. Connection refused.
 </pre>
 
-This is because Redis server is not running. Please look at the "running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake page to learn how to start Redis.
+This is because Redis server is not running. Please look at the "running OpenQuake":https://github.com/gem/oq-engine/wiki/Running-OpenQuake page to learn how to start Redis.
 
 <hr />
 bq. *error: [Errno 111] Connection refused*
@@ -85,7 +85,7 @@ File "", line 1, in connect
 error: [Errno 111] Connection refused
 </pre>
 
-This is because RabbitMQ server is not running. Please look at the running OpenQuake":https://github.com/gem/openquake/wiki/Running-OpenQuake page to learn how to start RabbitMQ.
+This is because RabbitMQ server is not running. Please look at the running OpenQuake":https://github.com/gem/oq-engine/wiki/Running-OpenQuake page to learn how to start RabbitMQ.
 
 <hr />
 bq. *IOError: Socket closed*
@@ -108,7 +108,7 @@ File "/usr/local/lib/python2.6/dist-packages/amqplib/client_0_8/method_framing.p
 IOError: Socket closed
 </pre>
 
-This is because RabbitMQ server is not properly configured. Please look at the "Installation":https://github.com/gem/openquake/wiki/Installation page to learn how to properly configure RabbitMQ.
+This is because RabbitMQ server is not properly configured. Please look at the "Installation":https://github.com/gem/oq-engine/wiki/Installation page to learn how to properly configure RabbitMQ.
 
 <hr />
 bq. *celery.exceptions.ImproperlyConfigured: Celery needs to be configured to run celeryd.*
@@ -154,7 +154,7 @@ File "/usr/local/lib/python2.6/dist-packages/gflags.py", line 396, in
 import gflags_validators ImportError: No module named gflags_validators
 </pre>
 
-Make sure you have the proper version of python-gflags installed. Check out the "Installation":https://github.com/gem/openquake/wiki/Installation page for more information.
+Make sure you have the proper version of python-gflags installed. Check out the "Installation":https://github.com/gem/oq-engine/wiki/Installation page for more information.
 
 <hr />
 bq. *Exception on [GET] => ERR unknown command 'some value' (error with JRedis)*
@@ -248,4 +248,4 @@ Solution: uninstall the libslf4j-java package.
 <hr />
 
 
-Back to "Wiki Home":https://github.com/gem/openquake/wiki
+Back to "Wiki Home":https://github.com/gem/oq-engine/wiki

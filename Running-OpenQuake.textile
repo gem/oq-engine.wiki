@@ -53,6 +53,6 @@ Ok, so now you have successfully installed OpenQuake, you have run the smocktest
 Further assistance you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
 Please help us improve the process, if you have any suggestion that could improve this documentation contact us at info@openquake.org  
 
-Back to "Wiki Home":https://github.com/gem/openquake/wiki
+Back to "Wiki Home":https://github.com/gem/oq-engine/wiki
 
-Back to "Installation":https://github.com/gem/openquake/wiki/Installation
+Back to "Installation":https://github.com/gem/oq-engine/wiki/Installation

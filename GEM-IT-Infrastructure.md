@@ -4,4 +4,4 @@ Diagram of GEM’s IT infrastructure
 
 Back to [[Blueprints|BluePrints]]
 
-Back to [Wiki Home](https://github.com/gem/openquake/wiki)
+Back to [Wiki Home](https://github.com/gem/oq-engine/wiki)

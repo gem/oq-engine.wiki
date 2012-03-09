@@ -63,6 +63,6 @@ cd /to/your/openquake/dir/
 ant build-openquake-jar
 </pre>
 Further assistance you can get help through our "mailing list":http://groups.google.com/group/openquake-dev or on irc.freenode.net (freenode network) at #openquake.
-When your installation is completed successfully please visit the "running Openquake page":https://github.com/gem/openquake/wiki/Running-OpenQuake to learn which services you need to start and how to run a smoke test or the tests suite. Enjoy!
+When your installation is completed successfully please visit the "running Openquake page":https://github.com/gem/oq-engine/wiki/Running-OpenQuake to learn which services you need to start and how to run a smoke test or the tests suite. Enjoy!
 Please help us improve the process, if you have any suggestion that could improve this documentation contact us at info@openquake.org  
-Back to "Installation":https://github.com/gem/openquake/wiki/Installation
+Back to "Installation":https://github.com/gem/oq-engine/wiki/Installation

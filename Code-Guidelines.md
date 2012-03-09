@@ -24,4 +24,4 @@ _What do we test?_
 * Code completeness (coverage and QA tests)
 * Code quality (pylint, pep8, etc.)
 
-Back to [Wiki Home](https://github.com/gem/openquake/wiki)
+Back to [Wiki Home](https://github.com/gem/oq-engine/wiki)

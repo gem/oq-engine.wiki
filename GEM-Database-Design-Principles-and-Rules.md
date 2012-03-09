@@ -172,7 +172,7 @@ Be absolutely fanatic about documentation and invest in it! Database schemas are
 
 ### Built-in schema documentation
 
-Have a [separate file](https://github.com/gem/openquake/blob/master/db/schema/comments.sql) with built-in schema documentation i.e. something along the lines of:
+Have a [separate file](https://github.com/gem/oq-engine/blob/master/db/schema/comments.sql) with built-in schema documentation i.e. something along the lines of:
 
     COMMENT ON SCHEMA pshai IS 'PSHA input model';
     COMMENT ON TABLE pshai.mfd_evd IS 'Magnitude frequency distribution, evenly discretized.';
@@ -194,7 +194,7 @@ Try coming up with a tool that parses the built-in schema documentation and gene
 ### A picture is worth a thousand words
 
 Use database diagrams (e.g. [entity relationship](http://en.wikipedia.org/wiki/Entity-relationship_model)) to document the schema!
-Ideally, you should have an [overview diagram](https://github.com/gem/openquake/wiki/images/db/pshai.png) that depicts how things hang together and a number of [more detailed diagrams](https://github.com/gem/openquake/wiki/images/db/ssources.png) showing more information.
+Ideally, you should have an [overview diagram](https://github.com/gem/oq-engine/wiki/images/db/pshai.png) that depicts how things hang together and a number of [more detailed diagrams](https://github.com/gem/oq-engine/wiki/images/db/ssources.png) showing more information.
 
 ## Other rules and recommendations
 
@@ -245,30 +245,30 @@ Add a [sequence](http://www.postgresql.org/docs/9.1/static/functions-sequence.ht
 
 #### Using a time stamp
 
-Have a `last_update` time stamp in each seismic source model table and refresh it upon each update. See e.g. the `pshai.source` table in [`openquake.sql`](https://github.com/gem/openquake/blob/master/db/schema/openquake.sql) and the associated `refresh_last_update()` trigger function in [`functions.sql`](https://github.com/gem/openquake/blob/master/openquake/db/schema/functions.sql).
+Have a `last_update` time stamp in each seismic source model table and refresh it upon each update. See e.g. the `pshai.source` table in [`openquake.sql`](https://github.com/gem/oq-engine/blob/master/db/schema/openquake.sql) and the associated `refresh_last_update()` trigger function in [`functions.sql`](https://github.com/gem/oq-engine/blob/master/openquake/db/schema/functions.sql).
 
 ### Separate schema definitions from code, indexes and security settings
 
 In order to facilitate gradual database installations and/or upgrades the following should be in separate files
 
-- [database functions (stored procedures)](https://github.com/gem/openquake/blob/master/openquake/db/schema/functions.sql)
-- [index definitions](https://github.com/gem/openquake/blob/master/openquake/db/schema/indexes.sql)
-- [users and access permissions](https://github.com/gem/openquake/blob/master/openquake/db/schema/security.sql)
-- [built-in schema documentation](https://github.com/gem/openquake/blob/master/openquake/db/schema/comments.sql)
+- [database functions (stored procedures)](https://github.com/gem/oq-engine/blob/master/openquake/db/schema/functions.sql)
+- [index definitions](https://github.com/gem/oq-engine/blob/master/openquake/db/schema/indexes.sql)
+- [users and access permissions](https://github.com/gem/oq-engine/blob/master/openquake/db/schema/security.sql)
+- [built-in schema documentation](https://github.com/gem/oq-engine/blob/master/openquake/db/schema/comments.sql)
 
 ### Have a deployment script
 
-Make it possible for developers and/or any other stake holders to deploy the schema for the purpose of development, testing and learning. Have a [deployment script](https://github.com/gem/openquake/blob/master/bin/create_oq_schema).
+Make it possible for developers and/or any other stake holders to deploy the schema for the purpose of development, testing and learning. Have a [deployment script](https://github.com/gem/oq-engine/blob/master/bin/create_oq_schema).
 
 ### Keep schema version information in the database
 
 Keep version information pertaining to the database schema in the database. This facilitates the writing of schema and data migration code at a later stage.
 
-See e.g. the `revision_info` table in [`openquake.sql`](https://github.com/gem/openquake/blob/master/openquake/db/schema/openquake.sql) and the [rows we insert into it](https://github.com/gem/openquake/blob/master/openquake/db/schema/load.sql) upon database creation.
+See e.g. the `revision_info` table in [`openquake.sql`](https://github.com/gem/oq-engine/blob/master/openquake/db/schema/openquake.sql) and the [rows we insert into it](https://github.com/gem/oq-engine/blob/master/openquake/db/schema/load.sql) upon database creation.
 
 ## Examples
 
-Please see the [current OpenQuake database schema definition](https://github.com/gem/openquake/blob/master/openquake/db/schema/openquake.sql) for more examples.
+Please see the [current OpenQuake database schema definition](https://github.com/gem/oq-engine/blob/master/openquake/db/schema/openquake.sql) for more examples.
 
 ***
 
