@@ -1,5 +1,5 @@
 ### Code Documentation 
-* Current **[code documentation](http://openquake.globalquakemodel.org/docs)**
+* Current **[code documentation](http://http://docs.openquake.org/openquake/python/)**
 
 ### Users Manual
 The first public release of OpenQuake is a development release and does not include a user interface.
