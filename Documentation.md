@@ -9,7 +9,7 @@ Welcome to the OpenQuake documentation guide. This guide is a practical introduc
 
 Contents:
 
-* [System Architecture](https://github.com/gem/oq-engine/wiki/System-Architecture)
+* [System Architecture](https://github.com/gem/oq-engine/wiki/GEM-IT-System-Architecture)
 * [Source Code](https://github.com/gem/oq-engine/wiki/Source-Code)
 * [Code Guidelines](https://github.com/gem/oq-engine/wiki/Code-Guidelines)
 * [Installation](https://github.com/gem/oq-engine/wiki/Installation)
