@@ -30,6 +30,15 @@ echo 'export DJANGO_SETTINGS_MODULE="openquake.settings"' >> $HOME/.bashrc
 source $HOME/.bashrc
 </pre>
 
+To copy the new configuration file into place:
+<pre>
+cp /etc/openquake/openquake.cfg.new_in_this_release /etc/openquake/openquake.cfg
+cp /usr/openquake/celeryconfig.py.new_in_this_release /usr/openquake/celeryconfig.py
+ps ax | grep celeryd | grep -v grep | awk '{print $1}' | xargs kill -9
+/etc/init.d/postgres restart
+nohup celeryd > /tmp/celeryd.log 2>&1 3>&1 &
+</pre>
+
 After that you should be able to run the openquake command and check the installed version as follows:
 
 <pre>
