@@ -43,7 +43,7 @@ After that you should be able to run the openquake command and check the install
 
 <pre>
 $ openquake --version
-OpenQuake version 0.5.0, released 2012-02-03T20:41:06Z
+OpenQuake version 0.6.0, released 2012-03-23T20:41:06Z
 </pre>
 
 ## Post-installation chores
@@ -154,7 +154,7 @@ openquake --version
 The output should be similar to
 
 <pre>
-OpenQuake version 0.5.0, released 2012-02-03T20:41:06Z
+OpenQuake version 0.6.0, released 2012-03-23T20:41:06Z
 </pre>
 
 In case you ask for help on the mailing list please attach the (zipped) `/tmp/celeryd.log` file to the email.
