@@ -1,5 +1,7 @@
-Server: ci2.openquake.org
-Jenkins configuration: [oq-engine-LRT](http://ci.openquake.org/job/oq-engine-LRT/)
+### Server: ci2.openquake.org
+### Jenkins configuration: [oq-engine-LRT](http://ci.openquake.org/job/oq-engine-LRT/)
+
+***
 
 To set up ci2.openquake.org to run long running tests, the following steps were taken to prepare the environment.
 
