@@ -9,27 +9,35 @@ To set up ci2.openquake.org to run long running tests, the following steps were 
 
 - Follow the 'First time installation' [instructions for Ubuntu 11.10](https://github.com/gem/oq-engine/wiki/Ubuntu-11.10).
 
-- Remove the package, since all we really want is to install the dependencies.
+- Remove the package, since all we really want is to install the dependencies:
+
 `sudo apt-get remove python-oq`
 
-- Install git.
+- Install git:
+
 `sudo apt-get install git`
 
-- Clone the oq-engine repo to some place (it doesn't matter where in this case).
+- Clone the oq-engine repo to the current dir:
+
 `git clone git://github.com/gem/oq-engine.git`
 
-- CD into the source clone dir
+- CD into the source clone dir:
+
 `cd oq-engine`
 
-- Bootstrap the database, create tablespaces, etc.
+- Bootstrap the database (this creates tablespaces also):
+
 `sudo -u postgres bin/create_oq_schema --db-name=openquake --schema-path=openquake/db/schema/`
 
-- Add a role for jenkins to drop/build the db for running tests.
+- Add a role for jenkins to drop/build the db for running tests:
+
 `sudo -u postgres psql -c "CREATE ROLE jenkins WITH SUPERUSER LOGIN;"`
 `sudo -u postgres psql -c "ALTER ROLE jenkins WITH CREATEDB;"`
 
-- Modify the postgres pg_hba.conf to enable trusted local authentication for the jenkins user.
+- Modify the postgres pg_hba.conf to enable trusted local authentication for the jenkins user:
+
 `echo "local all jenkins trust" | sudo tee --append /etc/postgresql/9.1/main/pg_hba.conf`
 
-- Restart postgres
+- Restart postgres:
+
 `sudo /etc/init.d/postgresql restart`
