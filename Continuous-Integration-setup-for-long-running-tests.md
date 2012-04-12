@@ -5,7 +5,7 @@
 
 To set up ci2.openquake.org to run long running tests, the following steps were taken to prepare the environment.
 
-1) Generate an SSH as the `jenkins` user on ci.openquake.org and add it to the `authorized_keys` file for the `jenkins` user on ci2.openquake.org. This allows us to execute remote commands to ci2.openquake.org from the Jenkins context on ci.openquake.org.
+1) Generate an SSH as the `jenkins` user on ci.openquake.org and add it to the `authorized_keys` file for the `jenkins` user on ci2.openquake.org. This allows us to execute remote commands to ci2.openquake.org from the Jenkins context on ci.openquake.org without the need to authenticate.
 
 2) Follow the 'First time installation' [instructions for Ubuntu 11.10](https://github.com/gem/oq-engine/wiki/Ubuntu-11.10).
 
