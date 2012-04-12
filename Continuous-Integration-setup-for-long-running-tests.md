@@ -13,9 +13,9 @@ To set up ci2.openquake.org to run long running tests, the following steps were 
 
 `sudo apt-get remove python-oq`
 
-- Install git:
+- Install git and a few other dependencies for running oq-engine tests:
 
-`sudo apt-get install git`
+`sudo apt-get install git python-guppy python-mock`
 
 - Clone the oq-engine repo to the current dir:
 
