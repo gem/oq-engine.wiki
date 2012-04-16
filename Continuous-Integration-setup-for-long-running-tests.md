@@ -41,3 +41,5 @@ To set up ci2.openquake.org to run long running tests, the following steps were 
 - Restart postgres:
 
 `sudo /etc/init.d/postgresql restart`
+
+- Due to this [bug](https://bugs.launchpad.net/openquake/+bug/911714), apply this [patch](https://code.djangoproject.com/attachment/ticket/16778/postgis-adapter-2.patch).
