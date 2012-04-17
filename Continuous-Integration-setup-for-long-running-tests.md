@@ -60,6 +60,7 @@ To set up ci2.openquake.org to run long running tests, the following steps were 
 - I have also created a few scripts for starting and killing celery:
 
 `/home/jenkins/start_celery.sh` [source](https://raw.github.com/gist/2404416/29e84fc253f721dd6c9d77c018bc477edb37db74/start_celery.sh)
+
 `/home/jenkins/kill_celery.sh` [source](https://raw.github.com/gist/2404421/f5a5411d79a6fc6f54615d22671b1a40bc65e917/kill_celery.sh)
 
 These scripts are called in various parts of the oq-engine-LRT jenkins config to run set up/tear down the test environment.
