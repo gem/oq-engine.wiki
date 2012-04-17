@@ -14,12 +14,12 @@ Install postgres 9.1 with python variant (`sudo port install postgresql91 +pytho
 Install redis 2.0 from source (get it at redis.googlecode.com in the downloads section)
 We assume that you have cloned both oq-engine and nrml. Install celery and rabbit from macports
 
-`sudo port install rabbitmq-server py27-psycopg2`
+`sudo port install rabbitmq-server py27-celery py27-psycopg2`
 
 Make redis and rabbitmq launch at startup (`sudo port load rabbitmq-server` and `sudo port load redis`)
 
 Assuming you have installed pip with the easy_install of macports (`easy_install pip`), then install
-`pip install django celery==2.4.2 redis h5py python-geohash guppy mock==0.7.2 launchpadlib postgis`
+`pip install django redis h5py python-geohash guppy mock==0.7.2 launchpadlib postgis`
 
 Install jpype:
 `sudo env CPLUS_INCLUDE_PATH=/System/Library/Frameworks/JavaVM.framework/Versions/A/Headers pip install -e git://jpype.git.sourceforge.net/gitroot/jpype/jpype_05#egg=jpype`
