@@ -57,7 +57,7 @@ To set up ci2.openquake.org to run long running tests, the following steps were 
 `sudo touch /tmp/celery.log`
 `sudo chown jenkins /tmp/celery.log`
 
-- I have also created a few scripts for starting and killing celery:
+- I have also created a few scripts on ci2.openquake.org for starting and killing celery:
 
 `/home/jenkins/start_celery.sh` [source...](https://raw.github.com/gist/2404416/29e84fc253f721dd6c9d77c018bc477edb37db74/start_celery.sh)
 
