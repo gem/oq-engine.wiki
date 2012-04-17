@@ -55,6 +55,7 @@ To set up ci2.openquake.org to run long running tests, the following steps were 
 - For logging celeryd output during the tests, we need to create a log file on ci2.openquake.org:
 
 `sudo touch /tmp/celery.log`
+
 `sudo chown jenkins /tmp/celery.log`
 
 - I have also created a few scripts on ci2.openquake.org for starting and killing celery:
