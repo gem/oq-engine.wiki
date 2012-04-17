@@ -21,9 +21,6 @@ Assuming you have installed pip with the easy_install of macports (`easy_install
 Install jpype:
 `sudo env CPLUS_INCLUDE_PATH=/System/Library/Frameworks/JavaVM.framework/Versions/A/Headers pip install -e git://jpype.git.sourceforge.net/gitroot/jpype/jpype_05#egg=jpype`
 
-### jpype gotchas
-(if your python can not find jpype, fix the link to jpype (pip install an egg into /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages).
-
 Now you are able to start Celery by issuing `celeryd` from the oq-engine src directory.
 
 Setup the the database (configure openquake.cfg for general setup and beware to use the psql from macports)
@@ -37,5 +34,9 @@ Install java dependencies in /usr/share/java/, build oq java componets `ant buil
 
 Now you can execute openquake from the top source directory by issuing:
 `PYTHONPATH=. ./bin/openquake --config_file demos/simple_fault_demo_hazard/config.gem --output_type=xml --log-level=debug`
+
+### jpype gotchas
+(if your python can not find jpype, fix the link to jpype (pip install an egg into /opt/local/Library/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages).
+
 
 Back to [Installation](https://github.com/gem/oq-engine/wiki/Installation)
