@@ -8,8 +8,10 @@ If you are running a Mac OS X (intel macs), we suggest that you use a virtual ma
 * Continue with the [Ubuntu-11.04](https://github.com/gem/oq-engine/wiki/Ubuntu-11.04) installation instructions
 
 ## Installation from scratch
-(tested with python 2.7 and postgres got from macports on Mac OSX Lion)
-Assume that you have cloned both oq-engine and nrml. Install redis, celery and rabbit from macports
+(tested with python 2.7 got from macports on Mac OSX Lion).
+
+Install postgres 9.1 with python variant (`sudo port install postgresql91 +python`).
+We assume that you have cloned both oq-engine and nrml. Install redis, celery and rabbit from macports
 
 `sudo port install py27-celery rabbitmq-server py27-psycopg2 redis`
 
