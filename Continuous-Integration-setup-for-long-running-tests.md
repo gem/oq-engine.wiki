@@ -50,4 +50,4 @@ To set up ci2.openquake.org to run long running tests, the following steps were 
 
 - As `jenkins@ci2.openquake.org`:
 
-`echo "export JAVA_HOME=/usr/lib/jvm/java-6-openjdk" >> $HOME/.profile`
+`echo "export JAVA_HOME=/usr/lib/jvm/java-6-openjdk" >> $HOME/.bashrc`
