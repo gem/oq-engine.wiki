@@ -11,14 +11,15 @@ If you are running a Mac OS X (intel macs), we suggest that you use a virtual ma
 (tested with python 2.7 got from macports on Mac OSX Lion).
 
 Install postgres 9.1 with python variant (`sudo port install postgresql91 +python`).
-We assume that you have cloned both oq-engine and nrml. Install redis, celery and rabbit from macports
+Install redis 2.0 from source (get it at redis.googlecode.com in the downloads section)
+We assume that you have cloned both oq-engine and nrml. Install celery and rabbit from macports
 
-`sudo port install py27-celery rabbitmq-server py27-psycopg2 redis`
+`sudo port install rabbitmq-server py27-psycopg2`
 
 Make redis and rabbitmq launch at startup (`sudo port load rabbitmq-server` and `sudo port load redis`)
 
 Assuming you have installed pip with the easy_install of macports (`easy_install pip`), then install
-`pip install django redis h5py python-geohash guppy mock launchpadlib postgis`
+`pip install django celery==2.4.2 redis h5py python-geohash guppy mock==0.7.2 launchpadlib postgis`
 
 Install jpype:
 `sudo env CPLUS_INCLUDE_PATH=/System/Library/Frameworks/JavaVM.framework/Versions/A/Headers pip install -e git://jpype.git.sourceforge.net/gitroot/jpype/jpype_05#egg=jpype`
