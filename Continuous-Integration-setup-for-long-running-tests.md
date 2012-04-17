@@ -13,6 +13,10 @@ To set up ci2.openquake.org to run long running tests, the following steps were 
 
 `sudo apt-get remove python-oq`
 
+- Remove the config file created by the package. We don't want this to conflict with the latest openquake.cfg included in the source.
+
+`sudo rm /etc/openquake/openquake.cfg`
+
 - Install git and a few other dependencies for running oq-engine tests:
 
 `sudo apt-get install git python-guppy python-mock python-nose openjdk-6-jdk ant`
