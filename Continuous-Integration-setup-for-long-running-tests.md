@@ -80,4 +80,4 @@ Remove and recreate the symlink for /usr/share/java/openshalite.jar:
 
 `sudo ln -s /usr/share/java/openshalite-latest.jar /usr/share/java/openshalite.jar`
 
-When the build runs, openshalite-latest.jar will be refresh with the very latest build of OpenSHA-lite.
+When the build runs, openshalite-latest.jar will be refreshed with the very latest build of OpenSHA-lite.
