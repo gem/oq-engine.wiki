@@ -65,3 +65,19 @@ To set up ci2.openquake.org to run long running tests, the following steps were 
 `/home/jenkins/kill_celery.sh` [source...](https://raw.github.com/gist/2404421/677d18e8d9436fb9ebdd88b1d1be0105ddc9394d/kill_celery.sh)
 
 These scripts are called in various parts of the oq-engine-LRT jenkins config to run set up/tear down the test environment.
+
+- To deploy the latest OpenSHA-lite jar into the LRT environment:
+
+`sudo cp /usr/share/java/openshalite-1.2.jar /usr/share/java/openshalite-latest.jar`
+
+Jenkins needs to own this file, so the oq-engine-LRT build config can refresh it:
+
+`sudo chown jenkins /usr/share/java/openshalite-latest.jar`
+
+Remove and recreate the symlink for /usr/share/java/openshalite.jar:
+
+`sudo rm /usr/share/java/openshalite.jar`
+
+`sudo ln -s /usr/share/java/openshalite-latest.jar /usr/share/java/openshalite.jar`
+
+When the build runs, openshalite-latest.jar will be refresh with the very latest build of OpenSHA-lite.
