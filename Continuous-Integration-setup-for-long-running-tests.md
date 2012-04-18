@@ -19,7 +19,7 @@ To set up ci2.openquake.org to run long running tests, the following steps were 
 
 - Install git and a few other dependencies for running oq-engine tests:
 
-`sudo apt-get install git python-guppy python-mock python-nose openjdk-6-jdk ant`
+`sudo apt-get install git python-guppy python-mock python-nose openjdk-6-jdk ant libemma-java junit4`
 
 - Clone the oq-engine repo to the current dir:
 
