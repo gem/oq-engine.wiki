@@ -59,6 +59,10 @@ Edit the  /etc/postgresql/9.1/main/postgresql.conf configuration file to set the
 standard_conforming_strings = off
 </pre>
 
+Restart postgres database:
+<pre>
+sudo service postgresql restart
+</pre>
 Please go to `/usr/openquake`
 
 ## Using the engine
