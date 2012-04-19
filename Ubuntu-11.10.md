@@ -30,7 +30,7 @@ echo 'export DJANGO_SETTINGS_MODULE="openquake.settings"' >> $HOME/.bashrc
 source $HOME/.bashrc
 </pre>
 
-To copy the new configuration file into place:
+To copy the new configuration file into place (only use when updating not for first time installation):
 <pre>
 cp /etc/openquake/openquake.cfg.new_in_this_release /etc/openquake/openquake.cfg
 cp /usr/openquake/celeryconfig.py.new_in_this_release /usr/openquake/celeryconfig.py
@@ -63,7 +63,7 @@ Restart postgres database:
 <pre>
 sudo service postgresql restart
 </pre>
-Please go to `/usr/openquake`
+Now restart your machine.
 
 ## Using the engine
 
