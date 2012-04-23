@@ -35,7 +35,7 @@ To copy the new configuration file into place (only use when updating not for fi
 cp /etc/openquake/openquake.cfg.new_in_this_release /etc/openquake/openquake.cfg
 cp /usr/openquake/celeryconfig.py.new_in_this_release /usr/openquake/celeryconfig.py
 ps ax | grep celeryd | grep -v grep | awk '{print $1}' | xargs kill -9
-/etc/init.d/postgres restart
+/etc/init.d/postgresql restart
 nohup celeryd > /tmp/celeryd.log 2>&1 3>&1 &
 </pre>
 
