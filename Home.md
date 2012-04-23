@@ -18,7 +18,7 @@ OpenQuake software provides calculation and assessment of seismic hazard, risk a
     * [FAQ](https://github.com/gem/oq-engine/wiki/FAQ)
 
 * **<a href="http://openquake.globalquakemodel.org:8000/docs/" target="blank">Current code documentation</a>**
-* **<a href="http://wiki.hudson-ci.org/display/HUDSON/Meet+Hudson" target="blank" target="_blank">Continuous integration environment</a>**
+* **[Continuous integration environment](https://github.com/gem/oq-engine/wiki/Continuous-integration-environment)**
 * **<a href="http://gemreview.appspot.com/" target="blank" target="_blank">Code review tool</a>**
 * **<a href="https://github.com/gem/oq-engine/wiki/Using-OpenQuake-with-Cloud-Computing"> OpenQuake Alpha Testing Service</a>**
 
