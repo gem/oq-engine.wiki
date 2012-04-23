@@ -2,5 +2,5 @@ The [Continuous integration](http://ci.openquake.org) server for OpenQuake uses 
 
 We're using a pretty basic installation of Jenkins. See [Jenkins installation instructions](https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu).
 
-We have security enabled such that only superusers can change Jenkins configurations via the web interface:
+We have security enabled such that only superusers can change Jenkins configurations via the web interface (under Manage -> Configure System in the Jenkins web interface):
 ![OpenQuake CI security settings](https://github.com/gem/oq-engine/wiki/images/jenkins_security.png)
