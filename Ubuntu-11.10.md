@@ -9,6 +9,22 @@ sudo apt-get update
 sudo apt-get install java-oq python-oq
 </pre>
 
+To copy the new configuration file into place (only use when updating not for first time installation):
+<pre>
+cp /etc/openquake/openquake.cfg.new_in_this_release /etc/openquake/openquake.cfg
+cp /usr/openquake/celeryconfig.py.new_in_this_release /usr/openquake/celeryconfig.py
+ps ax | grep celeryd | grep -v grep | awk '{print $1}' | xargs kill -9
+/etc/init.d/postgresql restart
+nohup celeryd > /tmp/celeryd.log 2>&1 3>&1 &
+</pre>
+
+After that you should be able to run the openquake command and check the installed version as follows:
+
+<pre>
+$ openquake --version
+OpenQuake version 0.6.0, released 2012-03-23T20:41:06Z
+</pre>
+
 ## First time installation
 
 Please install the OpenQuake packages as follows:
@@ -28,15 +44,6 @@ echo "export JAVA_HOME=/usr/lib/jvm/java-6-openjdk/jre" >> $HOME/.bashrc
 echo 'export DJANGO_SETTINGS_MODULE="openquake.settings"' >> $HOME/.bashrc
 
 source $HOME/.bashrc
-</pre>
-
-To copy the new configuration file into place (only use when updating not for first time installation):
-<pre>
-cp /etc/openquake/openquake.cfg.new_in_this_release /etc/openquake/openquake.cfg
-cp /usr/openquake/celeryconfig.py.new_in_this_release /usr/openquake/celeryconfig.py
-ps ax | grep celeryd | grep -v grep | awk '{print $1}' | xargs kill -9
-/etc/init.d/postgresql restart
-nohup celeryd > /tmp/celeryd.log 2>&1 3>&1 &
 </pre>
 
 After that you should be able to run the openquake command and check the installed version as follows:
