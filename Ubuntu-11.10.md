@@ -39,7 +39,7 @@ sudo apt-get install python-oq
 Then add the required configuration settings to the user profile:
 
 <pre>
-echo "export MPLCONFIGDIR=/tmp
+echo "export MPLCONFIGDIR=/tmp" >> $HOME/.bashrc
 echo "export JAVA_HOME=/usr/lib/jvm/java-6-openjdk/jre" >> $HOME/.bashrc
 echo 'export DJANGO_SETTINGS_MODULE="openquake.settings"' >> $HOME/.bashrc
 
