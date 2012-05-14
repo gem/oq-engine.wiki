@@ -102,7 +102,7 @@ hazardcurve-mean.xml  hazardmap-0.1-mean.xml
 you will need to add your Ubuntu user to the `openquake` group using the following command
 
 <pre>
-sudo gpasswd --add your-ubuntu-user-name openquake
+sudo gpasswd --add $USER openquake
 </pre>
 
 then log off and log on again.
