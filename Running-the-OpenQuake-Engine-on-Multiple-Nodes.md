@@ -1,17 +1,16 @@
 # Running the OpenQuake Engine on Multiple Nodes
-(WORK IN PROGRESS)
 
 ## Initial install
 On all nodes, install Ubuntu and the python-oq package as described in [Ubuntu 12.04](https://github.com/gem/oq-engine/wiki/Ubuntu-12.04 )
 
-One the master node also install postgres, 
-
 ## Overall architecture 
+The nodes must be able to communicate with a Redis Key-Value store, a PostresSQL database and a RabbitMQ server.
+It is possible to install and deploy all three services on a single master server, or each on a separate dedicated server.
 
 https://github.com/gem/oq-engine/wiki/GEM-IT-System-Architecture
 
 ## Postgres configuration
-The worker nodes must be able to access the Postgres database.  The default Postgres configuration does not permit access from other machines, the file /etc/postgresql/9.1/main/pg_hba.conf should be modified to allow access to the "openquake" database from the worker nodes:  
+The default Postgres configuration does not permit access from other machines: the file /etc/postgresql/9.1/main/pg_hba.conf should be modified to allow access to the "openquake" database from the worker nodes, an example excerpt follows:  
 
 <pre>
 host   openquake   oq_admin        192.168.10.0/8 md5
@@ -21,14 +20,60 @@ host   openquake   oq_reslt_writer 192.168.10.0/8 md5
 </pre>
 
 ## Redis configuration
-The "bind" parameter /etc/redis/redis.conf should be set to the IP Address of the interface on which to accept incoming connections.  
+By default, Redis does not permit access from other machines. The "bind" parameter in the /etc/redis/redis.conf file should be either:
+  * set to the IP Address of the interface on which to accept incoming connections.  
+  * commented or not preset so that Redis listens for connections on all interfaces
 
-## Worker node Configuration Files
+The /etc/redis/redis.conf file should also be edited to set the timeout parameter to 0.  (See [https://bugs.launchpad.net/openquake/+bug/907760](https://bugs.launchpad.net/openquake/+bug/907760) for details).
+<pre>
+timeout=0
+</pre>
 
-The following files should be modified to refer to the master server:
-openquake.cfg, celeryconfig.py, and openquake/settings.py
+See also security considerations below.
+
+## OpenQuake engine Worker node Configuration Files
+On all worker nodes, the following files should be modified to refer to the Postres, Redis and Rabbit servers:
+
+/etc/openquake/openquake.cfg:
+<pre>
+[kvs]
+port = 6379
+# replace localhost with hostname for Redis KVS
+host = localhost
+# Ensure that cache_connections is set to true for multi-node installations
+cache_connections = true
+
+[amqp]
+# Replace localhost with hostname for RabbitMQ
+host = localhost
+port = 5672
+
+# See the RabbitMQ "Access Control" page for details of the vhost parameter
+# http://www.rabbitmq.com/access-control.html
+vhost = /
+
+[database]
+name = openquake
+# replace localhost with the hostname for the Postgres DB
+host = localhost
+port = 5432
+
+[nfs]
+# Set this variable to the path of a shared directory where worker nodes can write results
+base_dir = /var/lib/openquake
+</pre>
+NOTE that the /etc/openquake/openquake.cfg file can be overridden by an openquake.cfg file in the current working directory.
+
+/usr/share/pyshared/openquake/settings.py:
+<pre>
+# replace localhost with the hostname for the Postgres database
+         'HOST': 'localhost',
+</pre>
 
 ## Network and security considerations
 
 The worker nodes should be isolated from the external network using either a dedicated internal network or a firewall.
 Additionally, access to the redis, rabbit, and postgres ports should be limited (again by internal LAN or firewall) so that external traffic is excluded.
+
+## Running calculations
+Run celeryd on all of the worker nodes, and openquake on the master node.
