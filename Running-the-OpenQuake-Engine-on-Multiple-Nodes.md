@@ -76,9 +76,8 @@ port = 5432
 [nfs]
 # Set this variable to the path of a shared directory where worker nodes can write results
 base_dir = /var/lib/openquake
-
-
 </pre>
+
 NOTE that the /etc/openquake/openquake.cfg file can be overridden by an openquake.cfg file in the current working directory.
 
 /usr/share/pyshared/openquake/settings.py:
