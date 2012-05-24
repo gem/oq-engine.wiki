@@ -28,6 +28,12 @@ By default Postres allows a maximum of 100 simultaneous connections.  By default
 
 Note that changing max_connections may also imply operating-system level changes, please see [http://www.postgresql.org/docs/current/static/kernel-resources.html](http://www.postgresql.org/docs/current/static/kernel-resources.html) for details.
 
+/etc/postgresql/9.1/main/postgresql.conf
+<pre>
+# This value should be at least the number of worker cores
+max_connections = 100
+</pre>
+
 ## Redis configuration
 By default, Redis does not permit access from other machines. The "bind" parameter in the /etc/redis/redis.conf file should be either:
   * set to the IP Address of the interface on which to accept incoming connections.  
