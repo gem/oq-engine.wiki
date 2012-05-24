@@ -13,7 +13,6 @@ For tests which take a long a time to run, we have a special Jenkins configurati
 
 See:
 
-[Long-running test server config](https://github.com/gem/oq-engine/wiki/Continuous-Integration-setup-for-long-running-tests)
+[Long-running test server config](https://github.com/gem/oq-engine/wiki/Continuous-integration-environment-for-long-running-tests)
 
 [Long-running test Jenkins dashboard](http://ci.openquake.org/job/oq-engine-LRT/)
-
