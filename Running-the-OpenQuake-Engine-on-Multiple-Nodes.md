@@ -19,6 +19,15 @@ host   openquake   oq_job_superv   192.168.10.0/8 md5
 host   openquake   oq_reslt_writer 192.168.10.0/8 md5
 </pre>
 
+The Postgres manual describes a number of runtime configuration paramaters that may need to be adjusted depending on your cluster configuration:
+
+### max_connections 
+* See [http://www.postgresql.org/docs/current/static/runtime-config-connection.html#GUC-MAX-CONNECTIONS](http://www.postgresql.org/docs/current/static/runtime-config-connection.html#GUC-MAX-CONNECTIONS)
+
+By default Postres allows a maximum of 100 simultaneous connections.  By default celery will create a worker process for each available core - so max_connections should be at least the number of available worker cores.  
+
+Note that changing max_connections may also imply operating-system level changes, please see [http://www.postgresql.org/docs/current/static/kernel-resources.html](http://www.postgresql.org/docs/current/static/kernel-resources.html) for details.
+
 ## Redis configuration
 By default, Redis does not permit access from other machines. The "bind" parameter in the /etc/redis/redis.conf file should be either:
   * set to the IP Address of the interface on which to accept incoming connections.  
@@ -61,6 +70,8 @@ port = 5432
 [nfs]
 # Set this variable to the path of a shared directory where worker nodes can write results
 base_dir = /var/lib/openquake
+
+
 </pre>
 NOTE that the /etc/openquake/openquake.cfg file can be overridden by an openquake.cfg file in the current working directory.
 
@@ -68,6 +79,18 @@ NOTE that the /etc/openquake/openquake.cfg file can be overridden by an openquak
 <pre>
 # replace localhost with the hostname for the Postgres database
          'HOST': 'localhost',
+</pre>
+
+### Java memory
+For large Hazard calculations the Java based OpenSHA library may require more RAM both on the master 
+and worker nodes.  A sensible starting value for the worker nodes might be the amount of RAM available
+for each worker core.  If the master node also hosts Redis and Postgres, a sensible start value might be half the available RAM.  
+
+/etc/openquake/openquake.cfg:
+<pre>
+[java]
+# JVM max. memory size (in MB) to be used (per celery worker process!)
+max_mem = 768
 </pre>
 
 ## Network and security considerations
