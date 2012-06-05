@@ -19,7 +19,17 @@ To set up ci2.openquake.org to run long running tests, the following steps were 
 
 - Install git and a few other dependencies for running oq-engine tests:
 
-`sudo apt-get install git python-guppy python-mock python-nose openjdk-6-jdk ant libemma-java junit4`
+`sudo apt-get install git python-guppy python-mock python-nose openjdk-6-jdk ant libemma-java junit4 python-pip`
+
+- Install `virtualenv` and `virtualenvwrapper`:
+
+`sudo pip install virtualenv virtualenvwrapper`
+
+Note: At the time of this document was created, ci2.openquake.org had the following virtualenv package versions installed (these were the latest available at the time). Different versions of these packages may warrant minor tweaks the build script in Jenkins.
+
+`virtualenv==1.7.1.2`
+
+`virtualenvwrapper==3.4`
 
 - Clone the oq-engine repo to the current dir:
 
