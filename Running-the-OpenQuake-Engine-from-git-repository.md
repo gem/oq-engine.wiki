@@ -10,10 +10,12 @@ sudo apt-get install python-guppy python-mock
 </pre>
 
 ## Clone the git repository
-clone the repository:
+We can now clone the git repository.  If you are not intending to change the source code and contribute changes, it is sufficient to clone the master repository:
 <pre>
 git clone --recursive https://github.com/gem/oq-engine.git
 </pre>
+Developers should instead clone a fork of the git repository using a ssh key as described [in this Github article](https://help.github.com/articles/fork-a-repo).
+
 
 Then install the guppy and mock python packages:
 
