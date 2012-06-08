@@ -4,8 +4,8 @@
 On all nodes, install Ubuntu and the python-oq package as described in [Ubuntu 12.04](https://github.com/gem/oq-engine/wiki/Ubuntu-12.04 )
 
 ## Overall architecture 
-The nodes must be able to communicate with a Redis Key-Value store, a PostresSQL database and a RabbitMQ server.
-It is possible to install and deploy all three services on a single master server, or each on a separate dedicated server.
+The nodes must all be able to communicate with a single Redis Key-Value store, a single PostresSQL database and a single RabbitMQ server.
+One common configuration is to install and deploy all three services on a single "master" server, but other configurations are possible.  It is not necessary and not normally recommended to install redis, postres or RabbitMQ on the worker nodes.
 
 https://github.com/gem/oq-engine/wiki/GEM-IT-System-Architecture
 
