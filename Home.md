@@ -12,6 +12,7 @@ OpenQuake software provides calculation and assessment of seismic hazard, risk a
     * [Installation](https://github.com/gem/oq-engine/wiki/Installation)
         * [Ubuntu 11.10](https://github.com/gem/oq-engine/wiki/Ubuntu-11.10)
         * [Ubuntu 12.04](https://github.com/gem/oq-engine/wiki/Ubuntu-12.04)
+        * [Linux Cluster](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-on-Multiple-Nodes)
         * [Mac OSX (Workaround)](https://github.com/gem/oq-engine/wiki/Mac-OS-X)
         * [Windows OS (Workaround)](https://github.com/gem/oq-engine/wiki/Windows-OS)
         * [Legacy-Installations (not supported)](https://github.com/gem/oq-engine/wiki/Legacy-Installation)
