@@ -51,7 +51,7 @@ Please change to the `/usr/openquake` directory and run one of the demonstration
 <pre>
 cd /usr/openquake
 celeryd &
-openquake --config_file demos/simple_fault_demo_hazard/config.gem --output_type=xml
+openquake --config_file=demos/simple_fault_demo_hazard/config.gem --output_type=xml
 </pre>
 
 If all went well you should see the following files after the job completes
