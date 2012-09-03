@@ -2,6 +2,8 @@
 
 OpenQuake software provides calculation and assessment of seismic hazard, risk and decision-making tools via the data, methods and standards that are being developed by **<a href="http://www.globalquakemodel.org" target="_blank">GEM</a>** (Global Earthquake Model) and its collaborators on global and regional scale. Within this wiki you can find:
 
+* **[Glossary of Terms](https://github.com/gem/oq-engine/wiki/Glossary-of-Terms)**
+
 * **[Documentation](https://github.com/gem/oq-engine/wiki/Documentation)**
     * [Source Code](https://github.com/gem/oq-engine/wiki/Source-Code)
         * [Committing code](https://github.com/gem/oq-engine/wiki/Source-Code)
