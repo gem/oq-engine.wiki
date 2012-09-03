@@ -1,1 +1,0 @@
-This page has moved here: http://openquake.org/oats-user-guide/
