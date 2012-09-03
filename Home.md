@@ -27,7 +27,7 @@ You can find more infrormation about the project at **<a href="http://openquake.
   * [Windows OS (Virtual Machine)](https://github.com/gem/oq-engine/wiki/Windows-OS)
   * [Legacy-Installations (not supported)](https://github.com/gem/oq-engine/wiki/Legacy-Installation)
 * **[Running OpenQuake](https://github.com/gem/oq-engine/wiki/Running-OpenQuake)**
-* **<a href="https://github.com/gem/oq-engine/wiki/Using-OpenQuake-with-Cloud-Computing"> OpenQuake Alpha Testing Service</a>**
+* **[OpenQuake Alpha Testing Service](http://openquake.org/oats-user-guide/)**
 * **[FAQ](https://github.com/gem/oq-engine/wiki/FAQ)**
 
 ### For Developers
