@@ -9,10 +9,15 @@ You can find more infrormation about the project at **<a href="http://openquake.
 ### General Information
 
 * **[Glossary of Terms](https://github.com/gem/oq-engine/wiki/Glossary-of-Terms)**
+* **[FAQ](https://github.com/gem/oq-engine/wiki/FAQ)**
+* **Calculators**
+  * Hazard
+    * Classical PSHA (cPSHA)
+    * Event-Based Probabilistic (ePSHA)
 
 ### For Users
 
-* **[Installation](https://github.com/gem/oq-engine/wiki/Installation)**
+* **Installation**
 
   Below you will find guides for installing the OpenQuake Engine on various platforms.
 
@@ -25,8 +30,7 @@ You can find more infrormation about the project at **<a href="http://openquake.
   * [Windows OS (Virtual Machine)](https://github.com/gem/oq-engine/wiki/Windows-OS)
   * [Legacy-Installations (not supported)](https://github.com/gem/oq-engine/wiki/Legacy-Installation)
 * **[Running OpenQuake](https://github.com/gem/oq-engine/wiki/Running-OpenQuake)**
-* **[OpenQuake Alpha Testing Service](http://openquake.org/oats-user-guide/)**
-* **[FAQ](https://github.com/gem/oq-engine/wiki/FAQ)**
+* **[OpenQuake Alpha Testing Service (OATS)](http://openquake.org/oats-user-guide/)**
 
 ### For Developers
 
