@@ -108,7 +108,7 @@ To compute mean curves, set the following config file parameter:
 
 To turn this feature off, simply set the parameter to `false`.
 
-To compute quantile curves, set the following config file parameter, specify 1 or more quantile levels (in the range [0.0, 1.0]):
+To compute quantile curves, set the following config file parameter to specify one or more quantile levels (in the range [0.0, 1.0]):
 
 <pre>quantile_hazard_curves = 0.15, 0.85</pre>
 
