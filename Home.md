@@ -9,6 +9,8 @@ To get involved in OpenQuake, please join us on IRC (irc.freenode.net) in the #o
 You can find more infrormation about the project at **<a href="http://openquake.org" target="_blank">OpenQuake.org</a>**
 
 * **[Glossary of Terms](https://github.com/gem/oq-engine/wiki/Glossary-of-Terms)**
+* **[Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)**
+* **[Development Philosophy and Coding Guidelines](https://github.com/gem/oq-engine/wiki/Development-Philosophy-and-Coding-Guidelines)**
 
 * **[Documentation](https://github.com/gem/oq-engine/wiki/Documentation)**
     * [Source Code](https://github.com/gem/oq-engine/wiki/Source-Code)
