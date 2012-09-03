@@ -5,7 +5,7 @@ On all nodes, install Ubuntu and the python-oq package as described in [Ubuntu 1
 
 ## Overall architecture 
 The nodes must all be able to communicate with a single Redis Key-Value store, a single PostresSQL database and a single RabbitMQ server.
-One common configuration is to install and deploy all three services on a single "master" server, but other configurations are possible.  It is not necessary and not normally recommended to install redis, postres or RabbitMQ on the worker nodes.
+One common configuration is to install and deploy all three services on a single "control node" server, but other configurations are possible.  It is not necessary and not normally recommended to install redis, postres or RabbitMQ on the worker nodes.
 
 https://github.com/gem/oq-engine/wiki/GEM-IT-System-Architecture
 
@@ -87,9 +87,9 @@ NOTE that the /etc/openquake/openquake.cfg file can be overridden by an openquak
 </pre>
 
 ### Java memory
-For large Hazard calculations the Java based OpenSHA library may require more RAM both on the master 
+For large Hazard calculations the Java based OpenSHA library may require more RAM both on the control node 
 and worker nodes.  A sensible starting value for the worker nodes might be the amount of RAM available
-for each worker core.  If the master node also hosts Redis and Postgres, a sensible start value might be half the available RAM.  
+for each worker core.  If the control node also hosts Redis and Postgres, a sensible start value might be half the available RAM.  
 
 /etc/openquake/openquake.cfg:
 <pre>
@@ -107,6 +107,6 @@ It is not recommended to run the Celery daemon as root (please see this
 [FAQ entry](http://ask.github.com/celery/faq.html#is-it-safe-to-run-celeryd-as-root) )
 
 ## Running calculations
-Run celeryd on all of the worker nodes, and openquake on the master node.
+Run celeryd on all of the worker nodes, and openquake on the control node.
 
 If using upstart (or similar) to execute celeryd at boot time please ensure that celery is not run as the root user.
