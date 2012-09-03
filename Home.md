@@ -8,6 +8,12 @@ To get involved in OpenQuake, please join us on IRC (irc.freenode.net) in the #o
 
 You can find more infrormation about the project at **<a href="http://openquake.org" target="_blank">OpenQuake.org</a>**
 
+### General Information
+
+* **[Glossary of Terms](https://github.com/gem/oq-engine/wiki/Glossary-of-Terms)**
+
+### For Users
+
 * **[Installation](https://github.com/gem/oq-engine/wiki/Installation)**
 
   Below you will find guides for installing the OpenQuake Engine on various platforms.
@@ -20,23 +26,19 @@ You can find more infrormation about the project at **<a href="http://openquake.
   * [Mac OSX (Virtual Machine)](https://github.com/gem/oq-engine/wiki/Mac-OS-X)
   * [Windows OS (Virtual Machine)](https://github.com/gem/oq-engine/wiki/Windows-OS)
   * [Legacy-Installations (not supported)](https://github.com/gem/oq-engine/wiki/Legacy-Installation)
-* [Running OpenQuake](https://github.com/gem/oq-engine/wiki/Running-OpenQuake)
-* [FAQ](https://github.com/gem/oq-engine/wiki/FAQ)
-* **[Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)**
-* **[Development Philosophy and Coding Guidelines](https://github.com/gem/oq-engine/wiki/Development-Philosophy-and-Coding-Guidelines)**
+* **[Running OpenQuake](https://github.com/gem/oq-engine/wiki/Running-OpenQuake)**
+* **<a href="https://github.com/gem/oq-engine/wiki/Using-OpenQuake-with-Cloud-Computing"> OpenQuake Alpha Testing Service</a>**
+* **[FAQ](https://github.com/gem/oq-engine/wiki/FAQ)**
 
+### For Developers
+
+* **[Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)**
+* **[Source Code/API Documentation](http://docs.openquake.org/openquake/python/)**
+* **[Development Philosophy and Coding Guidelines](https://github.com/gem/oq-engine/wiki/Development-Philosophy-and-Coding-Guidelines)**
 * **[Calculation Workflow](https://github.com/gem/oq-engine/wiki/Calculation-Workflow)**
 
+* [Code Guidelines (out of date, needs revision)](https://github.com/gem/oq-engine/wiki/Code-Guidelines)
+
 * **[Documentation](https://github.com/gem/oq-engine/wiki/Documentation)**
-    * [Source Code](https://github.com/gem/oq-engine/wiki/Source-Code)
-        * [Committing code](https://github.com/gem/oq-engine/wiki/Source-Code)
-    * [Code Guidelines](https://github.com/gem/oq-engine/wiki/Code-Guidelines)
-        * [Source Code Guidlines](https://github.com/gem/oq-engine/wiki/Code-Guidelines)
-        * [Source Code Documentation](https://github.com/gem/oq-engine/wiki/Code-Guidelines)
-        * [Code Test Coverage](https://github.com/gem/oq-engine/wiki/Code-Guidelines)
 
-* **<a href="http://docs.openquake.org/openquake/python/" target="blank">Current source code documentation</a>**
 * **[Continuous integration and test](https://github.com/gem/oq-engine/wiki/Continuous-integration-environment)**
-* **<a href="https://github.com/gem/oq-engine/wiki/Using-OpenQuake-with-Cloud-Computing"> OpenQuake Alpha Testing Service</a>**
-
-* **[Glossary of Terms](https://github.com/gem/oq-engine/wiki/Glossary-of-Terms)**
