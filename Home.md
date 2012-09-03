@@ -12,7 +12,7 @@ You can find more infrormation about the project at **<a href="http://openquake.
 * **[FAQ](https://github.com/gem/oq-engine/wiki/FAQ)**
 * **Calculators**
   * Hazard
-    * Classical PSHA (cPSHA)
+    * [Classical PSHA (cPSHA)](https://github.com/gem/oq-engine/wiki/Classical-PSHA-Hazard-Calculator)
     * Event-Based Probabilistic (ePSHA)
 
 ### For Users
