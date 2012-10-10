@@ -32,7 +32,7 @@ tar -cvf my_calc.tgz my_calc_dir/
 
 then pull the file onto your computer, open a terminal session on your computer, navigate to an appropriate working directory and pull the file over with:
 <pre>
-scp vsilva@172.16.10.35:my_calc.tgz .
+scp _myuser_@_myserver:my_calc_.tgz .
 </pre>
 extract the file by running:
 <pre>
