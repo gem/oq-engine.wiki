@@ -39,8 +39,8 @@ extract the file by running:
 tar -xf my_calc.tgz
 </pre>
 
-then open the shapefile in QGIS and clean it up so that you only have the one calculation you want (the bump above will give you the whole DB table). You will now need to know the Job number and the corresponding calculation output ID for the calculation you ran.  
+then open the shapefile in QGIS and clean it up so that you only have the one calculation you want (the bump above will give you the whole DB table). You will now need to know the Job number and the corresponding calculation output ID for the calculation you ran. See the database documentation here: https://github.com/gem/oq-engine/wiki/OpenQuake-database-schema-diagrams
 
-the in QGIS or in terminal run the gdal_rasterizer with:
-
-gdal_rasterize -a GROUND_MOT -ts 90 90 -l gmf_data  gmf_data.shp rup1_vs760_BA_gmf_test.tif
+Once your shapefile is limited to the calculation you are interested in, in QGIS or in terminal convert the shapefile to a geotiff. In QGIS from the top menu select: Raster - Conversion - Rasterize. Or in the terminal you can run the gdal_rasterize with:
+<pre>
+gdal_rasterize -a <the meaningful shape file attribute>  -ts 90 90 -l <layer name> <shapefile name> <output file name> </pre>
