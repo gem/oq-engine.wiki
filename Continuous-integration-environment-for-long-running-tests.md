@@ -56,7 +56,7 @@ Note: At the time of this document was created, ci2.openquake.org had the follow
 
 `sudo /etc/init.d/postgresql restart`
 
-- Due to this [bug](https://bugs.launchpad.net/openquake/+bug/911714), apply this [patch](https://code.djangoproject.com/attachment/ticket/16778/postgis-adapter-2.patch). This should not be an issue with Ubuntu 12.04 / Django 1.4.
+- Due to this [bug](https://bugs.launchpad.net/openquake/+bug/911714), apply this [patch](https://code.djangoproject.com/attachment/ticket/16778/postgis-adapter-2.patch).
 
 - As `jenkins@ci2.openquake.org`:
 
