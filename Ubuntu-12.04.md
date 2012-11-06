@@ -2,7 +2,6 @@ The 0.7.0 package can be installed on Ubuntu 12.04 LTS as follows:
 <pre>
 sudo apt-get install python-software-properties
 sudo add-apt-repository ppa:openquake/ppa
-sudo add-apt-repository ppa:openquake/12.04
 sudo apt-get update
 sudo apt-get install python-oq
 </pre>
