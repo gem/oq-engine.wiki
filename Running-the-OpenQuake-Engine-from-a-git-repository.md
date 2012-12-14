@@ -31,10 +31,37 @@ sudo pip install git+git://github.com/gem/nhlib.git --no-deps
 
 <pre>
 git clone https://github.com/gem/nhlib.git
-export PYTHONPATH=.:$(pwd)/nhlib
 </pre>
 
 If you would like to compile the NHLIB C-extensions, please read [these instructions](https://github.com/gem/nhlib/wiki/Installing-C-extensions-from-git-repository).
+
+## Clone the risklib and nrml repositories
+<pre>
+git clone https://github.com/gem/oq-risklib.git
+git clone https://github.com/gem/nrml.git
+</pre>
+
+## Set the PYTHONPATH
+
+You should now set the PYTHONPATH environment variable to allow Python to find the OpenQuake engine and libraries.  If you installed the nhlib via pip:
+
+<pre>
+export PYTHONPATH=.:$(pwd)/nrml:$(pwd)/oq-risklib:$(pwd)/oq-engine
+</pre>
+
+If you used git clone:
+
+<pre>
+export PYTHONPATH=.:$(pwd)/nrml:$(pwd)/nhlib:$(pwd)/oq-risklib:$(pwd)/oq-engine
+</pre>
+
+The PYTHONPATH must be set before running the openquake engine, if you expect
+to use the version from the git repository by default, you may want to save
+this configuration in your .bashrc:
+
+<pre>
+echo "export PYTHONPATH=$PYTHONPATH" >> ~/.bashrc
+</pre>
 
 ## Enter the OpenQuake engine directory
 The remaining commands should be executed from the oq-engine git repository
