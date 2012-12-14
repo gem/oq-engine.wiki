@@ -34,6 +34,8 @@ git clone https://github.com/gem/nhlib.git
 export PYTHONPATH=.:$(pwd)/nhlib
 </pre>
 
+If you would like to compile the NHLIB C-extensions, please read [these instructions](https://github.com/gem/nhlib/wiki/Installing-C-extensions-from-git-repository).
+
 ## Enter the OpenQuake engine directory
 The remaining commands should be executed from the oq-engine git repository
 <pre>
