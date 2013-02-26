@@ -19,31 +19,31 @@ Developers should instead clone a fork of the git repository using a ssh key as 
 
 Then install the guppy and mock python packages:
 
-Then you will need to install the NHLIB in one of two ways:
+Then you will need to install the OpenQuake Hazard Library in one of two ways:
 
-## Alternative 1: Install NHLIB with pip
-This requires root access to the machine but makes the NHLIB available to all users without requiring any changes to the <code>PYTHONPATH</code> environment variable:
+## Alternative 1: Install `oq-hazardlib` with pip
+This requires root access to the machine but makes the `oq-hazardlib` available to all users without requiring any changes to the <code>PYTHONPATH</code> environment variable:
 <pre>
-sudo pip install git+git://github.com/gem/nhlib.git --no-deps
+sudo pip install git+git://github.com/gem/oq-hazardlib.git --no-deps
 </pre>
 
-## Alternative 2: Clone NHLIB git repository and update <code>PYTHONPATH</code>
+## Alternative 2: Clone `oq-hazardlib` git repository and update <code>PYTHONPATH</code>
 
 <pre>
-git clone https://github.com/gem/nhlib.git
+git clone https://github.com/gem/oq-hazardlib.git
 </pre>
 
-If you would like to compile the NHLIB C-extensions, please read [these instructions](https://github.com/gem/nhlib/wiki/Installing-C-extensions-from-git-repository).
+If you would like to compile the `oq-hazardlib` C-extensions, please read [these instructions](https://github.com/gem/oq-hazardlib/wiki/Installing-C-extensions-from-git-repository).
 
-## Clone the risklib and nrml repositories
+## Clone the `oq-risklib` and `oq-nrmllib` repositories
 <pre>
 git clone https://github.com/gem/oq-risklib.git
-git clone https://github.com/gem/nrml.git
+git clone https://github.com/gem/oq-nrmllib.git
 </pre>
 
 ## Set the PYTHONPATH
 
-You should now set the PYTHONPATH environment variable to allow Python to find the OpenQuake engine and libraries.  If you installed the nhlib via pip:
+You should now set the PYTHONPATH environment variable to allow Python to find the OpenQuake engine and libraries.  If you installed the `oq-hazardlib` via pip:
 
 <pre>
 export PYTHONPATH=.:$(pwd)/nrml:$(pwd)/oq-risklib:$(pwd)/oq-engine
@@ -52,7 +52,7 @@ export PYTHONPATH=.:$(pwd)/nrml:$(pwd)/oq-risklib:$(pwd)/oq-engine
 If you used git clone:
 
 <pre>
-export PYTHONPATH=.:$(pwd)/nrml:$(pwd)/nhlib:$(pwd)/oq-risklib:$(pwd)/oq-engine
+export PYTHONPATH=.:$(pwd)/nrml:$(pwd)/oq-hazardlib:$(pwd)/oq-risklib:$(pwd)/oq-engine
 </pre>
 
 The PYTHONPATH must be set before running the openquake engine, if you expect
@@ -72,7 +72,7 @@ cd oq-engine
 ## Update DB Schema
 The first time you run openquake from the git repository you should update the Postgres "openquake" database schema.  Note that this will remove the contents of the existing database, so a backup should be performed if necessary <b>before</b> the schema is updated.  To update the schema, run the following command:
 <pre>
-sudo -u postgres ./bin/create_oq_schema \
+sudo -u postgres ./bin/oq_create_db \
  --db-user=postgres \
  --db-name=openquake \
  --schema-path=openquake/db/schema
