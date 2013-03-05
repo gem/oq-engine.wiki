@@ -36,7 +36,7 @@ You can find more infrormation about the project at **<a href="http://openquake.
 ### For Developers
 
 * **[Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)**
-* **[Source Code/API Documentation](http://docs.openquake.org/openquake/python/)**
+* **[Source Code/API Documentation](http://docs.openquake.org/oq-engine/)**
 * **[Development Philosophy and Coding Guidelines](https://github.com/gem/oq-engine/wiki/Development-Philosophy-and-Coding-Guidelines)**
 * **[Implementing a new calculator](https://github.com/gem/oq-engine/wiki/Implementing-a-new-calculator)**
 * **[Calculation Workflow](https://github.com/gem/oq-engine/wiki/Calculation-Workflow)**
