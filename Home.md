@@ -40,9 +40,5 @@ You can find more infrormation about the project at **<a href="http://openquake.
 * **[Development Philosophy and Coding Guidelines](https://github.com/gem/oq-engine/wiki/Development-Philosophy-and-Coding-Guidelines)**
 * **[Implementing a new calculator](https://github.com/gem/oq-engine/wiki/Implementing-a-new-calculator)**
 * **[Calculation Workflow](https://github.com/gem/oq-engine/wiki/Calculation-Workflow)**
-
-* [Code Guidelines (out of date, needs revision)](https://github.com/gem/oq-engine/wiki/Code-Guidelines)
-
-* **[Documentation](https://github.com/gem/oq-engine/wiki/Documentation)**
-
 * **[Continuous integration and test](https://github.com/gem/oq-engine/wiki/Continuous-integration-environment)**
+* [Code Guidelines (out of date, needs revision)](https://github.com/gem/oq-engine/wiki/Code-Guidelines)
