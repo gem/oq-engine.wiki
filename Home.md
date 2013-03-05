@@ -29,7 +29,8 @@ You can find more infrormation about the project at **<a href="http://openquake.
   * [Mac OSX (Virtual Machine)](https://github.com/gem/oq-engine/wiki/Mac-OS-X)
   * [Windows OS (Virtual Machine)](https://github.com/gem/oq-engine/wiki/Windows-OS)
   * [Legacy-Installations (not supported)](https://github.com/gem/oq-engine/wiki/Legacy-Installation)
-* **[Running OpenQuake](https://github.com/gem/oq-engine/wiki/Running-OpenQuake)**
+* **[Running the OpenQuake Engine](https://github.com/gem/oq-engine/wiki/Running-OpenQuake)**
+* **[Running the OpenQuake Engine from Source Code](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-from-source-code)
 * **[OpenQuake Alpha Testing Service (OATS)](http://openquake.org/oats-user-guide/)**
 
 ### For Developers
