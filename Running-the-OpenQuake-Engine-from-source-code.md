@@ -63,6 +63,11 @@ curl -O https://code.djangoproject.com/raw-attachment/ticket/16778/postgis-adapt
 patch /usr/lib/python2.7/dist-packages/django/contrib/gis/db/backends/postgis/adapter.py ./postgis-adapter-2.patch
 </pre>
 
+If Django is not installed to `/usr/lib/python2.7/dist-packages`, you can try this instead:
+<pre>
+patch `python -c "import django; from os import path; print path.dirname(django.__file__)"`/contrib/gis/db/backends/postgis/adapter.py ./postgis-adapter-2.patch
+</pre>
+
 For more information, see: https://bugs.launchpad.net/openquake/+bug/911714
 
 ## Run OQ Engine, without calculation parallelization
