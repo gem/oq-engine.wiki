@@ -1,6 +1,6 @@
 * [About](https://github.com/gem/oq-engine/wiki/About)
 * [FAQ](https://github.com/gem/oq-engine/wiki/FAQ)
-* [Install (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki)
+* [Install (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine)
 * [Install (Ubuntu 12.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code)
 * [Source Code/API Documentation](http://docs.openquake.org/oq-engine/)
 * [Running OQ Engine on a cluster](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-on-Multiple-Nodes)
