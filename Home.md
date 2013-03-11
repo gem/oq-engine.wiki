@@ -8,7 +8,6 @@
 ### For Users
 
 * [Running the OpenQuake Engine](https://github.com/gem/oq-engine/wiki/Running-OpenQuake)
-* [OpenQuake Alpha Testing Service (OATS)](http://openquake.org/oats-user-guide/)
 * Hazard Calculators:
   * [Classical PSHA (cPSHA)](https://github.com/gem/oq-engine/wiki/Classical-PSHA-Hazard-Calculator)
 
