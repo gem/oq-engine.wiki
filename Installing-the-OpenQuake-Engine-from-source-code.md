@@ -22,10 +22,10 @@ sudo apt-get install python-guppy python-mock
 ## Get the source code from git
 You'll now need to clone four source code package from git, including the OQ Engine itself. Change directory to someplace where you want to store the source code (somewhere in `/home/yourname` or `/usr/local/src/`, for example), then:
 <pre>
-git clone git://github.com/gem/oq-engine.git
-git clone git://github.com/gem/oq-hazardlib.git
-git clone git://github.com/gem/oq-risklib.git
-git clone git://github.com/gem/oq-nrmllib.git
+git clone https://github.com/gem/oq-engine.git
+git clone https://github.com/gem/oq-hazardlib.git
+git clone https://github.com/gem/oq-risklib.git
+git clone https://github.com/gem/oq-nrmllib.git
 </pre>
 
 If you're planning on modifying your own copy of the code, you'll want to clone from your own fork instead.
