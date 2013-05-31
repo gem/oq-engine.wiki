@@ -15,7 +15,7 @@ sudo patch /usr/lib/python2.7/dist-packages/django/contrib/gis/db/backends/postg
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the package. There are several demo calculations located in `/usr/openquake/engine/demos`. Example:
 <pre>
-openquake --run-hazard=/usr/openquake/engine/demos/simple_fault_demo_hazard/job.ini --no-distribute
+openquake --run-hazard=/usr/openquake/engine/demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini --no-distribute
 </pre>
 
 The output should look something like this:
@@ -66,7 +66,7 @@ celeryd &
 
 Then run `openquake` without the `--no-distribute` option:
 <pre>
-openquake --run-hazard=/usr/openquake/engine/demos/simple_fault_demo_hazard/job.ini
+openquake --run-hazard=/usr/openquake/engine/demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini
 </pre>
 
 ## More commands
