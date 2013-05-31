@@ -20,42 +20,54 @@ openquake --run-hazard=/usr/openquake/engine/demos/hazard/SimpleFaultSourceClass
 
 The output should look something like this:
 <pre>
-[2013-03-05 11:49:05,991 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  pre_executing (hazard)
-[2013-03-05 11:49:06,331 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  initializing sources
-[2013-03-05 11:49:07,155 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  initializing site model
-[2013-03-05 11:49:07,199 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  initializing realizations
-[2013-03-05 11:49:08,587 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  executing (hazard)
-[2013-03-05 11:49:08,588 #1 1.0.0.127.in-addr.arpa WARNING MainProcess/20223 root] Calculation task distribution is disabled
-[2013-03-05 11:49:24,332 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  > hazard  94% complete
-[2013-03-05 11:49:24,606 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  > hazard  97% complete
-[2013-03-05 11:49:24,935 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  > hazard  99% complete
-[2013-03-05 11:49:25,003 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  calculation 100% complete
-[2013-03-05 11:49:25,015 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  post_executing (hazard)
-[2013-03-05 11:49:25,107 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  post_processing (hazard)
-[2013-03-05 11:49:25,371 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  export (hazard)
-[2013-03-05 11:49:25,383 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  clean_up (hazard)
-[2013-03-05 11:49:25,403 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  complete (hazard)
-Job 1 ran successfully
+[2013-05-31 11:13:32,979 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  pre_executing (hazard)
+[2013-05-31 11:13:33,753 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  initializing sources
+[2013-05-31 11:13:33,815 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  initializing site model
+[2013-05-31 11:13:34,166 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  initializing realizations
+[2013-05-31 11:13:34,352 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  executing (hazard)
+[2013-05-31 11:13:34,354 hazard #1 1.0.0.127.in-addr.arpa WARNING MainProcess/33319 root] Calculation task distribution is disabled
+[2013-05-31 11:14:27,013 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  > hazard 100% complete
+[2013-05-31 11:14:27,364 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  calculation 100% complete
+[2013-05-31 11:14:27,372 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  post_executing (hazard)
+[2013-05-31 11:14:28,613 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  post_processing (hazard)
+[2013-05-31 11:14:28,615 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  building arglist
+[2013-05-31 11:14:28,619 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  spawning 9 tasks of kind hazard_curves_to_hazard_map
+[2013-05-31 11:14:29,965 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  > hazard_curves_to_hazard_map 100% complete
+[2013-05-31 11:14:30,246 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  export (hazard)
+[2013-05-31 11:14:30,261 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  clean_up (hazard)
+[2013-05-31 11:14:30,412 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  complete (hazard)
 Calculation 1 results:
 id | output_type | name
-1 | hazard_curve | hc-rlz-1
+8 | hazard_curve | hc-rlz-1
+10 | hazard_curve | hc-rlz-1
 2 | hazard_curve | hc-rlz-1
-3 | hazard_curve | hc-rlz-2
-4 | hazard_curve | hc-rlz-2
-5 | hazard_curve | mean-curves-SA(0.025)
-6 | hazard_curve | mean-curves-PGA
-7 | hazard_map | hazard-map(0.1)-SA(0.025)-rlz-1
-8 | hazard_map | hazard-map(0.2)-SA(0.025)-rlz-1
-9 | hazard_map | hazard-map(0.1)-PGA-rlz-1
-10 | hazard_map | hazard-map(0.2)-PGA-rlz-1
-11 | hazard_map | hazard-map(0.1)-SA(0.025)-rlz-2
-12 | hazard_map | hazard-map(0.2)-SA(0.025)-rlz-2
-13 | hazard_map | hazard-map(0.1)-PGA-rlz-2
-14 | hazard_map | hazard-map(0.2)-PGA-rlz-2
-15 | hazard_map | hazard-map(0.1)-SA(0.025)-mean
-16 | hazard_map | hazard-map(0.2)-SA(0.025)-mean
-17 | hazard_map | hazard-map(0.1)-PGA-mean
-18 | hazard_map | hazard-map(0.2)-PGA-mean
+3 | hazard_curve | hc-rlz-1
+4 | hazard_curve | hc-rlz-1
+5 | hazard_curve | hc-rlz-1
+6 | hazard_curve | hc-rlz-1
+9 | hazard_curve | hc-rlz-1
+7 | hazard_curve | hc-rlz-1
+1 | hazard_curve_multi | hc-multi-imt-rlz-1
+21 | hazard_map | hazard-map(0.1)-PGV-rlz-1
+22 | hazard_map | hazard-map(0.02)-PGV-rlz-1
+23 | hazard_map | hazard-map(0.1)-SA(0.025)-rlz-1
+24 | hazard_map | hazard-map(0.02)-SA(0.025)-rlz-1
+25 | hazard_map | hazard-map(0.1)-SA(0.2)-rlz-1
+26 | hazard_map | hazard-map(0.02)-SA(0.2)-rlz-1
+27 | hazard_map | hazard-map(0.1)-SA(1.0)-rlz-1
+28 | hazard_map | hazard-map(0.02)-SA(1.0)-rlz-1
+16 | hazard_map | hazard-map(0.02)-SA(2.0)-rlz-1
+11 | hazard_map | hazard-map(0.1)-SA(0.05)-rlz-1
+12 | hazard_map | hazard-map(0.02)-SA(0.05)-rlz-1
+13 | hazard_map | hazard-map(0.1)-SA(0.5)-rlz-1
+14 | hazard_map | hazard-map(0.02)-SA(0.5)-rlz-1
+15 | hazard_map | hazard-map(0.1)-SA(2.0)-rlz-1
+17 | hazard_map | hazard-map(0.1)-PGA-rlz-1
+18 | hazard_map | hazard-map(0.02)-PGA-rlz-1
+19 | hazard_map | hazard-map(0.1)-SA(0.1)-rlz-1
+20 | hazard_map | hazard-map(0.02)-SA(0.1)-rlz-1
+29 | uh_spectra | uhs-(0.1)-rlz-1
+30 | uh_spectra | uhs-(0.02)-rlz-1
 </pre>
 
 ## Run OQ Engine, with calculation parallelization
