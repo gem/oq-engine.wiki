@@ -5,7 +5,6 @@ sudo apt-get install python-software-properties
 sudo add-apt-repository ppa:openquake-automatic-team/latest-master
 sudo apt-get update
 sudo apt-get install python-oq-engine
-echo 'export DJANGO_SETTINGS_MODULE="openquake.engine.settings"' >> ~/.profile
 source ~/.profile
 sudo apt-get install curl
 curl -O https://code.djangoproject.com/raw-attachment/ticket/16778/postgis-adapter-2.patch
