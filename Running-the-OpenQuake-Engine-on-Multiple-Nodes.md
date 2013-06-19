@@ -55,8 +55,6 @@ On all worker nodes, the following files should be modified to refer to the Post
 port = 6379
 # replace localhost with hostname for Redis KVS
 host = localhost
-# Ensure that cache_connections is set to true for multi-node installations
-cache_connections = true
 
 [amqp]
 # Replace localhost with hostname for RabbitMQ
@@ -72,10 +70,6 @@ name = openquake
 # replace localhost with the hostname for the Postgres DB
 host = localhost
 port = 5432
-
-[nfs]
-# Set this variable to the path of a shared directory where worker nodes can write results
-base_dir = /var/lib/openquake
 </pre>
 
 NOTE that the /etc/openquake/openquake.cfg file can be overridden by an openquake.cfg file in the current working directory.
@@ -86,17 +80,6 @@ NOTE that the /etc/openquake/openquake.cfg file can be overridden by an openquak
          'HOST': 'localhost',
 </pre>
 
-### Java memory
-For large Hazard calculations the Java based OpenSHA library may require more RAM both on the control node 
-and worker nodes.  A sensible starting value for the worker nodes might be the amount of RAM available
-for each worker core.  If the control node also hosts Redis and Postgres, a sensible start value might be half the available RAM.  
-
-/etc/openquake/openquake.cfg:
-<pre>
-[java]
-# JVM max. memory size (in MB) to be used (per celery worker process!)
-max_mem = 768
-</pre>
 
 ## Network and security considerations
 
