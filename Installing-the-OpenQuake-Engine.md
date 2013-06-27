@@ -1,15 +1,19 @@
-Here's how to install the latest nightly-built package on Ubuntu 12.04:
 
+Here's how to install the latest official engine package on Ubuntu 12.04:
+
+If you were previously using the nightly builds, first remove the
+nightly builds repository:
 <pre>
-sudo apt-get install python-software-properties
-sudo add-apt-repository ppa:openquake-automatic-team/latest-master
+sudo add-apt-repository -r ppa:openquake-automatic-team/latest-master
+</pre>
+
+The following commands add the official package repository
+<pre>
+sudo add-apt-repository ppa:openquake/ppa
 sudo apt-get update
 sudo apt-get install python-oq-engine
-source ~/.profile
-sudo apt-get install curl
-curl -O https://code.djangoproject.com/raw-attachment/ticket/16778/postgis-adapter-2.patch
-sudo patch /usr/lib/python2.7/dist-packages/django/contrib/gis/db/backends/postgis/adapter.py ./postgis-adapter-2.patch
 </pre>
+
 
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the package. There are several demo calculations located in `/usr/openquake/engine/demos`. Example:
