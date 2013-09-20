@@ -132,7 +132,7 @@ amqplib.client_0_8.exceptions.AMQPChannelException: (406, u"PRECONDITION_FAILED 
 Please download the `exchange-delete` tool and use it to delete the offending exchange as follows:
 
 <pre>
-wget https://raw.github.com/wiki/gem/openquake/exchange-delete
+wget https://raw.github.com/wiki/gem/oq-engine/exchange-delete
 chmod 755 exchange-delete
 ./exchange-delete oq.signalling
 rm exchange-delete
