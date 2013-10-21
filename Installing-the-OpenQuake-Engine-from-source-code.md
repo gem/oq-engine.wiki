@@ -124,7 +124,7 @@ celeryd &
 
 Then run `bin/openquake` without the `--no-distribute` option:
 <pre>
-./bin/openquake --run-hazard=./demos/simple_fault_demo_hazard/job.ini
+./bin/openquake --run-hazard=./demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini
 </pre>
 
 ## More commands
