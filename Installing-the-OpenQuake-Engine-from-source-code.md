@@ -16,7 +16,7 @@ sudo apt-get remove --purge python-oq
 ## Install additional (optional) dependencies
 A few additional (optional) packages are necessary to the run unit tests:
 <pre>
-sudo apt-get install python-guppy python-mock 
+sudo apt-get install python-mock 
 </pre>
 
 ## Get the source code from git
