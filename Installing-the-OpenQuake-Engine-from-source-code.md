@@ -73,7 +73,7 @@ For more information, see: https://bugs.launchpad.net/openquake/+bug/911714
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the source code:
 <pre>
-./bin/openquake --run-hazard=./demos/simple_fault_demo_hazard/job.ini --no-distribute
+./bin/openquake --run-hazard=./demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini  --no-distribute
 </pre>
 
 The output should look something like this:
