@@ -119,7 +119,7 @@ id | output_type | name
 ## Run OQ Engine, with calculation parallelization
 From the root of the `oq-engine` directory, launch celery worker processes like so:
 <pre>
-celeryd &
+celeryd --purge &
 </pre>
 
 Then run `bin/openquake` without the `--no-distribute` option:
