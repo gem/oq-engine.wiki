@@ -1,4 +1,3 @@
-
 Here's how to install the latest official engine package on Ubuntu 12.04:
 
 If you were previously using the nightly builds, first remove the
@@ -76,7 +75,7 @@ id | output_type | name
 ## Run OQ Engine, with calculation parallelization
 From the directory `/usr/openquake/engine`, launch celery worker processes like so:
 <pre>
-celeryd &
+celeryd --purge &
 </pre>
 
 Then run `openquake` without the `--no-distribute` option:
