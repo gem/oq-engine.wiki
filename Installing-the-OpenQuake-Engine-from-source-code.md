@@ -7,7 +7,7 @@ The easiest way to install the primary dependencies for OQ Engine is to install 
 Here's how:
 <pre>
 sudo apt-get install python-software-properties
-sudo add-apt-repository ppa:openquake/ppa
+sudo add-apt-repository ppa:openquake-automatic-team/latest-master
 sudo apt-get update
 sudo apt-get install python-oq-engine
 sudo apt-get remove --purge python-oq.*
@@ -69,6 +69,10 @@ patch `python -c "import django; from os import path; print path.dirname(django.
 </pre>
 
 For more information, see: https://bugs.launchpad.net/openquake/+bug/911714
+
+## Hazardlib speedups
+
+To build the Hazardlib speedups see: https://github.com/gem/oq-hazardlib/wiki/Installing-C-extensions-from-git-repository
 
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the source code:
