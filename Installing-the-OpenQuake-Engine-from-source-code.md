@@ -9,14 +9,14 @@ Here's how:
 sudo apt-get install python-software-properties
 sudo add-apt-repository ppa:openquake/ppa
 sudo apt-get update
-sudo apt-get install python-oq
-sudo apt-get remove --purge python-oq
+sudo apt-get install python-oq-engine
+sudo apt-get remove --purge python-oq.*
 </pre>
 
-## Install additional (optional) dependencies
-A few additional (optional) packages are necessary to the run unit tests:
+## Install additional dependencies
+A few additional packages are necessary if using GIT:
 <pre>
-sudo apt-get install python-mock 
+sudo apt-get install python-mock python-psutil
 </pre>
 
 ## Get the source code from git
