@@ -8,7 +8,7 @@
 * [Development Philosophy and Coding Guidelines](https://github.com/gem/oq-engine/wiki/Development-Philosophy-and-Coding-Guidelines)
 * [Implementing a new calculator](https://github.com/gem/oq-engine/wiki/Implementing-a-new-calculator)
 * [Calculation Workflow](https://github.com/gem/oq-engine/wiki/Calculation-Workflow)
-* [Hardware-Suggestions](https://github.com/gem/oq-engine/wiki/Hardware-Suggestions)
+* [Hardware Suggestions](https://github.com/gem/oq-engine/wiki/Hardware-Suggestions)
 * [Continuous integration and test](https://github.com/gem/oq-engine/wiki/Continuous-integration-environment)
 * [Glossary of Terms](https://github.com/gem/oq-engine/wiki/Glossary-of-Terms)
 
