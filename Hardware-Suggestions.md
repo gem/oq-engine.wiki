@@ -1,6 +1,6 @@
 We are often asked to recommend hardware configurations for servers and clusters to run the OpenQuake engine.  Obviously this depends very much on the calculations one wishes to perform and the available budget, but here we attempt to provide some general advice, please remember "your milage may vary".
 
-> All product and company names are trademarks or registered trademarks of their respective holders. GEM is is not affiliated with and does not endorse any of the products or companies mentioned on this page.
+**All product and company names are trademarks™ or registered trademarks© of their respective holders. GEM is is not affiliated with and does not endorse any of the products or companies mentioned on this page.**
 
 Small "demo" style calculations can run on a laptop or an equivalent cloud server: 8GB of RAM and 4 cores with a 100GB of disk space.  Using >= 7.2k RPM disks or solid-state drives (SSD) will improve performance.
 
