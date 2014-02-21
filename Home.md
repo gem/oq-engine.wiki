@@ -1,7 +1,5 @@
 * [About](https://github.com/gem/oq-engine/wiki/About)
 * [FAQ](https://github.com/gem/oq-engine/wiki/FAQ)
-* [Install (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine)
-* [Install (Ubuntu 12.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code)
 * [Source Code/API Documentation](http://docs.openquake.org/oq-engine/)
 * [Running OQ Engine on a cluster](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-on-Multiple-Nodes)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
@@ -11,6 +9,13 @@
 * [Hardware Suggestions](https://github.com/gem/oq-engine/wiki/Hardware-Suggestions)
 * [Continuous integration and test](https://github.com/gem/oq-engine/wiki/Continuous-integration-environment)
 * [Glossary of Terms](https://github.com/gem/oq-engine/wiki/Glossary-of-Terms)
+
+### Release 1.0
+* [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine)
+
+### Current master
+* [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly)
+* [Installation (Ubuntu 12.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code)
 
 ### Science
 * Hazard Calculators:
