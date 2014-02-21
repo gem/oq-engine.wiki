@@ -1,7 +1,7 @@
 * [About](https://github.com/gem/oq-engine/wiki/About)
 * [FAQ](https://github.com/gem/oq-engine/wiki/FAQ)
 * [Source Code/API Documentation](http://docs.openquake.org/oq-engine/)
-* [Running OQ Engine on a cluster](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-on-Multiple-Nodes)
+
 * [Development Philosophy and Coding Guidelines](https://github.com/gem/oq-engine/wiki/Development-Philosophy-and-Coding-Guidelines)
 * [Implementing a new calculator](https://github.com/gem/oq-engine/wiki/Implementing-a-new-calculator)
 * [Calculation Workflow](https://github.com/gem/oq-engine/wiki/Calculation-Workflow)
@@ -17,6 +17,10 @@
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly)
 * [Installation (Ubuntu 12.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
+
+#### Multiple nodes installation
+
+* [Running OQ Engine on a cluster](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-on-Multiple-Nodes)
 
 ### Science
 * Hazard Calculators:
