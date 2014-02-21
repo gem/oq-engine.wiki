@@ -65,7 +65,10 @@ File "/usr/lib/pymodules/python2.6/redis/client.py", line 62, in connect
 redis.exceptions.ConnectionError: Error 111 connecting localhost:6379. Connection refused.
 </pre>
 
-This is because Redis server is not running. Please look at the "running OpenQuake": https://github.com/gem/oq-engine/wiki/Running-OpenQuake page to learn how to start Redis.
+This is because Redis server is not running. You can start it running
+```bash
+sudo service redis-server start
+```
 
 ***
 **error: [Errno 111] Connection refused**
@@ -89,6 +92,9 @@ File "", line 1, in connect
 error: [Errno 111] Connection refused
 </pre>
 
-This is because RabbitMQ server is not running. Please look at the [running OpenQuake page](https://github.com/gem/oq-engine/wiki/Running-OpenQuake) to learn how to start RabbitMQ.
+This is because RabbitMQ server is not running. You can start it running
+```bash
+sudo service rabbitmq-server start
+``` 
 
 Back to "Wiki Home":https://github.com/gem/oq-engine/wiki
