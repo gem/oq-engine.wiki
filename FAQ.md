@@ -2,7 +2,7 @@
 
 A more detailed stack trace:
 
-<pre>
+```Python
 Traceback (most recent call last):
   File "/usr/bin/openquake", line 9, in <module>
     load_entry_point('openquake==0.8.3', 'console_scripts', 'openquake')()
@@ -33,18 +33,15 @@ Traceback (most recent call last):
   File "/usr/lib/python2.7/dist-packages/django/db/backends/postgresql_psycopg2/base.py", line 44, in execute
     return self.cursor.execute(query, args)
 django.db.utils.DatabaseError: invalid byte sequence for encoding "UTF8": 0x00
-</pre>
+```
 
-This error is related to a bug in Django 1.3.x and requires a patch:
-<pre>
-curl -O https://code.djangoproject.com/raw-attachment/ticket/16778/postgis-adapter-2.patch
-patch /usr/lib/python2.7/dist-packages/django/contrib/gis/db/backends/postgis/adapter.py ./postgis-adapter-2.patch
-</pre>
+This error is related to a bug in Django 1.3.x and requires a custom PostgreSQL configuration. To fix it edit the ```/etc/postgresql/9.1/main/postgresql.conf``` file and set ```standard_conforming_strings``` to **off**:
 
-If Django is not installed to `/usr/lib/python2.7/dist-packages`, you can try this instead:
-<pre>
-patch `python -c "import django; from os import path; print path.dirname(django.__file__)"`/contrib/gis/db/backends/postgis/adapter.py ./postgis-adapter-2.patch
-</pre>
+```standard_conforming_strings = off```
+
+Save and restart PostgreSQL
+
+```bash sudo service postgresql restart```
 
 See also:
 [https://bugs.launchpad.net/openquake/+bug/911714](https://bugs.launchpad.net/openquake/+bug/911714)
@@ -55,7 +52,7 @@ See also:
 
 A more detailed stack trace:
 
-<pre>
+```Python
 File "/usr/lib/pymodules/python2.6/redis/client.py", line 315, in _execute_command
     self.connection.send(command, self)
 File "/usr/lib/pymodules/python2.6/redis/client.py", line 82, in send
@@ -63,7 +60,7 @@ File "/usr/lib/pymodules/python2.6/redis/client.py", line 82, in send
 File "/usr/lib/pymodules/python2.6/redis/client.py", line 62, in connect
     raise ConnectionError(error_message)
 redis.exceptions.ConnectionError: Error 111 connecting localhost:6379. Connection refused.
-</pre>
+```
 
 This is because Redis server is not running. You can start it running
 ```bash
@@ -75,7 +72,7 @@ sudo service redis-server start
 
 A more detailed stack trace:
 
-<pre>
+```Python
 File "/usr/local/lib/python2.6/dist-packages/carrot/connection.py", line 135, in connection
     self._connection = self._establish_connection()
 File "/usr/local/lib/python2.6/dist-packages/carrot/connection.py", line 148, in _establish_connection
@@ -90,11 +87,12 @@ File "/usr/local/lib/python2.6/dist-packages/amqplib/client_0_8/transport.py", l
     self.sock.connect((host, port))
 File "", line 1, in connect
 error: [Errno 111] Connection refused
-</pre>
+```
 
 This is because RabbitMQ server is not running. You can start it running
 ```bash
 sudo service rabbitmq-server start
 ``` 
+
 
 Back to "Wiki Home":https://github.com/gem/oq-engine/wiki
