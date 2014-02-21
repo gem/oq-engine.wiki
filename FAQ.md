@@ -44,8 +44,8 @@ Save and restart PostgreSQL
 ```bash sudo service postgresql restart```
 
 See also:
-[https://bugs.launchpad.net/openquake/+bug/911714](https://bugs.launchpad.net/openquake/+bug/911714)
-[https://code.djangoproject.com/ticket/16778](https://code.djangoproject.com/ticket/16778)
+* [https://bugs.launchpad.net/openquake/+bug/911714](https://bugs.launchpad.net/openquake/+bug/911714)
+* [https://code.djangoproject.com/ticket/16778](https://code.djangoproject.com/ticket/16778)
 
 ***
 **ConnectionError: Error 111 connecting localhost:6379. Connection refused.**
