@@ -20,6 +20,7 @@
 #### Multiple nodes installation
 
 * [Running OQ Engine on a cluster](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-on-Multiple-Nodes)
+* [Hardware Suggestions](https://github.com/gem/oq-engine/wiki/Hardware-Suggestions)
 
 ### Science
 * Hazard Calculators:
