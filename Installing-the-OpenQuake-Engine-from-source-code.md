@@ -5,37 +5,37 @@ This page describes the additional steps necessary to run the current developmen
 The easiest way to install the primary dependencies for OQ Engine is to install the latest stable Ubuntu package and then remove it, leaving in the place all of its dependencies.
 
 Here's how:
-<pre>
+```bash
 sudo apt-get install python-software-properties
 sudo add-apt-repository ppa:openquake-automatic-team/latest-master
 sudo apt-get update
 sudo apt-get install python-oq-engine
 sudo apt-get remove --purge python-oq.*
-</pre>
+```
 
 ## Install additional dependencies
 A few additional packages are necessary if using GIT:
-<pre>
+```bash
 sudo apt-get install python-mock python-psutil
-</pre>
+```
 
 ## Get the source code from git
 You'll now need to clone four source code package from git, including the OQ Engine itself. Change directory to someplace where you want to store the source code (somewhere in `/home/yourname` or `/usr/local/src/`, for example), then:
-<pre>
+```
 git clone https://github.com/gem/oq-engine.git
 git clone https://github.com/gem/oq-hazardlib.git
 git clone https://github.com/gem/oq-risklib.git
 git clone https://github.com/gem/oq-nrmllib.git
-</pre>
+```
 
 If you're planning on modifying your own copy of the code, you'll want to clone from your own fork instead.
 See [forking a repository](https://help.github.com/articles/fork-a-repo).
 
 ## Set the PYTHONPATH
 You'll need to add to your `PYTHONPATH` environment variable the path to each source repo clone. In this example, we've cloned the repos (see above) to `/home/yourname/`. You can set your `PYTHONPATH` like so:
-<pre>
+```bash
 export PYTHONPATH=.:/home/yourname/oq-engine:/home/yourname/oq-hazardlib:/home/yourname/oq-risklib:/home/yourname/oq-nrmllib:$PYTHONPATH
-</pre>
+```
 
 To avoid having to do this in every session, it's a good idea to add this `export` statement to your `.profile`, located in your home directory.
 
@@ -48,25 +48,24 @@ to this
 <pre>local   all             postgres                                trust</pre>
 
 You'll need to restart postgres for this change to take effect:
-<pre>sudo /etc/init.d/postgresql restart</pre>
+```bash sudo service postgresql restart```
 
 Now set up the DB schema.
-<pre>
+```bash
 cd /path/to/oq-engine  # this is the source clone folder
 sudo -u postgres ./bin/oq_create_db --db-user=postgres --db-name=openquake --schema-path=openquake/engine/db/schema
-</pre>
+```
 
-## Patch Django
-The official packaged version of Django for Ubuntu 12.04 has a [bug](https://code.djangoproject.com/ticket/16778) which requires a patch:
-<pre>
-curl -O https://code.djangoproject.com/raw-attachment/ticket/16778/postgis-adapter-2.patch
-patch /usr/lib/python2.7/dist-packages/django/contrib/gis/db/backends/postgis/adapter.py ./postgis-adapter-2.patch
-</pre>
+## Configure the database
+The official packaged version of Django for Ubuntu 12.04 has a [bug](https://code.djangoproject.com/ticket/16778) which requires a custom PostgreSQL setting:
 
-If Django is not installed to `/usr/lib/python2.7/dist-packages`, you can try this instead:
-<pre>
-patch `python -c "import django; from os import path; print path.dirname(django.__file__)"`/contrib/gis/db/backends/postgis/adapter.py ./postgis-adapter-2.patch
-</pre>
+edit the ```/etc/postgresql/9.1/main/postgresql.conf``` file and set ```standard_conforming_strings``` to **off**:
+
+```standard_conforming_strings = off```
+
+Save and restart PostgreSQL
+
+```bash sudo service postgresql restart```
 
 For more information, see: https://bugs.launchpad.net/openquake/+bug/911714
 
@@ -76,12 +75,12 @@ To build the Hazardlib speedups see: https://github.com/gem/oq-hazardlib/wiki/In
 
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the source code:
-<pre>
+```bash
 ./bin/openquake --run-hazard=./demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini  --no-distribute
-</pre>
+```
 
 The output should look something like this:
-<pre>
+```
 [2013-03-05 11:49:05,991 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  pre_executing (hazard)
 [2013-03-05 11:49:06,331 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  initializing sources
 [2013-03-05 11:49:07,155 #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/20223 root] **  initializing site model
@@ -118,18 +117,18 @@ id | output_type | name
 16 | hazard_map | hazard-map(0.2)-SA(0.025)-mean
 17 | hazard_map | hazard-map(0.1)-PGA-mean
 18 | hazard_map | hazard-map(0.2)-PGA-mean
-</pre>
+```
 
 ## Run OQ Engine, with calculation parallelization
 From the root of the `oq-engine` directory, launch celery worker processes like so:
-<pre>
-celeryd --purge &
-</pre>
+```bash
+celeryd --purge & #Run it in background
+```
 
 Then run `bin/openquake` without the `--no-distribute` option:
-<pre>
+```bash
 ./bin/openquake --run-hazard=./demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini
-</pre>
+```
 
 ## More commands
 For a list of additional commands, type `./bin/openquake --help`.
