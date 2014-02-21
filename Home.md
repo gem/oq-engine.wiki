@@ -10,7 +10,7 @@
 * [Glossary of Terms](https://github.com/gem/oq-engine/wiki/Glossary-of-Terms)
 
 #### Release 1.0
-* [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine)
+* [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.0)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack-1.0)
 
 #### Current master
