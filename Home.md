@@ -11,7 +11,7 @@
 
 #### Release 1.0
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.0)
-* [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack-1.0)
+* [Technology Stack](https://github.com/gem/oq-engine/wiki/OpenQuake-1.0-Technology-Stack)
 
 #### Current master
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly)
