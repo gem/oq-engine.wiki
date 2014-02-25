@@ -2,7 +2,7 @@
 On all nodes, install Ubuntu and the python-oq package as described in [Ubuntu 12.04](https://github.com/gem/oq-engine/wiki/Ubuntu-12.04 )
 
 ## Overall architecture 
-The nodes must all be able to communicate with a single Redis Key-Value store, a single PostresSQL database and a single RabbitMQ server.
+The nodes must all be able to communicate with a single Redis Key-Value store (only for OpenQuake <= 1.0), a single PostresSQL database and a single RabbitMQ server.
 One common configuration is to install and deploy all three services on a single "control node" server, but other configurations are possible.  It is not necessary and not normally recommended to install redis, postres or RabbitMQ on the worker nodes.
 
 https://github.com/gem/oq-engine/wiki/GEM-IT-System-Architecture
@@ -32,7 +32,7 @@ Note that changing max_connections may also imply operating-system level changes
 max_connections = 100
 </pre>
 
-## Redis configuration
+## Redis configuration (only for OpenQuake <= 1.0)
 By default, Redis does not permit access from other machines. The "bind" parameter in the /etc/redis/redis.conf file should be either:
   * set to the IP Address of the interface on which to accept incoming connections.  
   * commented or not preset so that Redis listens for connections on all interfaces
