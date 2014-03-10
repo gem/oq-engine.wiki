@@ -31,7 +31,7 @@ Example:
 * sudo apt-get update && sudo apt-get upgrade
 Be careful: the upgrade will destroy all the data saved in the OpenQuake DB!
 
-### Using GIT instead of nightly packages
+### Using GIT instead of the nightly packages
 A version of the container which provides the OpenQuake Engine installed via GIT instead of the nightly packages is available at [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_git-140310.tar.bz2]]
 
 ### Useful links
