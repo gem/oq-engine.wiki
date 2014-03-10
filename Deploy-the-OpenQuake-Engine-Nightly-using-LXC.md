@@ -5,30 +5,46 @@
 * wget
 
 ### Install LXC
-* sudo apt-get install lxc Download the OpenQuake LXC archive
-* cd ~ && wget [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2]]
-
+```bash
+sudo apt-get install lxc
+```
+Download the OpenQuake LXC archive
+```bash
+cd ~ && wget [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2]]
+```
 ### Extract the OpenQuake LXC archive
-* sudo tar --numeric-owner -C /var/lib/lxc \ -xpsjf ~/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
+```bash
+sudo tar --numeric-owner -C /var/lib/lxc \ -xpsjf ~/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
+```
 
 ### Start the OpenQuake LXC container
-* sudo lxc-start -n openquake-nightly-140310 -d
+```bash
+sudo lxc-start -n openquake-nightly-140310 -d
+```
 
 ### Login into the OpenQuake LXC container
-* sudo lxc-console -n openquake-nightly-140310
+```bash
+sudo lxc-console -n openquake-nightly-140310
+```
 * user: openquake / password: openquake
 * To detach from the container console press ctrl+a then q
 
 ### Stop the OpenQuake LXC container
-* sudo lxc-stop -n openquake
+```bash
+sudo lxc-stop -n openquake
+```
 
 ### Move or copy files
-To move or copy files from the host (your PC) to the OpenQuake LXC container just access it from the host path /var/lib/lxc/openquake-nightly-140310/rootfs.
+To move or copy files from the host (your PC) to the OpenQuake LXC container just access it from the host path ```bash /var/lib/lxc/openquake-nightly-140310/rootfs```.
 Example:
-      sudo cp /home/hostuser/job.ini /var/lib/lxc/openquake-nightly-140310/rootfs/home/openquake
+```bash
+sudo cp /home/hostuser/job.ini /var/lib/lxc/openquake-nightly-140310/rootfs/home/openquake
+```
 
 ### Update the LXC container and the OpenQuake Engine
-* sudo apt-get update && sudo apt-get upgrade
+```bash
+sudo apt-get update && sudo apt-get upgrade
+```
 Be careful: the upgrade will destroy all the data saved in the OpenQuake DB!
 
 ### Using GIT instead of the nightly packages
