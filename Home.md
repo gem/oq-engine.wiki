@@ -15,6 +15,7 @@
 #### Current master
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly)
 * [Installation (Ubuntu 12.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code)
+* [Installation (Ubuntu 12.04, from package) using LXC provided by GEM](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly-using-LXC)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
 
 #### Multiple nodes installation
