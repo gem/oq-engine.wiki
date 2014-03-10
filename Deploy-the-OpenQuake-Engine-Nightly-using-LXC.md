@@ -27,9 +27,12 @@ To move or copy files from the host (your PC) to the OpenQuake LXC container jus
 Example:
       sudo cp /home/hostuser/job.ini /var/lib/lxc/openquake-nightly-140310/rootfs/home/openquake
 
-### Update the LXC container and the OpenQuake Engine (from nightly packages)
+### Update the LXC container and the OpenQuake Engine
 * sudo apt-get update && sudo apt-get upgrade
 Be careful: the upgrade will destroy all the data saved in the OpenQuake DB!
+
+### Using GIT instead of nightly packages
+A version of the container which provides the OpenQuake Engine installed via GIT instead of the nightly packages is available at [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_git-140310.tar.bz2]]
 
 ### Useful links
 * https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from- source-code
