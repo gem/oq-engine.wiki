@@ -1,5 +1,5 @@
 ### Host prerequisites
-* Ubuntu 12.04/12.10/13.04 64bit
+* Ubuntu 12.04/12.10/13.04/13.10/14.04Beta 64bit
 * Should works also with Fedora 17/18/19 64bit (use yum instead of apt-get)
 * sudo
 * wget
