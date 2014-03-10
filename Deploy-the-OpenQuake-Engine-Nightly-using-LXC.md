@@ -35,7 +35,7 @@ sudo lxc-stop -n openquake
 ```
 
 ### Move or copy files
-To move or copy files from the host (your PC) to the OpenQuake LXC container just access it from the host path ```bash /var/lib/lxc/openquake-nightly-140310/rootfs```.
+To move or copy files from the host (your PC) to the OpenQuake LXC container just access it from the host path ```/var/lib/lxc/openquake-nightly-140310/rootfs```.
 Example:
 ```bash
 sudo cp /home/hostuser/job.ini /var/lib/lxc/openquake-nightly-140310/rootfs/home/openquake
