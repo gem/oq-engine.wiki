@@ -2,9 +2,13 @@ We are often asked to recommend hardware configurations for servers and clusters
 
 **All product and company names are trademarks™ or registered trademarks© of their respective holders. GEM is is not affiliated with and does not endorse any of the products or companies mentioned on this page.**
 
+### Single node configuration
+
 Small "demo" style calculations can run on a laptop or an equivalent cloud server: 8GB of RAM and 4 cores with a 100GB of disk space.  Using >= 7.2k RPM disks or solid-state drives (SSD) will improve performance.
 
 More serious calculations would be better handled by a single server with a hardware RAID support: our "hope" server is a Dell R420 with 12 cores (2 x Intel Xeon E5-2430) 64GB of RAM and 4x2TB disks in a RAID 10 configuration and a hardware RAID controller (Dell PERC H710).  It is used now primarily to host databases but for a little while it was the best machine we had in Pavia and was used to run calculations too. 
+
+### Large scale/multi-node configuration
 
 Our cluster master node "wilson" is a Dell R720 with 16 Xeon cores, 128GB of RAM and two RAID arrays, one with faster disks for the OpenQuake engine DB and a larger slower one for more persistent data storage.  This sort of machine would be able to handle some pretty large calculations as a single server but can also be used as the master node if you find you need to add more machines to form a cluster; so this might be a good starting point if it is compatible with your budget.
 
