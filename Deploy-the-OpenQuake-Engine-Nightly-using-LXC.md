@@ -6,44 +6,44 @@
 
 ### Install LXC
 ```bash
-sudo apt-get install lxc
+$ sudo apt-get install lxc
 ```
 Download the OpenQuake LXC archive (current released version is [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2]])
 ```bash
-cd ~ && wget http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
+$ cd ~ && wget http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
 ```
 ### Extract the OpenQuake LXC archive
 ```bash
-sudo tar --numeric-owner -C /var/lib/lxc \ -xpsjf ~/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
+$ sudo tar --numeric-owner -C /var/lib/lxc -xpsjf ~/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
 ```
 
 ### Start the OpenQuake LXC container
 ```bash
-sudo lxc-start -n openquake-nightly-140310 -d
+$ sudo lxc-start -n openquake-nightly-140310 -d
 ```
 
 ### Login into the OpenQuake LXC container
 ```bash
-sudo lxc-console -n openquake-nightly-140310
+$ sudo lxc-console -n openquake-nightly-140310
 ```
 * user: openquake / password: openquake
 * To detach from the container console press ctrl+a then q
 
 ### Stop the OpenQuake LXC container
 ```bash
-sudo lxc-stop -n openquake
+$ sudo lxc-stop -n openquake
 ```
 
 ### Move or copy files
 To move or copy files from the host (your PC) to the OpenQuake LXC container just access it from the host path ```/var/lib/lxc/openquake-nightly-140310/rootfs```.
 Example:
 ```bash
-sudo cp /home/hostuser/job.ini /var/lib/lxc/openquake-nightly-140310/rootfs/home/openquake
+$ sudo cp /home/hostuser/job.ini /var/lib/lxc/openquake-nightly-140310/rootfs/home/openquake
 ```
 
 ### Update the LXC container and the OpenQuake Engine
 ```bash
-sudo apt-get update && sudo apt-get upgrade
+$ sudo apt-get update && sudo apt-get upgrade
 ```
 Be careful: the upgrade will destroy all the data saved in the OpenQuake DB!
 
