@@ -3,18 +3,18 @@ As root user:
 
 ### 1) Add the EPEL repo to your RHEL/CentOS 6 server
 ```
-rpm -ivh http://mirror.1000mbps.com/fedora-epel/6/i386/epel-release-6-8.noarch.rpm
+$ rpm -ivh http://mirror.1000mbps.com/fedora-epel/6/i386/epel-release-6-8.noarch.rpm
 ```
 ### 2) Install LXC 0.9.0 from epel and some other stuff needed
 ```bash
-yum install --enablerepo=epel-testing lxc lxc-libs lxc-templates bridge-utils libcgroup
+$ yum install --enablerepo=epel-testing lxc lxc-libs lxc-templates bridge-utils libcgroup
 ```
 ### 3) Enable the cgroups
 ```bash
-service cgconfig start
-service cgred start
-chkconfig --level 345 cgconfig on
-chkconfig --level 345 cgred on
+$ service cgconfig start
+$ service cgred start
+$ chkconfig --level 345 cgconfig on
+$ chkconfig --level 345 cgred on
 ```
 ### 4) Setup the network:
 the easiest way is to create an internal network, so you do not need to expose the LXC to the bare-metal server network.
@@ -22,7 +22,7 @@ the easiest way is to create an internal network, so you do not need to expose t
 #### a) Create the bridge
 
 ```bash
-brctl addbr lxcbr0
+$ brctl addbr lxcbr0
 ```
 
 #### b) Make the bridge persistent on reboot
@@ -38,7 +38,7 @@ NETMASK="255.255.255.0"
 
 #### c) Start the bridge interface
 ```bash
-ifup lxcbr0
+$ ifup lxcbr0
 ```
 
 ### 5) Configure the firewall
@@ -64,29 +64,29 @@ COMMIT
 
 #### c) Restart the firewall
 ```bash
-service iptables restart
+$ service iptables restart
 ```
 
 ### 6) Enable IPv4 forwarding
 edit ```/etc/sysctl.conf``` and change ```net.ipv4.ip_forward = 0``` to ```net.ipv4.ip_forward = 1```, then apply the new parameters with
 ```bash
-sysctl –p
+$ sysctl –p
 ```
 
 ### 7) Download OpenQuake LXC
 ```bash
-cd /tmp && wget http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
+$ cd /tmp && wget http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
 ```
 
 ### 8) Extract the OpenQuake LXC
 ```bash
-tar --numeric-owner -C /var/lib/lxc -xpsjf /tmp/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
+$ tar --numeric-owner -C /var/lib/lxc -xpsjf /tmp/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
 ```
 
 ### 9) Check if the LXC is installed and ready
 with the command lxc-ls you should see
 ```
-lxc-ls
+$ lxc-ls
 openquake-nightly-140310
 ```
 
@@ -102,18 +102,18 @@ dns-nameservers 8.8.8.8
 
 ### 11) Start the OpenQuake LXC
 ```bash
-lxc-start –d –n openquake
+$ lxc-start –d –n openquake
 ```
 
 ### 12) Login into the running OpenQuake LXC
 ```bash
-lxc-console –n openquake
+$ lxc-console –n openquake
 (to detach press ctrl-a + q)
 ```
 
 You can also login using SSH from the host server:
 ```bash
-ssh openquake@10.0.3.2
+$ ssh openquake@10.0.3.2
 User: openquake
 Password: openquake
 ```
