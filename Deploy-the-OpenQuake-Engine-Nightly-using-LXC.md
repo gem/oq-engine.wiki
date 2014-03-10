@@ -8,9 +8,9 @@
 ```bash
 sudo apt-get install lxc
 ```
-Download the OpenQuake LXC archive
+Download the OpenQuake LXC archive (current released version is [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2]])
 ```bash
-cd ~ && wget [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2]]
+cd ~ && wget http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
 ```
 ### Extract the OpenQuake LXC archive
 ```bash
