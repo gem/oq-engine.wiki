@@ -121,6 +121,6 @@ Password: openquake
 ### Please note:
 * This how-to is intended for a fresh, standard installation of RHEL/CentOS 6 (and is tested on 6.4). It may need some adjustments for customized installations.
 * On 5. the firewall could be already customized by the sysadmin, please be careful when edit it. For more details please ask to your network and/or system administrator.
-* On 5. section b. -A POSTROUTING -o eth0 -j MASQUERADE “eth0” is the name of the host server main interface. It can differ in your configuration (see the used interface with ifconfig).
-* On 8. the --numeric-owner is mandatory.
-* On 10. the 8.8.8.8 DNS is the one provided by Google. It’s better to use your internal DNS, so change that IP address with the one associated to your DNS server. For more details please ask to your network and/or system administrator.
+* On 5. section b. ```-A POSTROUTING -o eth0 -j MASQUERADE``` "eth0" is the name of the host server main interface. It can differ in your configuration (see the used interface with ifconfig).
+* On 8. the ```--numeric-owner``` is mandatory.
+* On 10. the ```8.8.8.8``` DNS is the one provided by Google. It’s better to use your internal DNS, so change that IP address with the one associated to your DNS server. For more details please ask to your network and/or system administrator.
