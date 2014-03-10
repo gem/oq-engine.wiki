@@ -2,7 +2,7 @@
 As root user:
 
 ### 1) Add the EPEL repo to your RHEL/CentOS 6 server
-```
+```bash
 $ rpm -ivh http://mirror.1000mbps.com/fedora-epel/6/i386/epel-release-6-8.noarch.rpm
 ```
 ### 2) Install LXC 0.9.0 from epel and some other stuff needed
