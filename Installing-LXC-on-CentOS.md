@@ -85,7 +85,7 @@ $ tar --numeric-owner -C /var/lib/lxc -xpsjf /tmp/Ubuntu_lxc_12.04_64_oq_master_
 
 ### 9) Check if the LXC is installed and ready
 with the command lxc-ls you should see
-```
+```bash
 $ lxc-ls
 openquake-nightly-140310
 ```
