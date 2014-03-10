@@ -1,6 +1,6 @@
 ### Host prerequisites
 * Ubuntu 12.04/12.10/13.04/13.10/14.04Beta 64bit
-* Should works also with Fedora >= 17 64bit (use yum instead of apt-get) and CentOS 6
+* Should works also with Fedora >= 17 64bit (use yum instead of apt-get) and [RHEL/CentOS 6](https://github.com/gem/oq-engine/wiki/Installing-LXC-on-CentOS)
 * sudo
 * wget
 
