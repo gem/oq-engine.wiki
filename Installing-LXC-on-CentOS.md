@@ -42,13 +42,17 @@ ifup lxcbr0
 ```
 
 ### 5) Configure the firewall
+
 to allow outgoing traffic from the container: edit ```/etc/sysconfig/iptables``` and
+
 #### a) Comment or remove
+
 ```
 -A FORWARD -j REJECT --reject-with icmp-host-prohibited
 ```
 
 #### b) Add at the end of file
+
 ```
 *nat
 :PREROUTING ACCEPT [0:0]
@@ -64,9 +68,7 @@ service iptables restart
 ```
 
 ### 6) Enable IPv4 forwarding
-edit ```/etc/sysctl.conf``` and:
-#### a) Change ```net.ipv4.ip_forward = 0``` to ```net.ipv4.ip_forward = 1```
-#### b) Then apply the new parameters
+edit ```/etc/sysctl.conf``` and change ```net.ipv4.ip_forward = 0``` to ```net.ipv4.ip_forward = 1```, then apply the new parameters with
 ```bash
 sysctl –p
 ```bash
