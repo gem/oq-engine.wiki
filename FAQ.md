@@ -1,4 +1,4 @@
-**DatabaseError: invalid byte sequence for encoding "UTF8": 0x00**
+### DatabaseError: invalid byte sequence for encoding "UTF8": 0x00
 
 A more detailed stack trace:
 
@@ -48,7 +48,7 @@ See also:
 * [https://code.djangoproject.com/ticket/16778](https://code.djangoproject.com/ticket/16778)
 
 ***
-**ConnectionError: Error 111 connecting localhost:6379. Connection refused.**
+### ConnectionError: Error 111 connecting localhost:6379. Connection refused.
 
 A more detailed stack trace:
 
@@ -68,7 +68,7 @@ sudo service redis-server start
 ```
 
 ***
-**error: [Errno 111] Connection refused**
+### error: [Errno 111] Connection refused
 
 A more detailed stack trace:
 
@@ -94,5 +94,21 @@ This is because RabbitMQ server is not running. You can start it running
 sudo service rabbitmq-server start
 ``` 
 
+***
+### RabbitMQ log file grows too fast
+
+This happens because RabbitMQ default log level is **INFO** and every connection is logged.
+To avoid this, if you are using RabbitMQ >= 2.8 (provided by the OpenQuake > 1.0), simply create the file ```/etc/rabbitmq/rabbitmq.config``` with this content
+
+```erlang
+[
+   {rabbit, [{log_levels, [{connection, warning}]}]}
+].
+```
+and restart RabbitMQ
+
+```bash
+$ sudo service rabbitmq-server restart
+```
 
 Back to "Wiki Home":https://github.com/gem/oq-engine/wiki
