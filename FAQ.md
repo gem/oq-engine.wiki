@@ -41,7 +41,9 @@ This error is related to a bug in Django 1.3.x and requires a custom PostgreSQL 
 
 Save and restart PostgreSQL
 
-```bash $ sudo service postgresql restart```
+```bash 
+$ sudo service postgresql restart
+```
 
 See also:
 * [https://bugs.launchpad.net/openquake/+bug/911714](https://bugs.launchpad.net/openquake/+bug/911714)
