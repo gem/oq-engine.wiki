@@ -16,7 +16,7 @@
 #### Current master
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly)
 * [Installation (Ubuntu 12.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code)
-* [Deployment using an LXC container provided by GEM](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-Nightly-using-LXC)
+* [LXC appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-Nightly-using-LXC)
 * [OVA appliance](http://ftp.openquake.org/oq-master/)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
 
