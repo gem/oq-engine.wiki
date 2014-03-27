@@ -51,6 +51,6 @@ Be careful: the upgrade will destroy all the data saved in the OpenQuake DB!
 A version of the container which provides the OpenQuake Engine installed via GIT instead of the nightly packages is available at [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_git-140310.tar.bz2]]
 
 ### Useful links
-* https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from- source-code
+* https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code
 * https://help.ubuntu.com/12.04/serverguide/lxc.html
 ￼
