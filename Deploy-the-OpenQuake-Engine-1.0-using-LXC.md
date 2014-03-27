@@ -1,0 +1,53 @@
+### Host prerequisites
+* Ubuntu 12.04/12.10/13.04/13.10/14.04Beta 64bit
+* Should works also with Fedora >= 17 64bit (use yum instead of apt-get) and [RHEL/CentOS 6](https://github.com/gem/oq-engine/wiki/Installing-LXC-on-CentOS)
+* sudo
+* wget
+
+### Install LXC
+```bash
+$ sudo apt-get install lxc
+```
+Download the OpenQuake LXC archive (current released version is [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2]])
+```bash
+$ cd ~ && wget http://ftp.openquake.org/oq-1.0/lxc/Ubuntu_lxc_12.04.3_64_oq_1.0-2.tar.bz2
+```
+### Extract the OpenQuake LXC archive
+```bash
+$ sudo tar --numeric-owner -C /var/lib/lxc -xpsjf ~/Ubuntu_lxc_12.04.3_64_oq_1.0-2.tar.bz2
+```
+
+### Start the OpenQuake LXC container
+```bash
+$ sudo lxc-start -n openquake -d
+```
+
+### Login into the OpenQuake LXC container
+```bash
+$ sudo lxc-console -n openquake
+```
+* user: openquake / password: openquake
+* To detach from the container console press ctrl+a then q
+
+### Stop the OpenQuake LXC container
+```bash
+$ sudo lxc-stop -n openquake
+```
+
+### Move or copy files
+To move or copy files from the host (your PC) to the OpenQuake LXC container just access it from the host path ```/var/lib/lxc/openquake/rootfs```.
+Example:
+```bash
+$ sudo cp /home/hostuser/job.ini /var/lib/lxc/openquake/rootfs/home/openquake
+```
+
+### Update the LXC container and the OpenQuake Engine
+```bash
+$ sudo apt-get update && sudo apt-get upgrade
+```
+Be careful: the upgrade will destroy all the data saved in the OpenQuake DB!
+
+### Useful links
+* https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code
+* https://help.ubuntu.com/12.04/serverguide/lxc.html
+￼
