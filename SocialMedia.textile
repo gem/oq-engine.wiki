@@ -1,5 +1,0 @@
-h1. GEM use of Web2.0 and Social Media
-
-Much of the data required for a global understanding of risk is currently unavailable. 
-"Crowdsourcing":http://en.wikipedia.org/wiki/Crowdsourcing is considered a key approach to collecting this data.
-This may also include aspects of contesting or other incentive schemes (ala DARPA's red balloon).
