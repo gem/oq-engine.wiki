@@ -41,7 +41,7 @@ This error is related to a bug in Django 1.3.x and requires a custom PostgreSQL 
 
 Save and restart PostgreSQL
 
-```bash sudo service postgresql restart```
+```bash $ sudo service postgresql restart```
 
 See also:
 * [https://bugs.launchpad.net/openquake/+bug/911714](https://bugs.launchpad.net/openquake/+bug/911714)
@@ -64,7 +64,7 @@ redis.exceptions.ConnectionError: Error 111 connecting localhost:6379. Connectio
 
 This is because Redis server is not running. You can start it running
 ```bash
-sudo service redis-server start
+$ sudo service redis-server start
 ```
 
 ***
@@ -91,7 +91,7 @@ error: [Errno 111] Connection refused
 
 This is because RabbitMQ server is not running. You can start it running
 ```bash
-sudo service rabbitmq-server start
+$ sudo service rabbitmq-server start
 ``` 
 
 ***
