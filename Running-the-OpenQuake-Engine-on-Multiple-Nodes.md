@@ -1,5 +1,5 @@
 ## Initial install
-On all nodes, install Ubuntu and the python-oq package as described in [OpenQuake Engine 1.0 installation](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.0) or [OpenQuake Engine Master installation](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly)
+On all nodes, install Ubuntu and the python-oq package as described in [OpenQuake Engine 1.0 installation](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.0) or [OpenQuake Engine Master installation](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly).
 
 ## Overall architecture 
 The nodes must all be able to communicate with a single Redis Key-Value store (only for OpenQuake <= 1.0), a single PostresSQL database and a single RabbitMQ server.
