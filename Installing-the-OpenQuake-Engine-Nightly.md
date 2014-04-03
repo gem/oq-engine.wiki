@@ -1,7 +1,8 @@
 Here's how to install the latest nightly engine package on Ubuntu 12.04:
 
-If you were previously using an official release first remove the repository:
+If you were previously using an official release first remove the old packages and the repository:
 <pre>
+sudo apt-get remove --purge python-oq-.*
 sudo add-apt-repository -r ppa:openquake/ppa
 </pre>
 
