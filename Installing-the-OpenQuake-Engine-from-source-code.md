@@ -67,7 +67,7 @@ Save and restart PostgreSQL
 
 ```bash sudo service postgresql restart```
 
-For more information, see: https://bugs.launchpad.net/openquake/+bug/911714
+For more information, see: https://bugs.launchpad.net/openquake-old/+bug/911714
 
 ## Hazardlib speedups
 
