@@ -49,10 +49,12 @@ On all worker nodes, the following files should be modified to refer to the Post
 
 /etc/openquake/openquake.cfg:
 <pre>
+## Only for OQE <= 1.0.0
 [kvs]
 port = 6379
 # replace localhost with hostname for Redis KVS
 host = localhost
+## End
 
 [amqp]
 # Replace localhost with hostname for RabbitMQ
