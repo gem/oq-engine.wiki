@@ -72,14 +72,7 @@ host = localhost
 port = 5432
 ```
 
-NOTE that the /etc/openquake/openquake.cfg file can be overridden by an openquake.cfg file in the current working directory.
-
-/usr/share/pyshared/openquake/settings.py:
-```
-# replace localhost with the hostname for the Postgres database
-         'HOST': 'localhost',
-```
-
+**NOTE** that the /etc/openquake/openquake.cfg file can be overridden by an openquake.cfg file in the current working directory.
 
 ## Network and security considerations
 
