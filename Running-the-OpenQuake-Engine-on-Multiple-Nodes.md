@@ -48,11 +48,11 @@ See also security considerations below.
 On all worker nodes, the following files should be modified to refer to the Postres, Redis and Rabbit servers:
 
 /etc/openquake/openquake.cfg:
-<pre>
-## Only for OQE <= 1.0.0
+```
+# Only for OQE <= 1.0.0
 [kvs]
 port = 6379
-# replace localhost with hostname for Redis KVS
+## replace localhost with hostname for Redis KVS
 host = localhost
 ## End
 
@@ -70,15 +70,15 @@ name = openquake
 # replace localhost with the hostname for the Postgres DB
 host = localhost
 port = 5432
-</pre>
+```
 
 NOTE that the /etc/openquake/openquake.cfg file can be overridden by an openquake.cfg file in the current working directory.
 
 /usr/share/pyshared/openquake/settings.py:
-<pre>
+```
 # replace localhost with the hostname for the Postgres database
          'HOST': 'localhost',
-</pre>
+```
 
 
 ## Network and security considerations
