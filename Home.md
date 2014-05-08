@@ -7,6 +7,7 @@
 * [Hardware Suggestions](https://github.com/gem/oq-engine/wiki/Hardware-Suggestions)
 * [Continuous integration and test](https://github.com/gem/oq-engine/wiki/Continuous-integration-environment)
 * [Glossary of Terms](https://github.com/gem/oq-engine/wiki/Glossary-of-Terms)
+* [Issues profiler](https://raw.githubusercontent.com/daniviga/openquake-profiler/master/oq-profiler.sh)
 
 #### Release 1.0
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.0)
