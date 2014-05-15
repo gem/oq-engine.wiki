@@ -1,3 +1,5 @@
+### Installing the OpenQuake Engine
+
 Here's how to install the latest nightly engine package on Ubuntu 12.04:
 
 If you were previously using an official release first remove the old packages and the repository:
@@ -13,7 +15,7 @@ sudo apt-get update
 sudo apt-get install python-oq-.*
 </pre>
 
-### Upgrade OpenQuake
+### Upgrading the OpenQuake Engine
 
 The following command upgrades the OQ Engine and all its dependencies if an update is availble
 <pre>
