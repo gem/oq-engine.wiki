@@ -10,8 +10,16 @@ The following commands add the nightly builds package repository
 <pre>
 sudo add-apt-repository ppa:openquake-automatic-team/latest-master
 sudo apt-get update
-sudo apt-get install python-oq-engine
+sudo apt-get install python-oq-.*
 </pre>
+
+### Upgrade OpenQuake
+
+The following command upgrades the OQ Engine and all its dependencies if an update is availble
+<pre>
+sudo apt-get install python-oq-.*
+</pre>
+Please remind that actually it will destroy your DB!
 
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the package. There are several demo calculations located in `/usr/openquake/engine/demos`. Example:
