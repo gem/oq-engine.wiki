@@ -1,3 +1,5 @@
+### Installing the OpenQuake Engine
+
 Here's how to install the latest official engine package on Ubuntu 12.04:
 
 If you were previously using the nightly builds, first remove the
@@ -10,8 +12,16 @@ The following commands add the official package repository
 <pre>
 sudo add-apt-repository ppa:openquake/ppa
 sudo apt-get update
-sudo apt-get install python-oq-engine
+sudo apt-get install python-oq-.*
 </pre>
+
+### Upgrading the OpenQuake Engine
+
+The following command upgrades the OQ Engine and all its dependencies if an update is availble
+<pre>
+sudo apt-get install python-oq-.*
+</pre>
+Please remind that actually it will destroy your DB!
 
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the package. There are several demo calculations located in `/usr/openquake/engine/demos`. Example:
