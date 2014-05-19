@@ -23,7 +23,7 @@ Software  | Version(s)
 --------- | -----------
 Celery | 2.4 and 2.5
 Django | 1.3 and 1.4
-Numpy | 1.6
+Numpy | 1.6 up to 1.8
 Scipy | 0.9 up to 0.13
 lxml2 | 2.3, 3.3
 futures |
