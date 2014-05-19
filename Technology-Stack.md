@@ -11,7 +11,7 @@
 
 Software  | Version(s)
 --------- | ----------
-Python | >= 2.7
+Python | 2.7
 RabbitMQ | 2.6, 2.7 and 2.8
 PostgreSQL | 9.1
 PostGIS | 1.5
@@ -24,7 +24,7 @@ Software  | Version(s)
 Celery | 2.4 and 2.5
 Django | 1.3 and 1.4
 Numpy | 1.6
-Scipy | >= 0.9
-lxml2 | >= 2.3
+Scipy | 0.9 up to 0.13
+lxml2 | 2.3, 3.3
 futures |
 psutil |
