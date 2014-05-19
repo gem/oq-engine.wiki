@@ -1,4 +1,4 @@
-### Technology Stack
+## Technology Stack
 
 * Python - Implementation language
 * Celery - Distributed task queue library, usisng the `iterator_native()`
