@@ -1,7 +1,7 @@
 ### Technology Stack
 
 * Python - Implementation language
-* Celery - Distributed task queue library, usisng the `iterator_native()`
+* Celery - Distributed task queue library
 * Django - Used mostly just for its ORM
 * Redis - KVS for progress counters and other calculation runtime information
 * RabbitMQ - Message broker for Celery tasks, logging channels, and other signalling
