@@ -47,6 +47,7 @@ local   openquake_laptop   oq_job_init                md5
 Restart PostgreSQL ```sudo service postgres restart``` 
 
 ### Change the DB used by OpenQuake
+**Stop celery**
 ```bash
 killall celeryd
 ```
@@ -61,7 +62,7 @@ host = localhost
 port = 5432
 ```
 
+**Start celery as usually**
 ```bash
 cd /usr/openquake/engine; celeryd --purge &
 ```
-
