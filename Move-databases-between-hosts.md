@@ -61,3 +61,7 @@ host = localhost
 port = 5432
 ```
 
+```bash
+cd /usr/openquake/engine; celeryd --purge &
+```
+
