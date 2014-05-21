@@ -22,6 +22,7 @@ scp /tmp/openquake_laptop_dump [user@remote_ip]:
 ```bash
 chmod -R +r ~/openquake_desktop
 chmod +x ~/openquake_desktop
+```
 
 ### Import the DB
 ```bash
