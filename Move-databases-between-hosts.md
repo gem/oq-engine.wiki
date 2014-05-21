@@ -1,5 +1,10 @@
 ## On the source _"laptop"_
 
+**Stop celery**
+```bash
+killall celeryd
+```
+
 ### Rename the OQ database
 ```bash
 sudo -u postgres psql -c "ALTER DATABASE openquake RENAME TO openquake_laptop;"
@@ -14,6 +19,11 @@ sudo chown -R $(id -u).$(id -g) /tmp/openquake_laptop_dump
 ### Transfer the dumped db folder
 ```bash
 scp /tmp/openquake_laptop_dump [user@remote_ip]:
+```
+
+### Revert the OQ database name to the default one
+```bash
+sudo -u postgres psql -c "ALTER DATABASE openquake_laptop RENAME TO openquake;"
 ```
 
 ## On the destination _"desktop"_
