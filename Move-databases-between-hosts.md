@@ -45,7 +45,7 @@ sudo -u postgres pg_restore -d openquake -F d -C ~/openquake_laptop_dump/
 ```
 
 
-#### Add permission to the DB
+#### Add permission for the migrated DB
 in ```/etc/postgresql/9.1/main/pg_hba.conf```
 
 
