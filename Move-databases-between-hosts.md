@@ -62,7 +62,7 @@ host = localhost
 port = 5432
 ```
 
-**Start celery as usually**
+**Start celery as usual**
 ```bash
 cd /usr/openquake/engine; celeryd --purge &
 ```
