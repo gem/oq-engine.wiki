@@ -29,13 +29,15 @@ sudo -u postgres pg_restore -d openquake -F d -C ~/openquake_laptop_dump/
 ```
 
 ### Add permission to the DB
-After
+in ```/etc/postgresql/9.1/main/pg_hba.conf```
+
+**After**
 ```
 local   openquake   oq_admin                   md5
 local   openquake   oq_job_init                md5
 ```
 
-Add
+**Add**
 ```
 local   openquake_laptop   oq_admin                   md5
 local   openquake_laptop   oq_job_init                md5
