@@ -39,7 +39,25 @@ local   openquake   oq_job_init                md5
 ```
 
 **Add**
-```
+```patch
 local   openquake_laptop   oq_admin                   md5
 local   openquake_laptop   oq_job_init                md5
 ```
+
+Restart PostgreSQL ```sudo service postgres restart``` 
+
+### Change the DB used by OpenQuake
+```bash
+killall celeryd
+```
+
+update the ```[database]``` section in ```/etc/openquake/openquake.cfg``` with the name of the new imported DB:
+
+```patch
+[database]
+- name = openquake
++ name = openquake_laptop
+host = localhost
+port = 5432
+```
+
