@@ -34,8 +34,8 @@ sudo -u postgres psql -c "ALTER DATABASE openquake_laptop RENAME TO openquake;"
 
 #### Make sure read permission are ok for the postgres user
 ```bash
-chmod -R +r ~/openquake_desktop
-chmod +x ~/openquake_desktop
+chmod -R +r ~/openquake_laptop_dump
+chmod +x ~/openquake_laptop_dump
 ```
 
 
