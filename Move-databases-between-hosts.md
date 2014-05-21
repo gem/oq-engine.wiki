@@ -5,7 +5,7 @@
 sudo -u postgres psql -c "ALTER DATABASE openquake RENAME TO openquake_laptop;"
 ```
 
-### Dump the renamed DB as postgres on /tmp
+### Dump the renamed DB on /tmp
 ```bash
 sudo -u postgres pg_dump -F d -f /tmp/openquake_laptop_dump openquake_laptop
 sudo chown -R $(id -u).$(id -g) /tmp/openquake_laptop_dump
