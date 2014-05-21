@@ -1,4 +1,4 @@
-## On the source _("laptop")_
+## On the source _"laptop"_
 
 ### Rename the OQ database
 ```bash
@@ -16,7 +16,7 @@ sudo chown -R $(id -u).$(id -g) /tmp/openquake_laptop_dump
 scp /tmp/openquake_laptop_dump [user@remote_ip]:
 ```
 
-## On the destination _("desktop")_
+## On the destination _"desktop"_
 
 ### Make sure read permission are ok for the postgres user
 ```bash
