@@ -23,6 +23,12 @@ sudo apt-get install python-oq-.*
 </pre>
 Please remind that actually it will destroy your DB!
 
+You have then to check the new configuration settings in ```/etc/openquake/openquake.cfg.new_in_this_release``` and merge them with your 
+```/etc/openquake/openquake.cfg```. If you did not change the original ```openquake.cfg``` you can replace it with the new version
+```bash
+mv /etc/openquake/openquake.cfg.new_in_this_release /etc/openquake/openquake.cfg
+```
+
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the package. There are several demo calculations located in `/usr/openquake/engine/demos`. Example:
 <pre>
