@@ -1,6 +1,8 @@
+### Diff example
 ```bash
-diff -urN /etc/openquake/openquake.cfg /etc/openquake/openquake.cfg.new_in_this_release
+$ diff -urN /etc/openquake/openquake.cfg /etc/openquake/openquake.cfg.new_in_this_release
 ```
+### Result
 ```patch
 --- /etc/openquake/openquake.cfg	2014-03-10 10:35:32.000000000 +0000
 +++ /etc/openquake/openquake.cfg.new_in_this_release	2014-06-03 07:06:44.995410536 +0000
