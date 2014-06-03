@@ -33,6 +33,7 @@ To compare cfg versions the ```diff``` utility is your friend:
 ```bash
 diff -urN /etc/openquake/openquake.cfg /etc/openquake/openquake.cfg.new_in_this_release
 ```
+See an [example](https://github.com/gem/oq-engine/wiki/openquake.cfg-diff-example).
 
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the package. There are several demo calculations located in `/usr/openquake/engine/demos`. Example:
