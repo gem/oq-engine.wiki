@@ -29,6 +29,11 @@ You have then to check the new configuration settings in ```/etc/openquake/openq
 mv /etc/openquake/openquake.cfg.new_in_this_release /etc/openquake/openquake.cfg
 ```
 
+To compare cfg versions the ```diff``` utility is your friend:
+```bash
+diff -urN /etc/openquake/openquake.cfg /etc/openquake/openquake.cfg.new_in_this_release
+```
+
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the package. There are several demo calculations located in `/usr/openquake/engine/demos`. Example:
 <pre>
