@@ -124,7 +124,7 @@ Password: openquake
 * On 5. section b. ```-A POSTROUTING -o eth0 -j MASQUERADE``` "eth0" is the name of the host server main interface. It can differ in your configuration (see the used interface with ifconfig).
 * On 8. the ```--numeric-owner``` is mandatory.
 * On 10. the ```8.8.8.8``` DNS is the one provided by Google. It’s better to use your internal DNS, so change that IP address with the one associated to your DNS server. For more details please ask to your network and/or system administrator.
-* On certain installations rsyslogd inside the containers can eat lots of CPU. To fix it run, inside the container, these commands:
+* On certain installations the rsyslogd, inside the container, can eat lots of CPU. To fix it run, inside the container, these commands:
 ```bash
 service rsyslog stop
 sed -i -e 's/^\$ModLoad imklog/#\$ModLoad imklog/g' /etc/rsyslog.conf
