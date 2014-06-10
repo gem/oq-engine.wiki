@@ -85,15 +85,20 @@ port = 5432
 
 **NOTE** that the /etc/openquake/openquake.cfg file can be overridden by an openquake.cfg file in the current working directory.
 
-## Network and security considerations
+## Running calculations
+Run celeryd on all of the worker nodes, and openquake on the control node.
 
+## Network and security considerations
 The worker nodes should be isolated from the external network using either a dedicated internal network or a firewall.
 Additionally, access to the redis, rabbit, and postgres ports should be limited (again by internal LAN or firewall) so that external traffic is excluded.
 
 It is not recommended to run the Celery daemon as root (please see this 
 [FAQ entry](http://ask.github.com/celery/faq.html#is-it-safe-to-run-celeryd-as-root) )
-
-## Running calculations
-Run celeryd on all of the worker nodes, and openquake on the control node.
-
 If using upstart (or similar) to execute celeryd at boot time please ensure that celery is not run as the root user.
+
+## Storage requirements
+
+Storage requirements depend a lot on the type of calculations run. On a worker node you will need just the space for the operating system, the logs and the OpenQuake installation: less than 20GB are usually enough. Workers can be also diskless (using iSCSI or NFS for example).
+
+On the master node you will also need space for the PostgreSQL DB and for the RabbitMQ mnesia dir. Both are located in ```/var```, but on large installation we strongly suggest to create separate partition for ```/var```, PostgreSQL (```/var/lib/postgres```) and RabbitMQ (```/var/lib/rabbitmq```).
+Those partitions should be stored on fast local disks or on a high performance SAN (i.e. using a FC or a 10Gbps link).
