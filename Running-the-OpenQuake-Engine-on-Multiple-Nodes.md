@@ -19,6 +19,17 @@ host   openquake   oq_reslt_writer 192.168.10.0/8 md5
 
 The Postgres manual describes a number of runtime configuration paramaters that may need to be adjusted depending on your cluster configuration:
 
+### listen_addresses 
+* See [http://www.postgresql.org/docs/current/static/runtime-config-connection.html#GUC-LISTEN-ADDRESSES](http://www.postgresql.org/docs/current/static/runtime-config-connection.html#GUC-LISTEN-ADDRESSES)
+
+By default Postres, on Ubuntu, allows connections only from localhost. Since celery workers need to push data back to Postgres, it should be exposed to the cluster network:
+
+/etc/postgresql/9.1/main/postgresql.conf
+<pre>
+# This value should be at least the number of worker cores
+listen_addresses = '*'
+</pre>
+
 ### max_connections 
 * See [http://www.postgresql.org/docs/current/static/runtime-config-connection.html#GUC-MAX-CONNECTIONS](http://www.postgresql.org/docs/current/static/runtime-config-connection.html#GUC-MAX-CONNECTIONS)
 
