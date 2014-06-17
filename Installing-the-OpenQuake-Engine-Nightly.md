@@ -26,12 +26,12 @@ Please remind that actually it will destroy your DB!
 You have then to check the new configuration settings in ```/etc/openquake/openquake.cfg.new_in_this_release``` and merge them with your 
 ```/etc/openquake/openquake.cfg```. If you did not change the original ```openquake.cfg``` you can replace it with the new version
 ```bash
-mv /etc/openquake/openquake.cfg.new_in_this_release /etc/openquake/openquake.cfg
+sudo mv /etc/openquake/openquake.cfg.new_in_this_release /etc/openquake/openquake.cfg
 ```
 
 To compare cfg versions the ```diff``` utility is your friend:
 ```bash
-diff -urN /etc/openquake/openquake.cfg /etc/openquake/openquake.cfg.new_in_this_release
+sudo diff -urN /etc/openquake/openquake.cfg /etc/openquake/openquake.cfg.new_in_this_release
 ```
 See an [example](https://github.com/gem/oq-engine/wiki/openquake.cfg-diff-example).
 
