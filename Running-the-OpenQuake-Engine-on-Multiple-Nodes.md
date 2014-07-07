@@ -43,7 +43,7 @@ Note that changing max_connections may also imply operating-system level changes
 max_connections = 100
 </pre>
 
-Please **remember** to restart every celery node after a PostgreSQL configuration change or restart.
+Note: you have to **restart every celery node** after a PostgreSQL configuration change or restart.
 
 ## Redis configuration (only for OpenQuake <= 1.0)
 By default, Redis does not permit access from other machines. The "bind" parameter in the /etc/redis/redis.conf file should be either:
