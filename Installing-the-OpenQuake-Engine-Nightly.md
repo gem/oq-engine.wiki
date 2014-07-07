@@ -40,6 +40,7 @@ See an [example](https://github.com/gem/oq-engine/wiki/openquake.cfg-diff-exampl
 sudo service postgresql start
 sudo service rabbitmq-server start
 sudo apt-get install python-oq-.*
+## Optional, stop the unused services on a worker node
 sudo service postgresql stop
 sudo service rabbitmq-server stop
 ```
