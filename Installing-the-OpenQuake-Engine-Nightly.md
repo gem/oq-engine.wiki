@@ -18,9 +18,9 @@ sudo apt-get install python-oq-.*
 ### Upgrading the OpenQuake Engine
 
 The following command upgrades the OQ Engine and all its dependencies if an update is availble
-<pre>
+```
 sudo apt-get install python-oq-.*
-</pre>
+```
 Please remind that actually it will destroy your DB!
 
 You have then to check the new configuration settings in ```/etc/openquake/openquake.cfg.new_in_this_release``` and merge them with your 
@@ -34,6 +34,15 @@ To compare cfg versions the ```diff``` utility is your friend:
 sudo diff -urN /etc/openquake/openquake.cfg /etc/openquake/openquake.cfg.new_in_this_release
 ```
 See an [example](https://github.com/gem/oq-engine/wiki/openquake.cfg-diff-example).
+
+**Please note**: PostgreSQL and RabbitMQ must be started, even on a worker node, to successful complete the upgrade. For example, the right upgrade procedure on a worker node should is:
+```
+sudo service postgresql start
+sudo service rabbitmq-server start
+sudo apt-get install python-oq-.*
+sudo service postgresql stop
+sudo service rabbitmq-server stop
+```
 
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the package. There are several demo calculations located in `/usr/openquake/engine/demos`. Example:
