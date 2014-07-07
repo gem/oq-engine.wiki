@@ -29,7 +29,7 @@ You have then to check the new configuration settings in ```/etc/openquake/openq
 mv /etc/openquake/openquake.cfg.new_in_this_release /etc/openquake/openquake.cfg
 ```
 
-**Please note**: PostgreSQL and RabbitMQ must be started, even on a worker node, to successful complete the upgrade. For example, the right upgrade procedure on a worker node should is:
+**Please note**: PostgreSQL and RabbitMQ must be started, even on a worker node, to successful complete the upgrade. For example, the right upgrade procedure on a worker node is:
 ```
 sudo service postgresql start
 sudo service rabbitmq-server start
