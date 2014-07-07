@@ -35,7 +35,7 @@ sudo diff -urN /etc/openquake/openquake.cfg /etc/openquake/openquake.cfg.new_in_
 ```
 See an [example](https://github.com/gem/oq-engine/wiki/openquake.cfg-diff-example).
 
-**Please note**: PostgreSQL and RabbitMQ must be started, even on a worker node, to successful complete the upgrade. For example, the right upgrade procedure on a worker node should is:
+**Please note**: PostgreSQL and RabbitMQ must be started, even on a worker node, to successful complete the upgrade. For example, the right upgrade procedure on a worker node is:
 ```
 sudo service postgresql start
 sudo service rabbitmq-server start
