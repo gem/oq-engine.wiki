@@ -33,7 +33,7 @@ listen_addresses = '*'
 ### max_connections 
 * See [http://www.postgresql.org/docs/current/static/runtime-config-connection.html#GUC-MAX-CONNECTIONS](http://www.postgresql.org/docs/current/static/runtime-config-connection.html#GUC-MAX-CONNECTIONS)
 
-By default Postres allows a maximum of 100 simultaneous connections.  By default celery will create a worker process for each available core - so max_connections should be at least the number of available worker cores.  
+By default Postres allows a maximum of 100 simultaneous connections.  By default celery will create a worker process for each available core - so max_connections should be at least twice number of available worker cores.  
 
 Note that changing max_connections may also imply operating-system level changes, please see [http://www.postgresql.org/docs/current/static/kernel-resources.html](http://www.postgresql.org/docs/current/static/kernel-resources.html) for details.
 
