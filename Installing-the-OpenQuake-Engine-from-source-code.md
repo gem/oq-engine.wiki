@@ -32,6 +32,7 @@ git clone https://github.com/gem/oq-engine.git
 git clone https://github.com/gem/oq-hazardlib.git
 git clone https://github.com/gem/oq-risklib.git
 git clone https://github.com/gem/oq-nrmllib.git
+git clone https://github.com/gem/oq-commonlib.git
 ```
 
 If you're planning on modifying your own copy of the code, you'll want to clone from your own fork instead.
