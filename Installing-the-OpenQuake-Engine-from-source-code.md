@@ -57,10 +57,16 @@ to this
 You'll need to restart postgres for this change to take effect:
 ```bash sudo service postgresql restart```
 
-Now set up the DB schema.
+Now set up the DB.
 ```bash
 cd /path/to/oq-engine  # this is the source clone folder
 sudo -u postgres ./bin/oq_create_db --db-name=openquake --schema-path=openquake/engine/db/schema
+```
+
+Finally upgrade the DB.
+
+```bash
+./openquake/engine/bin/openquake_cli.py --upgrade-db
 ```
 
 ## Configure the database
