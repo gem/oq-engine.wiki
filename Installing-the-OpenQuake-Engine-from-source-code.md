@@ -60,7 +60,7 @@ You'll need to restart postgres for this change to take effect:
 Now set up the DB.
 ```bash
 cd /path/to/oq-engine  # this is the source clone folder
-sudo -u postgres ./bin/oq_create_db --db-name=openquake --schema-path=openquake/engine/db/schema
+sudo -u postgres ./bin/oq_create_db --db-name=openquake2 --schema-path=openquake/engine/db/schema
 ```
 
 Finally upgrade the DB.
