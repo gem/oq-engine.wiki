@@ -12,7 +12,7 @@ to run a risk calculation with OpenQuake 2.0: instead, you must recompute the ha
 files.
 
 OpenQuake 2.0 internally uses a new database called `openquake2` and has no access to the
-old database `openquake` used by OpenQuake 1.0. That means that the upgrade procedure will not
+old database `openquake` used by OpenQuake 1.0. The upgrade procedure will not
 touch the old database at all and you can safely remove it, assuming you are not interested in
 the old data.
 
