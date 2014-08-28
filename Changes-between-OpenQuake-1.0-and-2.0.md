@@ -7,7 +7,7 @@ and _all of the input files have stayed the same_.
 
 You should not expect the numbers of an OpenQuake 2.0 computation to be exactly identical to the numbers
 of an OpenQuake 1.0 computation, because the algorithms or the underlying implementation may have changed,
-or because bugs may have been fixed. In particular you cannot use the hazard computed with OpenQuake 1.0
+or because bugs may have been fixed. Moreover, you cannot use the hazard computed with OpenQuake 1.0
 to run a risk calculation with OpenQuake 2.0: instead, you must recompute the hazard by using the original
 files.
 
