@@ -19,9 +19,9 @@ the old data.
 Whereas the internal changes have been *huge*, the changes visible to the final users are very minor.
 I am listing them here:
 
-1. the configuration file openquake.cfg has changed. There are some new parameters, some have been
+1. the configuration file `openquake.cfg` has changed. There are some new parameters, some have been
    dropped and the name of the database has changed. If you upgrade to OpenQuake 2.0 you must
-   manually change the file openquake.cfg.
+   manually change the file `openquake.cfg`.
 
 2. the command `openquake --run-risk <risk.ini> --hazard-calculation-id=<hid>` has been changed to
    `openquake --run-risk <risk.ini> --hazard-job-id=<jid>`; now you must pass the ID of the job
