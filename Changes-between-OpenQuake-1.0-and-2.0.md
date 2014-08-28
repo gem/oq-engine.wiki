@@ -23,7 +23,7 @@ I am listing them here:
    dropped and the name of the database has changed. If you upgrade to OpenQuake 2.0 you must
    manually change the file `openquake.cfg`.
 
-2. the command `openquake --run-risk <risk.ini> --hazard-calculation-id=<hid>` has been changed to
+2. the command `openquake --run-risk <risk.ini> --hazard-calculation-id=<hid>` has been replaced by
    `openquake --run-risk <risk.ini> --hazard-job-id=<jid>`; now you must pass the ID of the job
    that generated the hazard, not the ID of the hazard calculation
 
