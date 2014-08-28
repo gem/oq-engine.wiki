@@ -2,7 +2,7 @@ The OpenQuake 2.0 release is a major improvement with respect to the OpenQuake 1
 
 The performance of all calculators has been improved significatively (in some cases even of
 several orders of magnitude), the database structure has changed, the underlying dependencies
-have changed and a lot of bugs were fixed. Most of the changes have been backward compatible thought,
+have changed and a lot of bugs were fixed. Most of the changes have been backward compatible though,
 and _all of the input files have stayed the same_.
 
 You should not expect the numbers of an OpenQuake 2.0 computation to be exactly identical to the numbers
