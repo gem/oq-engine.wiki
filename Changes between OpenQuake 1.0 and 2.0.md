@@ -1,0 +1,33 @@
+The OpenQuake 2.0 release is a major improvement with respect to the OpenQuake 1.0 release.
+
+The performance of all calculators has been improved significatively (in some cases even of
+several orders of magnitude), the database structure has changed, the underlying dependencies
+have changed and a lot of bugs were fixed. Most of the changes have been backward compatible though,
+and _all of the input files have stayed the same_.
+
+You should not expect the numbers of an OpenQuake 2.0 computation to be exactly identical to the numbers
+of an OpenQuake 1.0 computation, because the algorithms or the underlying implementation may have changed,
+or because bugs may have been fixed. Moreover, you cannot use the hazard computed with OpenQuake 1.0
+to run a risk calculation with OpenQuake 2.0: instead, you must recompute the hazard by using the original
+files.
+
+OpenQuake 2.0 internally uses a new database called `openquake2` and has no access to the
+old database `openquake` used by OpenQuake 1.0. The upgrade procedure will not
+touch the old database at all and you can safely remove it, assuming you are not interested in
+the old data.
+
+Whereas the internal changes have been *huge*, the changes visible to the final users are very minor.
+I am listing them here:
+
+1. the configuration file `openquake.cfg` has changed. There are some new parameters, some have been
+   dropped and the name of the database has changed. If you upgrade to OpenQuake 2.0 you must
+   manually change the file `openquake.cfg`.
+
+2. the command `openquake --run-risk <risk.ini> --hazard-calculation-id=<hid>` has been replaced by
+   `openquake --run-risk <risk.ini> --hazard-job-id=<jid>`; now you must pass the ID of the job
+   that generated the hazard, not the ID of the hazard calculation
+
+3. the acceptable values of the parameter `calculation_mode` in the risk configuration files have
+   changed; in particular whereas before the values were `classical`, `event_based` and
+   `scenario`, now you must write `classical_risk`, `event_based_risk` and `scenario_risk` instead.
+   The values  `classical`, `event_based` and `scenario` are now reserved to the hazard calculators.
