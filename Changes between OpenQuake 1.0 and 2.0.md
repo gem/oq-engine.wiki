@@ -31,3 +31,6 @@ I am listing them here:
    changed; in particular whereas before the values were `classical`, `event_based` and
    `scenario`, now you must write `classical_risk`, `event_based_risk` and `scenario_risk` instead.
    The values  `classical`, `event_based` and `scenario` are now reserved to the hazard calculators.
+
+4. in the past, when doing a GMF calculation with correlation the syntax `ground_motion_correlation_params = {"vs30_clustering": false}` was accepted; now you must write `ground_motion_correlation_params = {"vs30_clustering": False}` with capital "F"; the same for `true`, now it must be writte `True`;
+`0` and `1` are also acceptable values, as they were before.
