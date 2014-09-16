@@ -21,7 +21,8 @@ I am listing them here:
 
 1. the configuration file `openquake.cfg` has changed. There are some new parameters, some have been
    dropped and the name of the database has changed. If you upgrade to OpenQuake 2.0 you must
-   manually change the file `openquake.cfg`. You can see the format of the [latest configuration file on GitHub](https://github.com/gem/oq-engine/blob/master/openquake.cfg).
+   manually change the file `openquake.cfg`. You can see the format of the [latest configuration file on GitHub](https://github.com/gem/oq-engine/blob/master/openquake.cfg). You may also need to change the
+   PostgreSQL permissions in the file pg_hba.conf so that the database openquake2 can be accessed.
 
 2. the command `openquake --run-risk <risk.ini> --hazard-calculation-id=<hid>` has been replaced by
    `openquake --run-risk <risk.ini> --hazard-job-id=<jid>`; now you must pass the ID of the job
