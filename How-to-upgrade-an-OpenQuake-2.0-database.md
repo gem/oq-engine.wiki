@@ -5,7 +5,7 @@ is a mechanism to keep in sync an OpenQuake 2.0 database with future versions of
 openquake --what-if-I-upgrade
 ---------------------------------------
 
-To help the users wondering if they should migrate to the newest version
+To help the users wondering if they should migrate to a newer version
 of OpenQuake or not, a command-line switch ``--what-if-I-upgrade``
 has been be added to the ``openquake`` script: when invoked, this
 command will look at the [directory containing the upgrade scripts]
