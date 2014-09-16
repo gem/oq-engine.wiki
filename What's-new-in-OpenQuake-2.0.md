@@ -17,3 +17,29 @@ Moreover a few new features have been added.
 3. An optimization has been added for the case where the hazard is known at the sites of the exposure.
    In that case the hazard data can be extracted directly without geospatial queries and the risk
    calculation is faster.
+
+4. The validation system has been rewritten and now it is much more effective and accurate than before,
+   i.e. the user gets better error messages for invalid input. Several bugs in this area have been
+   closed, even if certainly there will be more work to do on this front.
+
+5. The procedure to import the source models has been improved: it is now faster and more memory efficient.
+
+6. The risk calculators are now more memory efficient and faster than before; moreover the robustness of
+   the results has improved, bugs have been fixed and several new correcteness tests have been added.
+
+7. The task distribution in the hazard calculators has improved substantially: now the tasks are more
+   homogeneous in size and it is less likely to have a single slow tasks slowing down the
+   entire computation. Also, there is in place a mechanism to split large sources into small sources,
+   to make the tasks more regular in source size.
+
+8. The logic tree mechanism for GSIMs have been rewritten and an optimization has been put in place,
+   so that the engine does not perform needless computations for non-relevant tectonic region types
+   (a tectonic region type is not relevant if, even if it is in the logic tree file, there are no
+   sources for that tectonic region type in the source model within the integration distance).
+
+9. A lot of the logic of the engine has been moved into a different repository, [oq-commonlib]
+   (https://github.com/gem/oq-commonlib): that means that now it is much easier for hazard and risk
+   scientists to use the libraries underlying the engine programmatically.
+ 
+
+
