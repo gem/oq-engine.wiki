@@ -107,7 +107,7 @@ different than before. Then, it order to be consistent, one must
 repeat the hazard calculation with the new version of OpenQuake.
 
 The migration procedure is particularly useful for people using
-OpenQuake from GitHub. Since there is work on the engine every day,
+OpenQuake from GitHub or the nightly builds. Since there is work on the engine every day,
 there is essentially a new version every day. However versions
 breaking compatibility between hazard and risk are rare (say 2-3 per
 year): so it is normally safe to use hazard results from an old
