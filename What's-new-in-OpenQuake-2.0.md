@@ -41,7 +41,7 @@ Moreover a few new features have been added.
    (https://github.com/gem/oq-commonlib): that means that now it is much easier for hazard and risk
    scientists to use the libraries underlying the engine programmatically.
  
-On top of that, there is perhaps the most important improvement of the all:
+On top of that, there is perhaps the most important improvement of them all:
 
 *now you can upgrade the engine without destroying the database*.
 
