@@ -1,5 +1,5 @@
 There is no support to upgrade an OpenQuake 1.0 database to an OpenQuake 2.0 database,
-since the migration procedure would be too slow to make it practical. However there
+since the migration procedure would be too complex and too slow to make it practical. However there
 is a mechanism to keep in sync an OpenQuake 2.0 database with future versions of the code.
 
 openquake --what-if-I-upgrade
