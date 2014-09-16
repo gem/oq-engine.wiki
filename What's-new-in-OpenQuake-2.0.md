@@ -41,5 +41,9 @@ Moreover a few new features have been added.
    (https://github.com/gem/oq-commonlib): that means that now it is much easier for hazard and risk
    scientists to use the libraries underlying the engine programmatically.
  
+On top of that, there is perhaps the most important improvement of the all:
 
+*now you can upgrade the engine without destroying you database*.
 
+That means that the users can keep updated their system with the OpenQuake nightly builds without 
+having too worry too much. We added a page [describing how to upgrade your database]().
