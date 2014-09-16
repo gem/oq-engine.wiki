@@ -1,9 +1,9 @@
 The OpenQuake 2.0 release is a major improvement with respect to the OpenQuake 1.0 release.
 
 The performance of all calculators has been improved significatively (in some cases even of
-several orders of magnitude), the database structure has changed, the underlying dependencies
+several orders of magnitude), the database name and structure have changed, the underlying dependencies
 have changed and a lot of bugs were fixed. Most of the changes have been backward compatible though,
-and _all of the input files have stayed the same_.
+and _all of the XML input files have stayed the same_.
 
 You should not expect the numbers of an OpenQuake 2.0 computation to be exactly identical to the numbers
 of an OpenQuake 1.0 computation, because the algorithms or the underlying implementation may have changed,
