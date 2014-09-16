@@ -46,4 +46,4 @@ On top of that, there is perhaps the most important improvement of them all:
 *now you can upgrade the engine without destroying the database*.
 
 That means that the users can keep updated their system with the OpenQuake nightly builds without 
-having too worry too much. We added a page [describing how to upgrade your database](https://github.com/gem/oq-engine/wiki/How-to-upgrade-an-OpenQuake-2.0-database).
+having too worry too much. We added a page [describing how to upgrade from OpenQuake 2.0 up to higher versions](https://github.com/gem/oq-engine/wiki/How-to-upgrade-an-OpenQuake-2.0-database).
