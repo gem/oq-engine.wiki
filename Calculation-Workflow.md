@@ -1,13 +1,13 @@
 ### Calculation Workflow
 
-Calculation workflows are broken into 6 distinct phases. In order of execution, they are: pre-execute, execute, post-execute, post-process, export, and cleanup. The purpose of each phase is defined below. 
+Calculation workflows are broken into 6 distinct phases. In order of execution, they are: pre-execute, execute, post-execute, post-process, export, and cleanup. The purpose of each phase is defined below.
 
 ### Pre-execute
 
 The pre-execution phase in intended for:
 - parsing and preparing inputs (“unzipping” input XML files into the database, for example)
-- initializing the calculation “work packages” (and saving them to the database)
-- initializing “container” DB records to hold computed results
+- initialising the calculation “work packages” (and saving them to the database)
+- initialising “container” DB records to hold computed results
 
 ### Execute
 
@@ -23,9 +23,10 @@ As part of the calculation configuration, a user may wish to turn on various pos
 
 The post-processing options available depend on the calculation mode. Here are some examples:
 
-- Classical PSHA hazard calculations primarily produce hazard curves. Post processing artifacts for CPSHA include mean hazard curves, quantile hazard curves, hazard maps, and uniform hazard spectra.
-- Event-Based hazard calculations primarily produce stochastic event sets and (optionally) ground motion fields. Post processing artifacts for Event-Based calculations include hazard curves computed from a set of ground motion fields. (This method of producing hazard curves is an alternative to the Classical approach. Given enough ground motion field realizations, in theory the hazard curves produced from GMFs will converge to the curves produced through the Classical approach.)
-Export
+- Classical PSHA hazard calculations primarily produce hazard curves. Post processing artefacts for CPSHA include mean hazard curves, quantile hazard curves, hazard maps, and uniform hazard spectra.
+- Event-Based hazard calculations primarily produce stochastic event sets and (optionally) ground motion fields. Post processing artefacts for Event-Based calculations include hazard curves computed from a set of ground motion fields. (This method of producing hazard curves is an alternative to the Classical approach. Given enough ground motion field realisations, in theory the hazard curves produced from GMFs will converge to the curves produced through the Classical approach.)
+
+### Export
 
 If a user specifies the `--exports` option on the command line, all calculation results will automatically be exported from the database to NRML XML.
 
