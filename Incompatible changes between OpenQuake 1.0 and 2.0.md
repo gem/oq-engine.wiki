@@ -1,4 +1,4 @@
-The OpenQuake 2.0 release is a major improvement with respect to the OpenQuake 1.0 release.
+The OpenQuake 2.0 release is a major change with respect to the OpenQuake 1.0 release.
 You can find a detailed list of the improvements [on this page](https://github.com/gem/oq-engine/wiki/What's-new-in-OpenQuake-2.0).
 
 A few new features were added and the performance of all calculators has been improved significatively in some cases even of several orders of magnitude. Moreover the database name and structure have changed, the underlying dependencies have changed and a lot of bugs were fixed. Most of the changes have been backward compatible though.
