@@ -18,7 +18,7 @@ Whereas the internal changes have been *huge*, the changes visible to the final 
 I am listing them here:
 
 0. We found a couples of errors in the XML source model files. Old files are now rejected if
-   1) they contain duplicated IDs or 2) they contain invalid geometries
+   they contain duplicated IDs or they contain invalid geometries
 
 1. the configuration file `openquake.cfg` has changed. There are some new parameters, some have been
    dropped and the name of the database has changed. If you upgrade to OpenQuake 2.0 you must
