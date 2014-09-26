@@ -1,7 +1,7 @@
 The OpenQuake 2.0 release is a major improvement with respect to the OpenQuake 1.0 release.
 You can find a detailed list of the improvements [on this page](https://github.com/gem/oq-engine/wiki/What's-new-in-OpenQuake-2.0).
 
-A few new features were added and the performance of all calculators has been improved significatively in some cases even of several orders of magnitude. Moreover the database name and structure have changed, the underlying dependencies have changed and a lot of bugs were fixed. Most of the changes have been backward compatible though, and _all of the XML input files have stayed the same_.
+A few new features were added and the performance of all calculators has been improved significatively in some cases even of several orders of magnitude. Moreover the database name and structure have changed, the underlying dependencies have changed and a lot of bugs were fixed. Most of the changes have been backward compatible though.
 
 You should not expect the numbers of an OpenQuake 2.0 computation to be exactly identical to the numbers
 of an OpenQuake 1.0 computation, because the algorithms or the underlying implementation may have changed,
@@ -16,6 +16,9 @@ the old data.
 
 Whereas the internal changes have been *huge*, the changes visible to the final users are very minor.
 I am listing them here:
+
+0. We found a couples of errors in the XML source model files. Old files are now rejected if
+   1) they contain duplicated IDs or 2) they contain invalid geometries
 
 1. the configuration file `openquake.cfg` has changed. There are some new parameters, some have been
    dropped and the name of the database has changed. If you upgrade to OpenQuake 2.0 you must
@@ -33,3 +36,7 @@ I am listing them here:
 
 4. in the past, when doing a GMF calculation with correlation the syntax `ground_motion_correlation_params = {"vs30_clustering": false}` was accepted; now you must write `ground_motion_correlation_params = {"vs30_clustering": False}` with capital `F`; the same for `true`, now it must be written `True`;
 `0` and `1` are accepted flags, as they were before.
+
+5. Now you cannot specify both `intensity_measure_types` and `intensity_measure_types_and_levels`; if
+   the levels are known (explicitly or by reading them from the risk models) just remove the line
+   `intensity_measure_types = ` from the `job.ini` file
