@@ -25,10 +25,6 @@ I am listing them here:
    manually change the file `openquake.cfg`. You can see the format of the [latest configuration file on GitHub](https://github.com/gem/oq-engine/blob/master/openquake.cfg). You may also need to change the
    PostgreSQL permissions in the file pg_hba.conf so that the database openquake2 can be accessed.
 
-2. the command `openquake --run-risk <risk.ini> --hazard-calculation-id=<hid>` has been replaced by
-   `openquake --run-risk <risk.ini> --hazard-job-id=<jid>`; now you must pass the ID of the job
-   that generated the hazard, not the ID of the hazard calculation
-
 3. the acceptable values of the parameter `calculation_mode` in the risk configuration files have
    changed; in particular whereas before the values were `classical`, `event_based` and
    `scenario`, now you must write `classical_risk`, `event_based_risk` and `scenario_risk` instead.
