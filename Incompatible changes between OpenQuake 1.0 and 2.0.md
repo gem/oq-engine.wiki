@@ -36,3 +36,6 @@ I am listing them here:
 5. Now you cannot specify both `intensity_measure_types` and `intensity_measure_types_and_levels`; if
    the `intensity_measure_types_and_levels`are known (explicitly or by reading them from the risk models)
    you must remove the line `intensity_measure_types = ` from the `job.ini` file, if it is there.
+
+6. The format to export the GMFs from a scenario computation has changed: now it is the same as
+   for event based computations, apart from the optional attribute investigationTime, which is missing
