@@ -22,8 +22,12 @@
 * [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-Nightly-using-LXC)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
 
-#### Multiple nodes installation
+#### Upcoming Release 2.0
+* [What's new in OpenQuake 2.0](https://github.com/gem/oq-engine/wiki/What's-new-in-OpenQuake-2.0)
+* [Incompatible changes between OpenQuake 1.0 and 2.0](https://github.com/gem/oq-engine/wiki/Incompatible-changes-between-OpenQuake-1.0-and-2.0)
+* [How to upgrade an OpenQuake 2.0 database](https://github.com/gem/oq-engine/wiki/How-to-upgrade-an-OpenQuake-2.0-database)
 
+#### Multiple nodes installation
 * [Running OQ Engine on a cluster](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-on-Multiple-Nodes)
 * [Storage requirements](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-on-Multiple-Nodes#storage-requirements)
 * [Hardware Suggestions](https://github.com/gem/oq-engine/wiki/Hardware-Suggestions#wiki-large-scalemulti-node-configuration)
