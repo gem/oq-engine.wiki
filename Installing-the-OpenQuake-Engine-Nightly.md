@@ -37,7 +37,7 @@ See an [example](https://github.com/gem/oq-engine/wiki/openquake.cfg-diff-exampl
 Finally upgrade your database:
 
 ```bash
-openquake --upgrade-db
+oq-engine --upgrade-db
 ```
 
 **Please note**: PostgreSQL and RabbitMQ must be started, even on a worker node, to successful complete the upgrade. For example, the right upgrade procedure on a worker node is:
@@ -53,7 +53,7 @@ sudo service rabbitmq-server stop
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the package. There are several demo calculations located in `/usr/openquake/engine/demos`. Example:
 <pre>
-openquake --run-hazard=/usr/openquake/engine/demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini --no-distribute
+oq-engine --run-hazard=/usr/openquake/engine/demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini --no-distribute
 </pre>
 
 The output should look something like this:
@@ -116,7 +116,7 @@ celeryd --purge &
 
 Then run `openquake` without the `--no-distribute` option:
 <pre>
-openquake --run-hazard=/usr/openquake/engine/demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini
+oq-engine --run-hazard=/usr/openquake/engine/demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini
 </pre>
 
 ## More commands
