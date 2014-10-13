@@ -19,7 +19,7 @@ where the extension can be `.sql` or `.py` and the `optional-flag` can
 be `-danger` or `-slow`; the flag `-danger` identifies the
 scripts that can potentially destroy data, whereas the flag `-slow`
 identifies the scripts that can potentially be slow. When running
-the `openquake --what-if-I-upgrade` command, the user will get
+the `oq-engine --what-if-I-upgrade` command, the user will get
 something like that:
 
 ```
@@ -71,7 +71,7 @@ The user will go back to a versions that worked, and will tell
 us about the problem she had, so that we can help with a solution
 to make the migration possible. We also added a command
 
-  `$ openquake --version-db`
+  `$ oq-engine --version-db`
 
 which prints out the current version of the database.
 
