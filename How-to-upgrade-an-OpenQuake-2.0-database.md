@@ -58,7 +58,7 @@ that even if there are no database migrations a new release of
 OpenQuake can contain different algorithms and/or bug fixes
 and so can produce different numbers than the old release.
 
-Fine points about database migrations
+The fine points about database migrations
 --------------------------------------------------
 
 Whereas we test all of our migration scripts on our development, testing and
