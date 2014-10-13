@@ -43,4 +43,4 @@ I am listing them here:
    you must remove the line `intensity_measure_types = ` from the `job.ini` file, if it is there.
 
 6. The format to export the GMFs from a scenario computation has changed: now it is the same as
-   for event based computations, apart from the optional attribute investigationTime, which is missing
+   for event based computations, apart from the optional attribute `investigationTime`, which is missing
