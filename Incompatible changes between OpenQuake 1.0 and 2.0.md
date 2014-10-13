@@ -17,6 +17,10 @@ the old data.
 Whereas the internal changes have been *huge*, the changes visible to the final users are very minor.
 I am listing them here:
 
+0. The `openquake` command has been renamed to oq-engine:
+
+   `$ oq-engine --help`
+
 0. We found a couples of errors in the XML source model files. Old files are now rejected if
    they contain duplicated IDs or they contain invalid geometries.
 
