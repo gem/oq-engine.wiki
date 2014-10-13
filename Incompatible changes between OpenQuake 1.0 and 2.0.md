@@ -17,7 +17,8 @@ the old data.
 Whereas the internal changes have been *huge*, the changes visible to the final users are very minor.
 I am listing them here:
 
-0. The `openquake` command has been renamed to oq-engine:
+0. The `openquake` command has been renamed to oq-engine, and it has a few additional options.
+   You can see them with
 
    `$ oq-engine --help`
 
