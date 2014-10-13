@@ -144,7 +144,7 @@ Then run `bin/oq-engine` without the `--no-distribute` option:
 ```
 
 ## More commands
-For a list of additional commands, type `./bin/openquake --help`.
+For a list of additional commands, type `./bin/oq-engine --help`.
 
 ## Getting help
 If you need help or have questions/comments/feedback for us, you can:
