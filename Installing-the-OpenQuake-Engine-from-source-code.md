@@ -66,7 +66,7 @@ sudo -u postgres ./bin/oq_create_db --db-name=openquake2
 Finally upgrade the DB.
 
 ```bash
-./openquake/engine/bin/openquake_cli.py --upgrade-db
+./bin/oq-engine --upgrade-db
 ```
 
 ## Configure the database
