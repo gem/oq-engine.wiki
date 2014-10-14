@@ -14,7 +14,7 @@ old database `openquake` used by OpenQuake 1.0. The upgrade procedure will not
 touch the old database at all and you can safely remove it, assuming you are not interested in
 the old data.
 
-Whereas the internal changes have been *huge*, the changes visible to the final users are very minor.
+Whereas the internal changes have been *huge*, the changes visible to the final users are few.
 I am listing them here:
 
 0. The `openquake` command has been renamed to `oq-engine`, and it has a few additional options.
