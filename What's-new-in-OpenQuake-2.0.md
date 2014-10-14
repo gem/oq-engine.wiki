@@ -32,7 +32,7 @@ Moreover a few new features have been added.
    entire computation. Also, there is in place a mechanism to split large sources into small sources,
    to make the tasks more regular in source size.
 
-8. The logic tree mechanism for GSIMs have been rewritten and an optimization has been put in place,
+8. The logic tree mechanism for GSIMs has been rewritten and an optimization has been put in place,
    so that the engine does not perform needless computations for non-relevant tectonic region types
    (a tectonic region type is not relevant if, even if it is in the logic tree file, there are no
    sources for that tectonic region type in the source model within the integration distance).
