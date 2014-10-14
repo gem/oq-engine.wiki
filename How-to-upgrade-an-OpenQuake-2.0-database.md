@@ -7,7 +7,7 @@ oq-engine --what-if-I-upgrade
 
 To help the users wondering if they should migrate to a newer version
 of OpenQuake or not, a command-line switch ``--what-if-I-upgrade``
-has been be added to the ``openquake`` script: when invoked, this
+has been be added to the ``oq-engine`` script: when invoked, this
 command will look at the [directory containing the upgrade scripts]
 (https://github.com/gem/oq-engine/tree/master/openquake/engine/db/schema/upgrades) on GitHub and figure out which migrations are missing in your version
 of OpenQuake. The name of the upgrade scripts follow the following
