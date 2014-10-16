@@ -15,10 +15,10 @@
 * [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-1.0-using-LXC)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/OpenQuake-1.0-Technology-Stack)
 
-#### Upcoming Release 2.0
-* [What's new in OpenQuake 2.0](https://github.com/gem/oq-engine/wiki/What's-new-in-OpenQuake-2.0)
-* [Incompatible changes between OpenQuake 1.0 and 2.0](https://github.com/gem/oq-engine/wiki/Incompatible-changes-between-OpenQuake-1.0-and-2.0)
-* [How to upgrade an OpenQuake 2.0 database](https://github.com/gem/oq-engine/wiki/How-to-upgrade-an-OpenQuake-2.0-database)
+#### Upcoming Release 1.2
+* [What's new in OpenQuake 1.2](https://github.com/gem/oq-engine/wiki/What's-new-in-OpenQuake-1.2)
+* [Incompatible changes between OpenQuake 1.0 and 1.2](https://github.com/gem/oq-engine/wiki/Incompatible-changes-between-OpenQuake-1.0-and-1.2)
+* [How to upgrade an OpenQuake 1.2 database](https://github.com/gem/oq-engine/wiki/How-to-upgrade-an-OpenQuake-1.2-database)
 
 #### Current master
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly)
