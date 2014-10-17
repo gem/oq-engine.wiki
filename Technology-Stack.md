@@ -15,6 +15,7 @@ Python | 2.7
 RabbitMQ | 2.6, 2.7 and 2.8
 PostgreSQL | 9.1
 PostGIS | 1.5
+libgeos | 3.2.2
 
 
 ### Python dependencies
