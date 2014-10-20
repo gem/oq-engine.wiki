@@ -75,19 +75,19 @@ $ sysctl –p
 
 ### 7) Download OpenQuake LXC
 ```bash
-$ cd /tmp && wget http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
+$ cd /tmp && wget http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-141020.tar.bz2
 ```
 
 ### 8) Extract the OpenQuake LXC
 ```bash
-$ tar --numeric-owner -C /var/lib/lxc -xpsjf /tmp/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
+$ tar --numeric-owner -C /var/lib/lxc -xpsjf /tmp/Ubuntu_lxc_12.04_64_oq_master_nightly-141020.tar.bz2
 ```
 
 ### 9) Check if the LXC is installed and ready
 with the command lxc-ls you should see
 ```bash
 $ lxc-ls
-openquake-nightly-140310
+openquake-nightly-141020
 ```
 
 ### 10) Setup the OpenQuake LXC ip address
