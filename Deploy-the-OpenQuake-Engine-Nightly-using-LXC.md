@@ -1,6 +1,6 @@
 ### Host prerequisites
-* Ubuntu 12.04/12.10/13.04/13.10/14.04Beta 64bit
-* Should works also with Fedora >= 17 64bit (use yum instead of apt-get) and [RHEL/CentOS 6](https://github.com/gem/oq-engine/wiki/Installing-LXC-on-CentOS)
+* Ubuntu 12.04/12.10/13.04/13.10/14.04/14.10 64bit
+* Works also with Fedora >= 17 64bit (use yum instead of apt-get), RHEL/CentOS 7 and [RHEL/CentOS 6](https://github.com/gem/oq-engine/wiki/Installing-LXC-on-CentOS)
 * sudo
 * wget
 
@@ -8,23 +8,23 @@
 ```bash
 $ sudo apt-get install lxc
 ```
-Download the OpenQuake LXC archive (current released version is [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2]])
+Download the OpenQuake LXC archive (current released version is [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-141020.tar.bz2]])
 ```bash
-$ cd ~ && wget http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
+$ cd ~ && wget http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_nightly-141020.tar.bz2
 ```
 ### Extract the OpenQuake LXC archive
 ```bash
-$ sudo tar --numeric-owner -C /var/lib/lxc -xpsjf ~/Ubuntu_lxc_12.04_64_oq_master_nightly-140310.tar.bz2
+$ sudo tar --numeric-owner -C /var/lib/lxc -xpsjf ~/Ubuntu_lxc_12.04_64_oq_master_nightly-141020.tar.bz2
 ```
 
 ### Start the OpenQuake LXC container
 ```bash
-$ sudo lxc-start -n openquake-nightly-140310 -d
+$ sudo lxc-start -n openquake-nightly-141020 -d
 ```
 
 ### Login into the OpenQuake LXC container
 ```bash
-$ sudo lxc-console -n openquake-nightly-140310
+$ sudo lxc-console -n openquake-nightly-141020
 ```
 * user: openquake / password: openquake
 * To detach from the container console press ctrl+a then q
@@ -35,10 +35,10 @@ $ sudo lxc-stop -n openquake
 ```
 
 ### Move or copy files
-To move or copy files from the host (your PC) to the OpenQuake LXC container just access it from the host path ```/var/lib/lxc/openquake-nightly-140310/rootfs```.
+To move or copy files from the host (your PC) to the OpenQuake LXC container just access it from the host path ```/var/lib/lxc/openquake-nightly-141020/rootfs```.
 Example:
 ```bash
-$ sudo cp /home/hostuser/job.ini /var/lib/lxc/openquake-nightly-140310/rootfs/home/openquake
+$ sudo cp /home/hostuser/job.ini /var/lib/lxc/openquake-nightly-141020/rootfs/home/openquake
 ```
 
 ### Update the LXC container and the OpenQuake Engine
@@ -48,7 +48,7 @@ $ sudo apt-get update && sudo apt-get upgrade
 Be careful: the upgrade will destroy all the data saved in the OpenQuake DB!
 
 ### Using GIT instead of the nightly packages
-A version of the container which provides the OpenQuake Engine installed via GIT instead of the nightly packages is available at [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_git-140310.tar.bz2]]
+A version of the container which provides the OpenQuake Engine installed via GIT instead of the nightly packages is available at [[http://ftp.openquake.org/oq-master/lxc/Ubuntu_lxc_12.04_64_oq_master_git-141020.tar.bz2]]
 
 ### Useful links
 * https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code
