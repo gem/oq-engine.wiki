@@ -5,9 +5,9 @@ As root user:
 ```bash
 $ rpm -ivh http://mirror.nl.leaseweb.net/epel/6/i386/epel-release-6-8.noarch.rpm
 ```
-### 2) Install LXC 0.9.0 from epel and some other stuff needed
+### 2) Install LXC 1.0.6 from epel and some other stuff needed
 ```bash
-$ yum install --enablerepo=epel-testing lxc lxc-libs lxc-templates bridge-utils libcgroup
+$ yum install lxc lxc-libs lxc-templates bridge-utils libcgroup
 ```
 ### 3) Enable the cgroups
 ```bash
