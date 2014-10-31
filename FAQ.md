@@ -1,3 +1,9 @@
+### Supported operating systems
+
+Currently only **Ubuntu 12.04 LTS** (Precise Pangolin), both 32 and 64 bit, is supported.
+
+An unofficial, experimental port to CentOS/RHEL is available at https://github.com/daniviga/openquake-centos
+
 ### DatabaseError: invalid byte sequence for encoding "UTF8": 0x00
 
 A more detailed stack trace:
