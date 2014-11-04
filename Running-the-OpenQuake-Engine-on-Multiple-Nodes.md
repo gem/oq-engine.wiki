@@ -57,8 +57,21 @@ timeout=0
 
 See also security considerations below.
 
-## OpenQuake engine Worker node Configuration Files
-On all worker nodes, the following files should be modified to refer to the Postres, Redis and Rabbit servers:
+## OpenQuake engine Master node Configuration File
+In the master node, the following file should be modified to refer to the Postres, Redis and Rabbit servers:
+
+/etc/openquake/openquake.cfg:
+```
+# maximum number of tasks to spawn concurrently
+concurrent_tasks = [number_of_workers * 2]
+```
+
+The ```concurrent_tasks``` value must be set at _[number_of_workers * 2]_ (on a 128 cores cluster it would be 256).
+
+**NOTE** that the /etc/openquake/openquake.cfg file can be overridden by an openquake.cfg file in the current working directory.
+
+## OpenQuake engine Worker node Configuration File
+On all worker nodes, the following file should be modified to refer to the Postres, Redis and Rabbit servers:
 
 /etc/openquake/openquake.cfg:
 ```
@@ -84,8 +97,6 @@ name = openquake
 host = localhost
 port = 5432
 ```
-
-**NOTE** that the /etc/openquake/openquake.cfg file can be overridden by an openquake.cfg file in the current working directory.
 
 ## Running calculations
 Run celeryd on all of the worker nodes, and openquake on the control node.
