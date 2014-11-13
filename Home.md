@@ -9,7 +9,9 @@
 * [Glossary of Terms](https://github.com/gem/oq-engine/wiki/Glossary-of-Terms)
 * [Issues profiler](https://github.com/gem/openquake-profiler)
 
-#### Release 1.0
+#### Release 1.0 (legacy)
+Version 1.0 will be soon replaced by version 1.2. If you are planning a fresh, new installation we suggest you to try the [latest master code](https://github.com/gem/oq-engine/wiki#current-master).
+
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.0)
 * [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-1.0/)
 * [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-1.0-using-LXC)
