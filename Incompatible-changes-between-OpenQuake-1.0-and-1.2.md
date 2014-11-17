@@ -17,16 +17,23 @@ the old data.
 Whereas the internal changes have been *huge*, the changes visible to the final users are few.
 I am listing them here:
 
-0. The `openquake` command has been renamed to `oq-engine`, and it has a few additional options.
+0. The `openquake` command has been renamed to `oq-engine`, and it has different options.
    You can see them with
 
    `$ oq-engine --help`
 
-9. The export logic has been simplified; as a consequence the command-line options for export have
+1. In particular the command-line options for export have
    been reduced. Before we had `--exports`, `--export-hazard-output`, `--export-hazard-outputs`,
    `--export-risk-output`, `--export-risk-outputs`, `--list-hazard-outputs`, `--list-risk-outputs`;
    now we have `--export-all`, `--export-output`, `--export-outputs`, `--list-outputs`.
 
+2. There is now a command-line option
+
+  `$ oq-engine --mke-html-report today`
+
+   which generates a HTML file with performance information about the computations ran today;
+   you can generate the report for past day by giving an ISO date in the format YYYY-MM-DD.
+ 
 0. We found a couples of errors in the XML source model files. Old files are now rejected if
    they contain duplicated IDs or if they contain invalid geometries.
 
