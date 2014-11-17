@@ -37,7 +37,12 @@ Moreover a few new features have been added.
    (a tectonic region type is not relevant if, even if it is in the logic tree file, there are no
    sources for that tectonic region type in the source model within the integration distance).
 
-9. A lot of the logic of the engine has been moved into a different repository, [oq-commonlib]
+9. The export logic has been simplified; as a consequence the command-line options for export have
+   been reduced. Before we had `--exports`, `--export-hazard-output`, `--export-hazard-outputs`,
+   `--export-risk-output`, `--export-risk-outputs`, `--list-hazard-outputs`, `--list-risk-outputs`;
+   now we have `--export-all`, `--export-output`, `--export-outputs`, `--list-outputs`.
+
+10. A lot of the logic of the engine has been moved into a different repository, [oq-commonlib]
    (https://github.com/gem/oq-commonlib): that means that now it is much easier for hazard and risk
    scientists to use the libraries underlying the engine programmatically.
  
