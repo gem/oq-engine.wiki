@@ -1,3 +1,11 @@
+>LXC (LinuX Containers) is an operating system–level virtualization method for running multiple isolated Linux systems (containers) on a single control host.
+
+>The Linux kernel comprises cgroups for resource isolation (CPU, memory, block I/O, network, etc.) that does not require starting any virtual machines. Cgroups also provides namespace isolation to completely isolate applications' view of the operating environment, including process trees, network, user ids and mounted file systems.
+
+>LXC combines cgroups and namespace support to provide an isolated environment for applications. Docker can also use LXC as one of its execution drivers, enabling image management and providing deployment services.
+
+http://en.wikipedia.org/wiki/LXC
+
 ### Host prerequisites
 * Ubuntu 12.04/12.10/13.04/13.10/14.04Beta 64bit
 * Should works also with Fedora >= 17 64bit (use yum instead of apt-get) and [RHEL/CentOS 6](https://github.com/gem/oq-engine/wiki/Installing-LXC-on-CentOS)
