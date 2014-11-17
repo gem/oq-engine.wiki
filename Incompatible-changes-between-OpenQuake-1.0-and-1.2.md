@@ -22,6 +22,11 @@ I am listing them here:
 
    `$ oq-engine --help`
 
+9. The export logic has been simplified; as a consequence the command-line options for export have
+   been reduced. Before we had `--exports`, `--export-hazard-output`, `--export-hazard-outputs`,
+   `--export-risk-output`, `--export-risk-outputs`, `--list-hazard-outputs`, `--list-risk-outputs`;
+   now we have `--export-all`, `--export-output`, `--export-outputs`, `--list-outputs`.
+
 0. We found a couples of errors in the XML source model files. Old files are now rejected if
    they contain duplicated IDs or if they contain invalid geometries.
 
