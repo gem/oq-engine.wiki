@@ -29,7 +29,7 @@ I am listing them here:
 
 2. There is now a command-line option
 
-  `$ oq-engine --mke-html-report today`
+  `$ oq-engine --make-html-report today`
 
    which generates a HTML file with performance information about the computations ran today;
    you can generate the report even for past days by giving an ISO date in the format YYYY-MM-DD.
