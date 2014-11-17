@@ -37,17 +37,17 @@ I am listing them here:
 0. We found a couples of errors in the XML source model files. Old files are now rejected if
    they contain duplicated IDs or if they contain invalid geometries.
 
-1. the configuration file `openquake.cfg` has changed. There are some new parameters, some have been
+1. The configuration file `openquake.cfg` has changed. There are some new parameters, some have been
    dropped and the name of the database has changed. If you upgrade to OpenQuake 1.2 you must
    manually change the file `openquake.cfg`. You can see the format of the [latest configuration file on GitHub](https://github.com/gem/oq-engine/blob/master/openquake.cfg). You may also need to change the
    PostgreSQL permissions in the file pg_hba.conf so that the database openquake2 can be accessed.
 
-3. the acceptable values of the parameter `calculation_mode` in the risk configuration files have
+3. The acceptable values of the parameter `calculation_mode` in the risk configuration files have
    changed; in particular whereas before the values were `classical`, `event_based` and
    `scenario`, now you must write `classical_risk`, `event_based_risk` and `scenario_risk` instead.
    The names  `classical`, `event_based` and `scenario` are now reserved to the hazard calculators.
 
-4. in the past, when doing a GMF calculation with correlation the syntax `ground_motion_correlation_params = {"vs30_clustering": false}` was accepted; now you must write `ground_motion_correlation_params = {"vs30_clustering": False}` with capital `F`; the same for `true`, now it must be written `True`;
+4. In the past, when doing a GMF calculation with correlation the syntax `ground_motion_correlation_params = {"vs30_clustering": false}` was accepted; now you must write `ground_motion_correlation_params = {"vs30_clustering": False}` with capital `F`; the same for `true`, now it must be written `True`;
 `0` and `1` are accepted flags, as they were before.
 
 5. Now you cannot specify both `intensity_measure_types` and `intensity_measure_types_and_levels`; if
