@@ -32,7 +32,7 @@ I am listing them here:
   `$ oq-engine --mke-html-report today`
 
    which generates a HTML file with performance information about the computations ran today;
-   you can generate the report for past day by giving an ISO date in the format YYYY-MM-DD.
+   you can generate the report even for past days by giving an ISO date in the format YYYY-MM-DD.
  
 0. We found a couples of errors in the XML source model files. Old files are now rejected if
    they contain duplicated IDs or if they contain invalid geometries.
