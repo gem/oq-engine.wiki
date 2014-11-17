@@ -4,10 +4,10 @@
 >The Linux kernel comprises cgroups for resource isolation (CPU, memory, block I/O, network, etc.) that does not require starting any virtual machines. Cgroups also provides namespace isolation to completely isolate applications' view of the operating environment, including process trees, network, user ids and mounted file systems.
 
 >LXC combines cgroups and namespace support to provide an isolated environment for applications. Docker can also use LXC as one of its execution drivers, enabling image management and providing deployment services.
-http://en.wikipedia.org/wiki/LXC
 
-GEM provides a ready-to-use LXC container with Ubuntu 12.04 and the OpenQuake engine. The LXC is available with OpenQuake installed using Ubuntu packages (for users) and installed with GIT sources (for developers and advanced users). See http://ftp.openquake.org/oq-master/lxc/
+_From http://en.wikipedia.org/wiki/LXC_
 
+**GEM** provides a ready-to-use LXC container with Ubuntu 12.04 and the OpenQuake engine. The LXC is available with OpenQuake installed using Ubuntu packages (for users) and installed with GIT sources (for developers and advanced users). See http://ftp.openquake.org/oq-master/lxc/
 
 ### Host prerequisites
 * Ubuntu 12.04/12.10/13.04/13.10/14.04/14.10 64bit
