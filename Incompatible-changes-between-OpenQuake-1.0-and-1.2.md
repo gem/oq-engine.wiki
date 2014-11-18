@@ -23,9 +23,10 @@ I am listing them here:
    `$ oq-engine --help`
 
 1. In particular the command-line options for export have
-   been reduced. Before we had `--exports`, `--export-hazard-output`, `--export-hazard-outputs`,
+   been reduced. Before we had `--export-hazard-output`, `--export-hazard-outputs`,
    `--export-risk-output`, `--export-risk-outputs`, `--list-hazard-outputs`, `--list-risk-outputs`;
-   now we have `--export-all`, `--export-output`, `--export-outputs`, `--list-outputs`.
+   now we have `--export-output`, `--export-outputs`, `--list-outputs`. The ``--export-type`` option
+   has been removed since it was somewhat redundant with the ``--exports`` option.
 
 2. There is now a command-line option
 
