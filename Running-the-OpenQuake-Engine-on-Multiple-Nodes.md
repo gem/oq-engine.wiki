@@ -80,7 +80,7 @@ The ```concurrent_tasks``` value must be set at _[number_of_workers * 2]_ (on a 
 ## OpenQuake engine Worker node Configuration File
 On all worker nodes, the following file should be modified to refer to the Postres, Redis and Rabbit servers:
 
-/etc/openquake/openquake.cfg:
+/etc/openquake/openquake.cfg (see the ```/etc/openquake/openquake_workers.cfg``` as reference):
 ```
 # Only for OQE <= 1.0.0
 [kvs]
