@@ -10,6 +10,7 @@ https://github.com/gem/oq-engine/wiki/GEM-IT-System-Architecture
 ## Postgres configuration
 The default Postgres configuration does not permit access from other machines: the file /etc/postgresql/9.1/main/pg_hba.conf should be modified to allow access to the "openquake" database from the worker nodes, an example excerpt follows:  
 
+### OpenQuake 1.0
 <pre>
 host   openquake   oq_admin        192.168.10.0/8 md5
 host   openquake   oq_job_init     192.168.10.0/8 md5
@@ -17,7 +18,13 @@ host   openquake   oq_job_superv   192.168.10.0/8 md5
 host   openquake   oq_reslt_writer 192.168.10.0/8 md5
 </pre>
 
-The Postgres manual describes a number of runtime configuration paramaters that may need to be adjusted depending on your cluster configuration:
+### OpenQuake 1.2
+<pre>
+host   openquake2   oq_admin        192.168.10.0/8 md5
+host   openquake2   oq_job_init     192.168.10.0/8 md5
+</pre>
+
+The Postgres manual describes a number of runtime configuration parameters that may need to be adjusted depending on your cluster configuration:
 
 ### listen_addresses 
 * See [http://www.postgresql.org/docs/current/static/runtime-config-connection.html#GUC-LISTEN-ADDRESSES](http://www.postgresql.org/docs/current/static/runtime-config-connection.html#GUC-LISTEN-ADDRESSES)
