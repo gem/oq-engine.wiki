@@ -8,9 +8,14 @@ http://en.wikipedia.org/wiki/LXC
 
 ### Host prerequisites
 * Ubuntu >= 12.04 64bit
-* Fedora >= 17 64bit (use yum instead of apt-get), RHEL/CentOS 7 and [RHEL/CentOS 6](https://github.com/gem/oq-engine/wiki/Installing-LXC-on-CentOS)
+* Fedora >= 17 64bit
+* RHEL/CentOS 7 (using the [EPEL](http://mirror.switch.ch/ftp/mirror/epel/7/x86_64/repoview/epel-release.html) repo)
+* [RHEL/CentOS 6](https://github.com/gem/oq-engine/wiki/Installing-LXC-on-CentOS)
+* Should works with other distributions supporting LXC (Debian, ArchLinux, OpenSUSE, Gentoo...)
 * sudo
 * wget
+
+For RedHat based distros (RHEL, CentOS, Fedora) use ```yum``` instead of ```apt-get```
 
 ### Install LXC
 ```bash
