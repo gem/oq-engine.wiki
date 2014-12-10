@@ -17,6 +17,7 @@ http://en.wikipedia.org/wiki/LXC
 * wget
 
 For RedHat based distros (RHEL, CentOS, Fedora) use ```yum``` instead of ```apt-get```
+
 ### Install LXC
 ```bash
 $ sudo apt-get install lxc
