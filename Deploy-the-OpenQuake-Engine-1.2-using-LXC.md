@@ -22,13 +22,13 @@ For RedHat based distros (RHEL, CentOS, Fedora) use ```yum``` instead of ```apt-
 ```bash
 $ sudo apt-get install lxc
 ```
-Download the OpenQuake LXC archive (current released version is [[http://ftp.openquake.org/oq-1.2/lxc/Ubuntu_lxc_12.04.3_64_oq_1.2-1.tar.bz2]])
+Download the OpenQuake LXC archive (current released version is [[http://ftp.openquake.org/oq-1.2/lxc/Ubuntu_lxc_12.04_64_oq_1.2-1.tar.bz2]])
 ```bash
-$ cd ~ && wget http://ftp.openquake.org/oq-1.2/lxc/Ubuntu_lxc_12.04.3_64_oq_1.2-1.tar.bz2
+$ cd ~ && wget http://ftp.openquake.org/oq-1.2/lxc/Ubuntu_lxc_12.04_64_oq_1.2-1.tar.bz2
 ```
 ### Extract the OpenQuake LXC archive
 ```bash
-$ sudo tar --numeric-owner -C /var/lib/lxc -xpsjf ~/Ubuntu_lxc_12.04.3_64_oq_1.2-1.tar.bz2
+$ sudo tar --numeric-owner -C /var/lib/lxc -xpsjf ~/Ubuntu_lxc_12.04_64_oq_1.2-1.tar.bz2
 ```
 
 ### Start the OpenQuake LXC container
