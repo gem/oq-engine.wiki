@@ -8,7 +8,7 @@ sudo apt-get remove --purge python-oq.*
 sudo add-apt-repository -r ppa:openquake-automatic-team/latest-master
 </pre>
 
-The following commands add the official builds package repository
+The following commands add the official builds package repository:
 <pre>
 sudo add-apt-repository ppa:openquake/ppa
 sudo apt-get update
