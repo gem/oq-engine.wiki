@@ -7,7 +7,7 @@
 
 From http://en.wikipedia.org/wiki/LXC
 
-**GEM** provides a ready-to-use LXC container with Ubuntu 12.04 and the OpenQuake engine. The LXC is available with OpenQuake installed using Ubuntu packages (for users) and installed with GIT sources (for developers and advanced users). See http://ftp.openquake.org/oq-1.2/lxc/
+**GEM** provides a ready-to-use LXC container with Ubuntu 12.04 and the OpenQuake engine. The LXC is available with OpenQuake installed using Ubuntu packages (for users). If you need to work with GIT sources (for developers and advanced users) see https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-Nightly-using-LXC.
 
 ### Host prerequisites
 * Ubuntu >= 12.04 64bit
@@ -64,6 +64,6 @@ $ sudo apt-get update && sudo apt-get upgrade
 Be careful: the upgrade will destroy all the data saved in the OpenQuake DB!
 
 ### Useful links
-* https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.2-from-source-code
+* https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.2
 * https://help.ubuntu.com/12.04/serverguide/lxc.html
 ￼
