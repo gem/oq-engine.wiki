@@ -62,6 +62,6 @@ $ sudo apt-get update && sudo apt-get upgrade
 Be careful: the upgrade will destroy all the data saved in the OpenQuake DB!
 
 ### Useful links
-* https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code
+* https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.2-from-source-code
 * https://help.ubuntu.com/12.04/serverguide/lxc.html
 ￼
