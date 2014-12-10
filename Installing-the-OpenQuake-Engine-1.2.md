@@ -146,7 +146,7 @@ oq-engine --run-hazard=/usr/openquake/engine/demos/hazard/SimpleFaultSourceClass
 </pre>
 
 ## More commands
-For a list of additional commands, type `openquake --help`.
+For a list of additional commands, type `oq-engine --help`.
 
 ## Getting help
 If you need help or have questions/comments/feedback for us, you can:
