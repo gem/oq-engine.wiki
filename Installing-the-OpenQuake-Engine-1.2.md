@@ -54,61 +54,85 @@ sudo service rabbitmq-server stop
 
 ## Run OQ Engine, without calculation parallelization
 You are now ready to run the OQ Engine. First, try running one of the demos included with the package. There are several demo calculations located in `/usr/openquake/engine/demos`. Example:
-<pre>
+```
 oq-engine --run-hazard=/usr/openquake/engine/demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini --no-distribute
-</pre>
+```
 
 The output should look something like this:
-<pre>
-[2013-05-31 11:13:32,979 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  pre_executing (hazard)
-[2013-05-31 11:13:33,753 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  initializing sources
-[2013-05-31 11:13:33,815 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  initializing site model
-[2013-05-31 11:13:34,166 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  initializing realizations
-[2013-05-31 11:13:34,352 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  executing (hazard)
-[2013-05-31 11:13:34,354 hazard #1 1.0.0.127.in-addr.arpa WARNING MainProcess/33319 root] Calculation task distribution is disabled
-[2013-05-31 11:14:27,013 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  > hazard 100% complete
-[2013-05-31 11:14:27,364 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  calculation 100% complete
-[2013-05-31 11:14:27,372 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  post_executing (hazard)
-[2013-05-31 11:14:28,613 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  post_processing (hazard)
-[2013-05-31 11:14:28,615 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  building arglist
-[2013-05-31 11:14:28,619 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  spawning 9 tasks of kind hazard_curves_to_hazard_map
-[2013-05-31 11:14:29,965 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  > hazard_curves_to_hazard_map 100% complete
-[2013-05-31 11:14:30,246 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  export (hazard)
-[2013-05-31 11:14:30,261 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  clean_up (hazard)
-[2013-05-31 11:14:30,412 hazard #1 1.0.0.127.in-addr.arpa PROGRESS MainProcess/33319 root] **  complete (hazard)
-Calculation 1 results:
-id | output_type | name
-8 | hazard_curve | hc-rlz-1
-10 | hazard_curve | hc-rlz-1
-2 | hazard_curve | hc-rlz-1
-3 | hazard_curve | hc-rlz-1
-4 | hazard_curve | hc-rlz-1
-5 | hazard_curve | hc-rlz-1
-6 | hazard_curve | hc-rlz-1
-9 | hazard_curve | hc-rlz-1
-7 | hazard_curve | hc-rlz-1
-1 | hazard_curve_multi | hc-multi-imt-rlz-1
-21 | hazard_map | hazard-map(0.1)-PGV-rlz-1
-22 | hazard_map | hazard-map(0.02)-PGV-rlz-1
-23 | hazard_map | hazard-map(0.1)-SA(0.025)-rlz-1
-24 | hazard_map | hazard-map(0.02)-SA(0.025)-rlz-1
-25 | hazard_map | hazard-map(0.1)-SA(0.2)-rlz-1
-26 | hazard_map | hazard-map(0.02)-SA(0.2)-rlz-1
-27 | hazard_map | hazard-map(0.1)-SA(1.0)-rlz-1
-28 | hazard_map | hazard-map(0.02)-SA(1.0)-rlz-1
-16 | hazard_map | hazard-map(0.02)-SA(2.0)-rlz-1
-11 | hazard_map | hazard-map(0.1)-SA(0.05)-rlz-1
-12 | hazard_map | hazard-map(0.02)-SA(0.05)-rlz-1
-13 | hazard_map | hazard-map(0.1)-SA(0.5)-rlz-1
-14 | hazard_map | hazard-map(0.02)-SA(0.5)-rlz-1
-15 | hazard_map | hazard-map(0.1)-SA(2.0)-rlz-1
-17 | hazard_map | hazard-map(0.1)-PGA-rlz-1
-18 | hazard_map | hazard-map(0.02)-PGA-rlz-1
-19 | hazard_map | hazard-map(0.1)-SA(0.1)-rlz-1
-20 | hazard_map | hazard-map(0.02)-SA(0.1)-rlz-1
-29 | uh_spectra | uhs-(0.1)-rlz-1
-30 | uh_spectra | uhs-(0.02)-rlz-1
-</pre>
+```
+[2014-12-10 11:07:29,595 hazard job #114 - PROGRESS MainProcess/10696] **  pre_executing (hazard)
+[2014-12-10 11:07:29,620 hazard job #114 - PROGRESS MainProcess/10696] **  initializing sites
+[2014-12-10 11:07:31,107 hazard job #114 - PROGRESS MainProcess/10696] **  initializing site collection
+[2014-12-10 11:07:31,123 hazard job #114 - PROGRESS MainProcess/10696] **  initializing sources
+[2014-12-10 11:07:31,562 hazard job #114 - PROGRESS MainProcess/10696] **  executing (hazard)
+[2014-12-10 11:07:31,565 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task compute_hazard_curves #1
+[2014-12-10 11:07:31,602 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task compute_hazard_curves #2
+[2014-12-10 11:07:31,629 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task compute_hazard_curves #3
+[2014-12-10 11:07:31,652 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task compute_hazard_curves #4
+[2014-12-10 11:07:31,677 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task compute_hazard_curves #5
+[2014-12-10 11:07:31,707 hazard job #114 - PROGRESS MainProcess/10696] **  Sent 0M of data
+[2014-12-10 11:07:31,707 hazard job #114 - PROGRESS MainProcess/10696] **  spawned 5 tasks of kind compute_hazard_curves
+[2014-12-10 11:07:43,501 hazard job #114 - PROGRESS MainProcess/10696] **  compute_hazard_curves  20%
+[2014-12-10 11:07:48,412 hazard job #114 - PROGRESS MainProcess/10696] **  compute_hazard_curves  40%
+[2014-12-10 11:07:57,615 hazard job #114 - PROGRESS MainProcess/10696] **  compute_hazard_curves  60%
+[2014-12-10 11:08:01,970 hazard job #114 - PROGRESS MainProcess/10696] **  compute_hazard_curves  80%
+[2014-12-10 11:08:02,480 hazard job #114 - PROGRESS MainProcess/10696] **  compute_hazard_curves 100%
+[2014-12-10 11:08:02,596 hazard job #114 - PROGRESS MainProcess/10696] **  Received 10M of data
+[2014-12-10 11:08:02,621 hazard job #114 - PROGRESS MainProcess/10696] **  post_executing (hazard)
+[2014-12-10 11:08:02,621 hazard job #114 - PROGRESS MainProcess/10696] **  initializing realizations
+[2014-12-10 11:08:10,177 hazard job #114 - PROGRESS MainProcess/10696] **  post_processing (hazard)
+[2014-12-10 11:08:10,184 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task hazard_curves_to_hazard_map #1
+[2014-12-10 11:08:10,195 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task hazard_curves_to_hazard_map #2
+[2014-12-10 11:08:10,205 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task hazard_curves_to_hazard_map #3
+[2014-12-10 11:08:10,215 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task hazard_curves_to_hazard_map #4
+[2014-12-10 11:08:10,223 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task hazard_curves_to_hazard_map #5
+[2014-12-10 11:08:10,233 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task hazard_curves_to_hazard_map #6
+[2014-12-10 11:08:10,242 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task hazard_curves_to_hazard_map #7
+[2014-12-10 11:08:10,252 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task hazard_curves_to_hazard_map #8
+[2014-12-10 11:08:10,261 hazard job #114 - PROGRESS MainProcess/10696] **  Submitting task hazard_curves_to_hazard_map #9
+[2014-12-10 11:08:10,272 hazard job #114 - PROGRESS MainProcess/10696] **  Sent 0M of data
+[2014-12-10 11:08:10,272 hazard job #114 - PROGRESS MainProcess/10696] **  spawned 9 tasks of kind hazard_curves_to_hazard_map
+[2014-12-10 11:08:10,814 hazard job #114 - PROGRESS MainProcess/10696] **  hazard_curves_to_hazard_map  11%
+[2014-12-10 11:08:10,825 hazard job #114 - PROGRESS MainProcess/10696] **  hazard_curves_to_hazard_map  22%
+[2014-12-10 11:08:10,861 hazard job #114 - PROGRESS MainProcess/10696] **  hazard_curves_to_hazard_map  33%
+[2014-12-10 11:08:10,862 hazard job #114 - PROGRESS MainProcess/10696] **  hazard_curves_to_hazard_map  44%
+[2014-12-10 11:08:10,875 hazard job #114 - PROGRESS MainProcess/10696] **  hazard_curves_to_hazard_map  55%
+[2014-12-10 11:08:10,881 hazard job #114 - PROGRESS MainProcess/10696] **  hazard_curves_to_hazard_map  66%
+[2014-12-10 11:08:10,885 hazard job #114 - PROGRESS MainProcess/10696] **  hazard_curves_to_hazard_map  77%
+[2014-12-10 11:08:10,941 hazard job #114 - PROGRESS MainProcess/10696] **  hazard_curves_to_hazard_map  88%
+[2014-12-10 11:08:11,383 hazard job #114 - PROGRESS MainProcess/10696] **  hazard_curves_to_hazard_map 100%
+[2014-12-10 11:08:11,615 hazard job #114 - PROGRESS MainProcess/10696] **  Received 0M of data
+[2014-12-10 11:08:13,469 hazard job #114 - PROGRESS MainProcess/10696] **  export (hazard)
+[2014-12-10 11:08:13,527 hazard job #114 - PROGRESS MainProcess/10696] **  clean_up (hazard)
+[2014-12-10 11:08:13,541 hazard job #114 - PROGRESS MainProcess/10696] **  complete (hazard)
+Calculation 114 completed in 44 seconds. Results:
+  id | output_type | name
+1339 | Hazard Curve | Hazard Curve rlz-102-PGA
+1340 | Hazard Curve | Hazard Curve rlz-102-PGV
+1341 | Hazard Curve | Hazard Curve rlz-102-SA(0.025)
+1342 | Hazard Curve | Hazard Curve rlz-102-SA(0.05)
+1343 | Hazard Curve | Hazard Curve rlz-102-SA(0.1)
+1344 | Hazard Curve | Hazard Curve rlz-102-SA(0.2)
+1345 | Hazard Curve | Hazard Curve rlz-102-SA(0.5)
+1346 | Hazard Curve | Hazard Curve rlz-102-SA(1.0)
+1347 | Hazard Curve | Hazard Curve rlz-102-SA(2.0)
+1338 | Hazard Curve (multiple imts) | hc-multi-imt-rlz-102
+1352 | Hazard Map | Hazard Map(0.02) PGA rlz-102
+1363 | Hazard Map | Hazard Map(0.02) PGV rlz-102
+1357 | Hazard Map | Hazard Map(0.02) SA(0.025) rlz-102
+1358 | Hazard Map | Hazard Map(0.02) SA(0.05) rlz-102
+1356 | Hazard Map | Hazard Map(0.02) SA(0.1) rlz-102
+1360 | Hazard Map | Hazard Map(0.02) SA(0.2) rlz-102
+1359 | Hazard Map | Hazard Map(0.02) SA(0.5) rlz-102
+1361 | Hazard Map | Hazard Map(0.02) SA(1.0) rlz-102
+1365 | Hazard Map | Hazard Map(0.02) SA(2.0) rlz-102
+1348 | Hazard Map | Hazard Map(0.1) PGA rlz-102
+ ... | Hazard Map | 8 additional output(s)
+1367 | Uniform Hazard Spectra | UHS (0.02) rlz-102
+1366 | Uniform Hazard Spectra | UHS (0.1) rlz-102
+Some outputs where not shown. You can see the full list with the command
+`oq-engine --list-outputs`
+```
 
 ## Run OQ Engine, with calculation parallelization
 From the directory `/usr/openquake/engine`, launch celery worker processes like so:
