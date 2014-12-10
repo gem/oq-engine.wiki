@@ -5,7 +5,9 @@
 
 >LXC combines cgroups and namespace support to provide an isolated environment for applications. Docker can also use LXC as one of its execution drivers, enabling image management and providing deployment services.
 
-http://en.wikipedia.org/wiki/LXC
+From http://en.wikipedia.org/wiki/LXC
+
+**GEM** provides a ready-to-use LXC container with Ubuntu 12.04 and the OpenQuake engine. The LXC is available with OpenQuake installed using Ubuntu packages (for users) and installed with GIT sources (for developers and advanced users). See http://ftp.openquake.org/oq-1.0/lxc/
 
 ### Host prerequisites
 * Ubuntu >= 12.04 64bit
