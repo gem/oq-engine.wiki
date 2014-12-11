@@ -1,7 +1,5 @@
 ### Installing the OpenQuake Engine 1.2
 
-Here's how to install the latest nightly engine package on Ubuntu 12.04:
-
 If you were previously using a nightly release first remove the old packages and the repository:
 <pre>
 sudo apt-get remove --purge python-oq.*
