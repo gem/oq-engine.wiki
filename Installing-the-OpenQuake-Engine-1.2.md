@@ -10,7 +10,7 @@ The following commands add the official builds package repository:
 <pre>
 sudo add-apt-repository ppa:openquake/ppa
 sudo apt-get update
-sudo apt-get install python-oq-.*
+sudo apt-get install python-oq-engine
 </pre>
 
 ### Upgrading the OpenQuake Engine
