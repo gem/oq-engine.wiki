@@ -2,7 +2,7 @@
 
 Here's how to install the latest official engine package on Ubuntu 12.04:
 
-If you want to keep your current OpenQuake 1.0 installation, or you need to install legacy software first remove the stable builds repository:
+If you want to keep your current OpenQuake 1.0 installation, or you need to install legacy software first remove the stable builds repository
 <pre>
 sudo add-apt-repository -r  ppa:openquake
 </pre>
