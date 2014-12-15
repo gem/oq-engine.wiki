@@ -2,20 +2,19 @@
 
 Here's how to install the latest official engine package on Ubuntu 12.04:
 
-If you were previously using the nightly builds, first remove the
-nightly builds repository:
+If you want to keep your current OpenQuake 1.0 installation, or you need to install legacy software first remove the stable builds repository:
 <pre>
-sudo add-apt-repository -r ppa:openquake-automatic-team/latest-master
+sudo add-apt-repository -r  ppa:openquake
 </pre>
 
 The following commands add the official package repository
 <pre>
-sudo add-apt-repository ppa:openquake/ppa
+sudo add-apt-repository ppa:openquake/release-1.0
 sudo apt-get update
 sudo apt-get install python-oq-.*
 </pre>
 
-### Upgrading the OpenQuake Engine
+### Upgrading the OpenQuake Engine to latest 1.0 release
 
 The following command upgrades the OQ Engine and all its dependencies if an update is availble
 ```
