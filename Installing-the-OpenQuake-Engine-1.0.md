@@ -7,7 +7,7 @@ If you want to keep your current OpenQuake 1.0 installation, or you need to inst
 sudo add-apt-repository -r  ppa:openquake
 </pre>
 
-The following commands add the official package repository
+The following commands add the OpenQuake release 1.0 package repository
 <pre>
 sudo add-apt-repository ppa:openquake/release-1.0
 sudo apt-get update
