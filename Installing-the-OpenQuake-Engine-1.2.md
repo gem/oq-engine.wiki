@@ -13,10 +13,12 @@ sudo apt-get update
 sudo apt-get install python-oq-engine
 </pre>
 
-### Upgrading the OpenQuake Engine from version
+### Upgrading the OpenQuake Engine from version 1.0
+
 If you are upgrading from OpenQuake Engine release 1.0, before you can process you have to run this command:
 ```
 sudo apt-get remove --purge python-oq.* redis-server
+```
 
 ### Upgrading the OpenQuake Engine
 
