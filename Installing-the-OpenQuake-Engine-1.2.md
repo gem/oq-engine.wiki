@@ -6,12 +6,17 @@ sudo apt-get remove --purge python-oq.*
 sudo add-apt-repository -r ppa:openquake-automatic-team/latest-master
 </pre>
 
-The following commands add the official builds package repository:
+The following commands add the official stable builds package repository:
 <pre>
 sudo add-apt-repository ppa:openquake/ppa
 sudo apt-get update
 sudo apt-get install python-oq-engine
 </pre>
+
+### Upgrading the OpenQuake Engine from version
+If you are upgrading from OpenQuake Engine release 1.0, before you can process you have to run this command:
+```
+sudo apt-get remove --purge python-oq.* redis-server
 
 ### Upgrading the OpenQuake Engine
 
