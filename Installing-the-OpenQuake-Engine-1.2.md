@@ -26,7 +26,7 @@ sudo rm -Rvf /usr/openquake
 The following command upgrades the OQ Engine and all its dependencies if an update is available:
 ```
 sudo apt-get update
-sudo apt-get install python-oq-.*
+sudo apt-get install python-oq-.* python-celery rabbitmq-server
 ```
 
 You have then to check the new configuration settings in ```/etc/openquake/openquake.cfg.new_in_this_release``` and merge them with your 
