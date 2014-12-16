@@ -37,8 +37,17 @@ Moreover a few new features have been added.
    (a tectonic region type is not relevant if, even if it is in the logic tree file, there are no
    sources for that tectonic region type in the source model within the integration distance).
 
-10. A lot of the logic of the engine has been moved into a different repository, [oq-commonlib]
-   (https://github.com/gem/oq-commonlib): that means that now it is much easier for hazard and risk
+9. There is now a way to get an HTML report with the performance of the engine:
+
+```bash
+$ oq-engine --make-performance-report today
+```
+
+   This will list all the computations of the day. You can also specify the date using the ISO format
+   YYYY-MM-DD.
+
+10. A lot of the logic of the engine has been moved into a different repository, [oq-risklib]
+   (https://github.com/gem/oq-risklib): that means that now it is much easier for hazard and risk
    scientists to use the libraries underlying the engine programmatically.
  
 On top of that, there is perhaps the most important improvement of them all:
