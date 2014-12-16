@@ -25,6 +25,7 @@ sudo rm -Rvf /usr/openquake
 
 The following command upgrades the OQ Engine and all its dependencies if an update is available:
 ```
+sudo apt-get update
 sudo apt-get install python-oq-.*
 ```
 
