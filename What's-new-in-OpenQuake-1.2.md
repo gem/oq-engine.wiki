@@ -39,9 +39,9 @@ Moreover a few new features have been added.
 
 9. There is now a way to get an HTML report with the performance of the engine:
 
-```bash
-$ oq-engine --make-html-report today
-```
+   ```bash
+   $ oq-engine --make-html-report today
+   ```
 
    This will list all the computations of the day. You can also specify the date using the ISO format
    YYYY-MM-DD.
