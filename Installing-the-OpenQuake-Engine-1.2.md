@@ -29,7 +29,7 @@ sudo apt-get update
 sudo apt-get install python-oq-.*
 ```
 
-You have then to check the new configuration settings in ```/etc/openquake/openquake.cfg.new_in_this_release``` and merge them with your 
+You have then to check if a ```/etc/openquake/openquake.cfg.new_in_this_release``` file has been created. It contains the new configuration settings that needs to be merged with your 
 ```/etc/openquake/openquake.cfg```. If you did not change the original ```openquake.cfg``` you can replace it with the new version
 ```bash
 sudo mv /etc/openquake/openquake.cfg.new_in_this_release /etc/openquake/openquake.cfg
