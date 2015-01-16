@@ -1,13 +1,13 @@
 Here are the novelties of the forthcoming release of the OpenQuake Engine, as compared to the latest stable release, 1.2.
 
 0. The event based risk calculator is now able to disaggregate the event loss table per asset.
-To enabled this feature, just list the assets you are interested in in the job.ini file.
+To enabled this feature, just list the assets you are interested in in the job.ini file
 
-   `specific_assets = a1, a2, a3`
+`specific_assets = a1 a2 a3`
 
 1. We have a new hazard calculator, which can be invoked by setting in the job.ini file
 
-   `calculation_mode = classical_tiling`
+`calculation_mode = classical_tiling`
 
 This calculators is the same as the classical calculator (i.e. you will get the same numbers) but
 instead of considering all the hazard sites at once, it splits them in tiles and compute the
@@ -17,7 +17,7 @@ and you are interested only in the statistics (i.e. mean curves and quantile cur
 
 2. We have a new risk calculator, which can be invoked by setting in the job.ini file
 
-   `calculation_mode = classical_damage`
+`calculation_mode = classical_damage`
 
 This calculator is able to compute the damage distribution for each asset starting from the hazard curves produced by the classical (or classical_tiling) calculator and a set of fragility functions. Also this calculator should be considered in experimental stage.
 
