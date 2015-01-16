@@ -1,7 +1,7 @@
 Here are the novelties of the forthcoming release of the OpenQuake Engine, as compared to the latest stable release, 1.2.
 
-0. The event based risk calculator is now able to disaggregate the event loss table per asset.
-To enabled this feature, just list the assets you are interested in in the job.ini file
+0. The event based risk calculator is able to disaggregate the event loss table per asset.
+To enable this feature, just list the assets you are interested in in the job.ini file
 
   `specific_assets = a1 a2 a3`
 
