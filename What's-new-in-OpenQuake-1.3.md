@@ -16,7 +16,7 @@ To enable this feature, just list the assets you are interested in in the job.in
   and you are interested only in the statistics (i.e. mean curves and quantile curves). In that case
   you should use it with the option `individual_curves=false`. Notice that this calculator is still in
   an experimental stage and at the moment is does not support UHS curves. Hazard maps and hazard curves
-  are supported, instead.
+  are supported.
 
 2. We have a new risk calculator, which can be invoked by setting in the job.ini file
 
