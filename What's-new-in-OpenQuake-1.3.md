@@ -32,7 +32,6 @@ that does not depend on PostgreSQL/PostGIS/Django nor from RabbitMQ/Celery. This
 Currently the following calculators have been ported (all are to be intended as experimental):
 
 - classical hazard
-- event based hazard
 - scenario hazard
 - classical risk
 - scenario damage
