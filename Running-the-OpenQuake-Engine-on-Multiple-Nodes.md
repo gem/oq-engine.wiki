@@ -68,6 +68,15 @@ See also security considerations below.
 In the master node, the following file should be modified to refer to the Postres, Redis and Rabbit servers:
 
 /etc/openquake/openquake.cfg:
+
+```
+terminate_job_when_celery_is_down = false
+# this is good generally, but it may be necessary to turn it off in
+# heavy computations (i.e. celery could not respond to pings and still
+# not be really down).
+
+```
+
 ```
 # maximum number of tasks to spawn concurrently
 concurrent_tasks = [number_of_workers * 2]
