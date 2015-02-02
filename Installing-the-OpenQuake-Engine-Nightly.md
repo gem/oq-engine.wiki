@@ -53,9 +53,9 @@ sudo service rabbitmq-server stop
 ```
 
 ## Run OQ Engine, without calculation parallelization
-You are now ready to run the OQ Engine. First, try running one of the demos included with the package. There are several demo calculations located in `/usr/openquake/engine/demos`. Example:
+You are now ready to run the OQ Engine. First, try running one of the demos included with the package. There are several demo calculations located in `/usr/share/doc/python-oq-risklib/examples/demos`. Example:
 <pre>
-oq-engine --run-hazard=/usr/openquake/engine/demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini --no-distribute
+oq-engine --run-hazard=/usr/share/doc/python-oq-risklib/examples/demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini --no-distribute
 </pre>
 
 The output should look something like this:
@@ -142,7 +142,7 @@ celeryd --purge &
 
 Then run `openquake` without the `--no-distribute` option:
 <pre>
-oq-engine --run-hazard=/usr/openquake/engine/demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini
+oq-engine --run-hazard=/usr/share/doc/python-oq-risklib/examples/demos/hazard/SimpleFaultSourceClassicalPSHA/job.ini
 </pre>
 
 ## More commands
