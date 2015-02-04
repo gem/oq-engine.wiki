@@ -26,15 +26,28 @@ To enable this feature, just list the assets you are interested in in the job.in
   curves produced by the classical (or classical_tiling) calculator and a set of fragility functions.
   Also this calculator should be considered in experimental stage.
 
-3. A lot of functionality has been ported from the engine to oq-lite, i.e. a lite version of the engine
-that does not depend on PostgreSQL/PostGIS/Django nor from RabbitMQ/Celery. This version is much easier to install than the regular engine and it is meant for small/medium computation that do not require a cluster.
+3. A significant change has been made when the parameter `number_of_logic_tree_samples` is set to a
+non-zero value. Now, if a branch of the source model logic tree is sampled twice we will generate the ruptures twice; before the ruptures were generated once. For the classical calculator there is no effect on the numbers (sampling the same branch twice will produce two copies of identical ruptures); however, for the event based calculator, sampling the same branch twice will produce different ruptures. For instance, in the case of a simple source model with a single tectonic region type, before we would have generated a single file with the stochastic event sets, now we generate `number_of_logic_tree_samples`  files with different stochastic event sets. The previous behavior was an optimization-induced bug.
+
+4. A lot of functionality has been ported from the engine to oq-lite, i.e. a lite version of the engine
+that does not depend on PostgreSQL/PostGIS/Django nor from RabbitMQ/Celery. This version is much easier to install than the regular engine and it is meant for small/medium computation that do not require a cluster. The engine demos, have been moved to the oq-risklib repository, so that they can be run via the oq-lite command without installing the full engine.
 
 Currently the following calculators have been ported (all are to be intended as experimental):
 
 - classical hazard
+- event based hazard
 - scenario hazard
 - classical risk
 - scenario damage
 - classical damage
 
 Others will be ported in the near future.
+
+4. Several small things were added:
+
+- better validation of the input files (fragility models, job.ini)
+- the ability to extract the sites from the site_model.xml file
+- several missing QA tests have been added
+- the export mechanism has been enhanced and more outputs are being exported in CSV format
+- there is a new parameter `complex_fault_mesh_spacing`
+- improved some error messages
