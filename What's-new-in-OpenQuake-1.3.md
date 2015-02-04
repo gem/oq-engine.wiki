@@ -27,7 +27,7 @@ To enable this feature, just list the assets you are interested in in the job.in
   Also this calculator should be considered in experimental stage.
 
 3. A significant change has been made when the parameter `number_of_logic_tree_samples` is set to a
-non-zero value. Now, if a branch of the source model logic tree is sampled twice we will generate the ruptures twice; before the ruptures were generated once. For the classical calculator there is no effect on the numbers (sampling the same branch twice will produce two copies of identical ruptures); however, for the event based calculator, sampling the same branch twice will produce different ruptures. For instance, in the case of a simple source model with a single tectonic region type, before we would have generated a single file with the stochastic event sets, now we generate `number_of_logic_tree_samples`  files with different stochastic event sets. The previous behavior was an optimization-induced bug.
+non-zero value. Now, if a branch of the source model logic tree is sampled twice we will generate the ruptures twice; before the ruptures were generated once and counted twice. For the classical calculator there is no effect on the numbers (sampling the same branch twice will produce two copies of identical ruptures); however, for the event based calculator, sampling the same branch twice will produce different ruptures. For instance, in the case of a simple source model with a single tectonic region type, before we would have generated a single file with the stochastic event sets, now we generate `number_of_logic_tree_samples`  files with different stochastic event sets. The previous behavior was an optimization-induced bug.
 
 4. Several small things were added:
 
