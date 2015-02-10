@@ -1,4 +1,4 @@
-Here are the novelties of the forthcoming release of the OpenQuake Engine, as compared to the latest stable release, 1.2.
+Here are the novelties of the new release of the OpenQuake Engine, as compared to the latest stable release, 1.2.
 
 0. This is the first engine release to be Ubuntu 14.04 ready. That means that even if we do provide
 Ubuntu 14.04 packages (yet), the engine works with Ubuntu 14.04 and actually we developers
