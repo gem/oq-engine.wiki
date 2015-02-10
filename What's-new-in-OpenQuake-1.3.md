@@ -41,7 +41,7 @@ non-zero value. Now, if a branch of the source model logic tree is sampled twice
   - several missing QA tests have been added
   - the export mechanism has been enhanced and more outputs are being exported in CSV format
   - there is a new parameter `complex_fault_mesh_spacing`
-  - improved some error messages
+  - some error messages have been improved
 
 4. A lot of functionality has been ported from the engine to oq-lite, i.e. a lite version of the engine
 that does not depend on PostgreSQL/PostGIS/Django nor from RabbitMQ/Celery. This version is much easier to install than the regular engine and it is meant for small/medium computation that do not require a cluster. The engine demos, have been moved to the oq-risklib repository, so that they can be run via the oq-lite command without installing the full engine.
