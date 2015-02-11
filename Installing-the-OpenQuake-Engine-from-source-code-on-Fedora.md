@@ -17,7 +17,7 @@ local  openquake2   oq_job_init                   md5
 host   openquake2   oq_admin        ::1/128       md5
 host   openquake2   oq_job_init     ::1/128       md5
 ```
-
+Then restart PostgreSQL
 ```bash
 $ sudo service postgresql restart
 ```
