@@ -37,6 +37,8 @@ export PYTHONPATH=.:/home/yourname/oq-engine:/home/yourname/oq-hazardlib:/home/y
 ## Configure the Engine and bootstrap the DB
 ```bash
 $ echo 'POSTGIS_VERSION = (2, 1, 5)' >> oq-engine/openquake/engine/local_settings.py
-$ cd oq-engine && sudo -u postgres bin/oq_create_db
+$ cp oq-engine/bin/oq_create_db /tmp
+$ sed 's|/var/lib/postgresql/ts|/var/lib/pgsql/data/ts|g' /tmp/oq_create_db
+$ cd tmp && sudo -u postgres ./oq_create_db
 ```
 
