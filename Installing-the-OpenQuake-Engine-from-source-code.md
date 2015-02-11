@@ -47,12 +47,13 @@ To avoid having to do this in every session, it's a good idea to add this `expor
 ## Bootstrap the database
 Now you need to set up the OQ Engine database schema.
 
-But first, we need to change a postgres configuration to allow this action. Edit your `/etc/postgresql/9.1/main/pg_hba.conf` file and change this line
-<pre>local   all             postgres                                peer</pre>
-to this
-<pre>local   all             postgres                                trust</pre>
+But first, we need to change a postgres configuration to allow this action. Check that your `/etc/postgresql/9.1/main/pg_hba.conf` file contains these lines
+```
+local   openquake2   oq_admin                   md5
+local   openquake2   oq_job_init                md5
+```
 
-You'll need to restart postgres for this change to take effect:
+If not, add them and restart postgres for this change to take effect:
 ```bash sudo service postgresql restart```
 
 Now set up the DB.
