@@ -33,7 +33,7 @@ $ git clone https://github.com/gem/oq-hazardlib.git
 $ git clone https://github.com/gem/oq-risklib.git
 ```
 
-## Set the PYTHONPATH
+## Set the PYTHONPATH and system PATH
 You'll need to add to your `PYTHONPATH` environment variable the path to each source repo clone. In this example, we've cloned the repos (see above) to `/home/yourname/`. You can set your `PYTHONPATH` and  `PATH` like so:
 ```bash
 export PYTHONPATH=$HOME/oq-engine:$HOME/oq-hazardlib:$HOME/oq-risklib
@@ -46,4 +46,5 @@ $ echo 'POSTGIS_VERSION = (2, 1, 5)' >> oq-engine/openquake/engine/local_setting
 $ cp oq-engine/bin/oq_create_db /tmp
 $ sed 's|/var/lib/postgresql/ts|/var/lib/pgsql/data/ts|g' /tmp/oq_create_db
 $ cd /tmp && sudo -u postgres ./oq_create_db
+$ oq-engine/bin/oq-engine --upgrade-db
 ```
