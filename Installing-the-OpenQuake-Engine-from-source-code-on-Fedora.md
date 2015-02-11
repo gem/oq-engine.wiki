@@ -49,7 +49,7 @@ export PATH=$HOME/oq-engine/bin:$PATH
 ```bash
 $ echo 'POSTGIS_VERSION = (2, 1, 5)' >> oq-engine/openquake/engine/local_settings.py
 $ cp oq-engine/bin/oq_create_db /tmp
-$ sed 's|/var/lib/postgresql/ts|/var/lib/pgsql/data/ts|g' /tmp/oq_create_db
+$ sed 's|/var/lib/postgresql/ts|/var/lib/pgsql/ts|g' /tmp/oq_create_db
 $ cd /tmp && sudo -u postgres ./oq_create_db
 $ oq-engine/bin/oq-engine --upgrade-db
 ```
