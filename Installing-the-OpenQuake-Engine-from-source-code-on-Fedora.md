@@ -32,6 +32,9 @@ $ git clone https://github.com/gem/oq-engine.git
 $ git clone https://github.com/gem/oq-hazardlib.git
 $ git clone https://github.com/gem/oq-risklib.git
 ```
+### Hazardlib speedups
+
+To build the Hazardlib speedups see: https://github.com/gem/oq-hazardlib/wiki/Installing-C-extensions-from-git-repository
 
 ## Set the PYTHONPATH and system PATH
 You'll need to add to your `PYTHONPATH` environment variable the path to each source repo clone. In this example, we've cloned the repos (see above) to `/home/yourname/`. You can set your `PYTHONPATH` and  `PATH` like so:
