@@ -5,7 +5,7 @@
 $ sudo yum install git gcc python-amqp python-celery python-lxml numpy python-paramiko scipy python-shapely python-psycopg2 python-django python-setuptools python-psutil python-mock python-futures rabbitmq-server postgresql-server postgis
 ```
 
-## PostgreSQL
+## PostgreSQL initialization
 ```bash
 $ sudo postgresql-setup initdb
 ```
@@ -20,6 +20,11 @@ local   openquake2   oq_job_init                md5
 $ sudo service postgresql restart
 ```
 
+## Start rabbitmq-server
+```bash
+$ sudo service rabbitmq-server start
+```
+
 
 ## Get the OpenQuake Engine code
 ```bash
@@ -31,7 +36,7 @@ $ git clone https://github.com/gem/oq-risklib.git
 ## Set the PYTHONPATH
 You'll need to add to your `PYTHONPATH` environment variable the path to each source repo clone. In this example, we've cloned the repos (see above) to `/home/yourname/`. You can set your `PYTHONPATH` like so:
 ```bash
-export PYTHONPATH=.:/home/yourname/oq-engine:/home/yourname/oq-hazardlib:/home/yourname/oq-risklib:$PYTHONPATH
+export PYTHONPATH=/home/yourname/oq-engine:/home/yourname/oq-hazardlib:/home/yourname/oq-risklib
 ```
 
 ## Configure the Engine and bootstrap the DB
@@ -39,6 +44,5 @@ export PYTHONPATH=.:/home/yourname/oq-engine:/home/yourname/oq-hazardlib:/home/y
 $ echo 'POSTGIS_VERSION = (2, 1, 5)' >> oq-engine/openquake/engine/local_settings.py
 $ cp oq-engine/bin/oq_create_db /tmp
 $ sed 's|/var/lib/postgresql/ts|/var/lib/pgsql/data/ts|g' /tmp/oq_create_db
-$ cd tmp && sudo -u postgres ./oq_create_db
+$ cd /tmp && sudo -u postgres ./oq_create_db
 ```
-
