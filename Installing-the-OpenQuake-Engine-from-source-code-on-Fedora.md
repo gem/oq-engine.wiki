@@ -51,3 +51,8 @@ $ sed 's|/var/lib/postgresql/ts|/var/lib/pgsql/data/ts|g' /tmp/oq_create_db
 $ cd /tmp && sudo -u postgres ./oq_create_db
 $ oq-engine/bin/oq-engine --upgrade-db
 ```
+
+## Start celery
+```bash
+$ cd oq-engine/ && celery worker --purge
+```
