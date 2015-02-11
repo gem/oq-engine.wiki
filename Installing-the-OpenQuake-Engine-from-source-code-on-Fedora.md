@@ -1,6 +1,6 @@
 **DRAFT**
 
-Supported releases: Fedora 20 and Fedora 21
+Supported releases: **Fedora 20** and **Fedora 21**
 
 ## Dependencies
 ```bash
