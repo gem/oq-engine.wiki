@@ -2,7 +2,7 @@
 
 ## Dependencies
 ```bash
-$ sudo yum install gcc python-amqp python-celery python-lxml numpy python-paramiko scipy python-shapely python-psycopg2 python-django python-setuptools python-psutil python-mock python-futures rabbitmq-server postgresql-server postgis
+$ sudo yum install git gcc python-amqp python-celery python-lxml numpy python-paramiko scipy python-shapely python-psycopg2 python-django python-setuptools python-psutil python-mock python-futures rabbitmq-server postgresql-server postgis
 ```
 
 ## PostgreSQL
@@ -23,7 +23,6 @@ $ sudo service postgresql restart
 
 ## Get the OpenQuake Engine code
 ```bash
-cd ~
 $ git clone https://github.com/gem/oq-engine.git
 $ git clone https://github.com/gem/oq-hazardlib.git
 $ git clone https://github.com/gem/oq-risklib.git
