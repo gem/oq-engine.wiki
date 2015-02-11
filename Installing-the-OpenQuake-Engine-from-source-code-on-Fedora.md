@@ -34,9 +34,10 @@ $ git clone https://github.com/gem/oq-risklib.git
 ```
 
 ## Set the PYTHONPATH
-You'll need to add to your `PYTHONPATH` environment variable the path to each source repo clone. In this example, we've cloned the repos (see above) to `/home/yourname/`. You can set your `PYTHONPATH` like so:
+You'll need to add to your `PYTHONPATH` environment variable the path to each source repo clone. In this example, we've cloned the repos (see above) to `/home/yourname/`. You can set your `PYTHONPATH` and  `PATH` like so:
 ```bash
-export PYTHONPATH=/home/yourname/oq-engine:/home/yourname/oq-hazardlib:/home/yourname/oq-risklib
+export PYTHONPATH=$HOME/oq-engine:$HOME/oq-hazardlib:$HOME/oq-risklib
+export PATH=$HOME/oq-engine/bin:$PATH
 ```
 
 ## Configure the Engine and bootstrap the DB
