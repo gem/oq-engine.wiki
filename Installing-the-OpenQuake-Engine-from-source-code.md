@@ -39,7 +39,7 @@ See [forking a repository](https://help.github.com/articles/fork-a-repo).
 ## Set the PYTHONPATH
 You'll need to add to your `PYTHONPATH` environment variable the path to each source repo clone. In this example, we've cloned the repos (see above) to `/home/yourname/`. You can set your `PYTHONPATH` like so:
 ```bash
-export PYTHONPATH=.:/home/yourname/oq-engine:/home/yourname/oq-hazardlib:/home/yourname/oq-risklib:$PYTHONPATH
+export PYTHONPATH=/home/yourname/oq-engine:/home/yourname/oq-hazardlib:/home/yourname/oq-risklib
 ```
 
 To avoid having to do this in every session, it's a good idea to add this `export` statement to your `.profile`, located in your home directory.
