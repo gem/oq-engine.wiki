@@ -12,7 +12,7 @@ Software  | Version(s)
 --------- | ----------
 Python | 2.7
 RabbitMQ | 2.6 to 3.2
-PostgreSQL | 9.1, 9.3
+PostgreSQL | 9.1, 9.3, 9.4
 PostGIS | 1.5, 2.1
 libgeos | >= 3.2.2
 
@@ -21,7 +21,7 @@ libgeos | >= 3.2.2
 
 Software  | Version(s)
 --------- | -----------
-Celery | >= 2.4.6
+Celery | 2.4.6 to 3.1
 Django | 1.6
 Numpy | 1.6 to 1.8
 Scipy | 0.9 to 0.13
