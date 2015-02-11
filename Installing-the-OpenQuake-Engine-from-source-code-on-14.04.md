@@ -39,7 +39,7 @@ local   openquake2   oq_job_init                md5
 ```
 
 You'll need to restart postgres for this change to take effect:
-```bash sudo service postgresql restart```
+```sudo service postgresql restart```
 
 Now set up the DB.
 ```bash
