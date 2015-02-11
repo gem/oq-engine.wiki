@@ -12,7 +12,7 @@ Software  | Version(s)
 --------- | ----------
 Python | 2.7
 RabbitMQ | 2.6 to 3.2
-PostgreSQL | 9.1, 9.3, 9.4
+PostgreSQL | 9.1 to 9.4
 PostGIS | 1.5, 2.1
 libgeos | >= 3.2.2
 
