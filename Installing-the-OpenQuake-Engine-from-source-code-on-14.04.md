@@ -2,27 +2,11 @@
 This page describes the additional steps necessary to run the current development version of the OpenQuake engine rather than the latest public package using Ubuntu Linux 14.04 LTS and have already installed the <code>git</code> package.
 
 ## Install primary dependencies
-The easiest way to install the primary dependencies for OQ Engine is to install the latest stable Ubuntu package and then remove it, leaving in the place all of its dependencies.
 
-Here's how:
 ```bash
-sudo apt-get install python-software-properties
-sudo add-apt-repository ppa:openquake-automatic-team/latest-master
 sudo apt-get update
-sudo apt-get install python-oq-engine
-sudo apt-get remove --purge python-oq.*
-```
+sudo apt-get install git python debconf python-amqp python-celery python-geohash python-lxml python-numpy python-paramiko python-scipy python-shapely python-psycopg2 python-django python-setuptools python-psutil python-mock python-concurrent.futures rabbitmq-server postgresql-9.3 postgresql-client postgresql-9.3-postgis-2.1
 
-The complete list of dependencies is:
-```
-binutils cpp cpp-4.6 erlang-asn1 erlang-base erlang-corba erlang-crypto erlang-dev erlang-diameter erlang-docbuilder erlang-edoc erlang-erl-docgen erlang-eunit erlang-ic erlang-inets erlang-inviso erlang-mnesia erlang-nox erlang-odbc erlang-os-mon erlang-parsetools erlang-percept erlang-public-key erlang-runtime-tools erlang-snmp erlang-ssh erlang-ssl erlang-syntax-tools erlang-tools erlang-webtool erlang-xmerl fontconfig fontconfig-config g++ g++-4.6 gcc gcc-4.6 git hicolor-icon-theme libamd2.2.0 libatk1.0-0 libatk1.0-data libavahi-client3 libavahi-common-data libavahi-common3 libblas3gf libc-dev-bin libc6-dev libcairo2 libcups2 libdap11 libdapclient3 libdatrie1 libepsilon0 libexpat1-dev libfontconfig1 libfreetype6 libfreexl1 libgdk-pixbuf2.0-0 libgdk-pixbuf2.0-common libgeos-3.2.2 libgeos-c1 libgfortran3 libgif4 libgmp10 libgomp1 libhdf4-0-alt libhdf5-serial-1.8.4 libicu48 libjasper1 libjpeg-turbo8 libjpeg8 libjs-jquery liblapack3gf liblcms1 libltdl7 libmpc2 libmpfr4 libnetcdf6 libodbc1 libogdi3.2 libpango1.0-0 libpixman-1-0 libpq5 libproj0 libquadmath0 libsctp1 libspatialite3 libssl-dev libssl-doc libstdc++6-4.6-dev libthai-data libthai0 libtiff4 libumfpack5.4.0 libx11-6 libx11-data libxau6 libxcb-render0 libxcb-shm0 libxcb1 libxcomposite1 libxcursor1 libxdamage1 libxdmcp6 libxerces-c28 libxext6 libxfixes3 libxft2 libxi6 libxinerama1 libxml2 libxrandr2 libxrender1 libxslt1.1 libyaml-0-2 linux-libc-dev lksctp-tools manpages manpages-dev odbcinst odbcinst1debian2 postgis postgresql-9.1 postgresql-9.1-postgis postgresql-client-9.1 postgresql-client-common postgresql-common postgresql-plpython-9.1 proj-bin proj-data python-amqplib python-anyjson python-celery python-central python-concurrent.futures python-crypto python-dateutil python-dev python-django python-egenix-mxdatetime python-egenix-mxtools python-geohash python-imaging python-kombu python-lxml python-mailer python-memcache python-mock python-numpy python-paramiko python-pkg-resources python-psutil python-psycopg2 python-pyparsing python-redis python-scipy python-setuptools python-shapely python-support python-yaml python2.7-dev rabbitmq-server redis-server sgml-base shared-mime-info ssl-cert ttf-dejavu-core xml-core zlib1g-dev
-```
-
-
-## Install additional dependencies
-A few additional packages are necessary if using GIT:
-```bash
-sudo apt-get install python-mock python-psutil
 ```
 
 ## Get the source code from git
@@ -47,10 +31,11 @@ To avoid having to do this in every session, it's a good idea to add this `expor
 ## Bootstrap the database
 Now you need to set up the OQ Engine database schema.
 
-But first, we need to change a postgres configuration to allow this action. Edit your `/etc/postgresql/9.1/main/pg_hba.conf` file and change this line
-<pre>local   all             postgres                                peer</pre>
-to this
-<pre>local   all             postgres                                trust</pre>
+But first, we need to change a postgres configuration to allow this action. Edit your `/etc/postgresql/9.3/main/pg_hba.conf` file and add on top of the file these lines
+```
+local   openquake2   oq_admin                   md5
+local   openquake2   oq_job_init                md5
+```
 
 You'll need to restart postgres for this change to take effect:
 ```bash sudo service postgresql restart```
@@ -66,19 +51,6 @@ Finally upgrade the DB.
 ```bash
 ./bin/oq-engine --upgrade-db
 ```
-
-## Configure the database
-The official packaged version of Django for Ubuntu 12.04 has a [bug](https://code.djangoproject.com/ticket/16778) which requires a custom PostgreSQL setting:
-
-edit the ```/etc/postgresql/9.1/main/postgresql.conf``` file and set ```standard_conforming_strings``` to **off**:
-
-```standard_conforming_strings = off```
-
-Save and restart PostgreSQL
-
-```bash sudo service postgresql restart```
-
-For more information, see: https://bugs.launchpad.net/openquake-old/+bug/911714
 
 ## Hazardlib speedups
 
