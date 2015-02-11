@@ -1,5 +1,7 @@
 **DRAFT**
 
+Supported releases: Fedora 20 and Fedora 21
+
 ## Dependencies
 ```bash
 $ sudo yum install git gcc python-amqp python-celery python-lxml numpy python-paramiko scipy python-shapely python-psycopg2 python-django python-setuptools python-psutil python-mock python-futures rabbitmq-server postgresql-server postgis
