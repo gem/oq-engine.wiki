@@ -13,8 +13,6 @@ Before installing dependencies on RHEL/CentOS 7 you need to add the _OpenQuake P
 $ curl -s http://ftp.openquake.org/rhel/7/openquake.repo | sudo tee /etc/yum.repos.d/openquake.repo
 ```
 
-***
-
 ### Install the OpenQuake Engine dependencies
 
 ```bash
