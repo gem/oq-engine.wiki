@@ -9,6 +9,14 @@
 * [Glossary of Terms](https://github.com/gem/oq-engine/wiki/Glossary-of-Terms)
 * [Issues profiler](https://github.com/gem/openquake-profiler)
 
+#### Release 1.3 (coming soon)
+You can test new features using the _Current master_ code
+##### What's new? 
+* [What's new in OpenQuake 1.3](https://github.com/gem/oq-engine/wiki/What's-new-in-OpenQuake-1.3)
+
+
+***
+
 #### Release 1.2 (current stable)
 ##### What's new? 
 * [What's new in OpenQuake 1.2](https://github.com/gem/oq-engine/wiki/What's-new-in-OpenQuake-1.2)
