@@ -1,9 +1,20 @@
 **DRAFT**
 
-Supported releases: **Fedora 20** and **Fedora 21**.  
+Supported releases: **Fedora 20**/**Fedora 21** and **RHEL/CentOS 7**.  
 **This setup is not tested by our CI, use at your own risk**.
 
 ## Dependencies
+
+### RHEL/CentOS 7
+
+Before installing dependencies on RHEL/CentOS 7 you need to add the _OpenQuake Packages for Enterprise Linux 7_ YUM repo:
+
+```bash
+$ curl -s http://ftp.openquake.org/rhel/7/openquake.repo | sudo tee /etc/yum.repos.d/openquake.repo
+```
+
+***
+
 ```bash
 $ sudo yum install git gcc python-amqp python-celery python-lxml numpy python-paramiko scipy python-shapely python-psycopg2 python-django python-setuptools python-psutil python-mock python-futures rabbitmq-server postgresql-server postgis
 ```
