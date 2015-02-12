@@ -51,6 +51,7 @@ Release 1.0 has been superseded by release 1.2.
 * [Storage requirements](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-on-Multiple-Nodes#storage-requirements)
 * [Hardware Suggestions](https://github.com/gem/oq-engine/wiki/Hardware-Suggestions#wiki-large-scalemulti-node-configuration)
 
+***
 
 ### Science
 * Hazard Calculators:
