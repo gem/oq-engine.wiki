@@ -26,6 +26,8 @@ $ sudo postgresql-setup initdb
 
 Open `/var/lib/pgsql/data/pg_hba.conf` file and add on top of the file these lines
 ```
+host   openquake2   oq_admin        127.0.0.1     md5
+host   openquake2   oq_job_init     127.0.0.1     md5
 host   openquake2   oq_admin        ::1/128       md5
 host   openquake2   oq_job_init     ::1/128       md5
 ```
