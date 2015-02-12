@@ -1,7 +1,7 @@
 **DRAFT**
 
 Supported releases: **Fedora 20** and **Fedora 21**.  
-**This setup is not tested by our CI, use it at your own risk**.
+**This setup is not tested by our CI, use at your own risk**.
 
 ## Dependencies
 ```bash
