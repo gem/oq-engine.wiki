@@ -25,7 +25,7 @@
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly)
 * [Installation (Ubuntu 12.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code)
 * [Installation (Ubuntu 14.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code-on-14.04)
-* [Installation (Fedora 20/21, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code-on-Fedora)
+* [Installation (Fedora and RHEL/CentOS 7, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL)
 * [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-master/)
 * [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-Nightly-using-LXC)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
