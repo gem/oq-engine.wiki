@@ -21,6 +21,8 @@
 * [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-1.2-using-LXC)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
 
+***
+
 #### Current master
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly)
 * [Installation (Ubuntu 12.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code)
@@ -30,6 +32,8 @@
 * [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-Nightly-using-LXC)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
 
+***
+
 #### Release 1.0 (legacy)
 Release 1.0 has been superseded by release 1.2.
 
@@ -37,6 +41,10 @@ Release 1.0 has been superseded by release 1.2.
 * [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-1.0/)
 * [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-1.0-using-LXC)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/OpenQuake-1.0-Technology-Stack)
+
+
+***
+
 
 #### Multiple nodes installation
 * [Running OQ Engine on a cluster](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-on-Multiple-Nodes)
