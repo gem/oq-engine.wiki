@@ -7,7 +7,7 @@
 
 RHEL/Fedora is not officially supported yet, but the current OpenQuake Engine code works fine on [Fedora 20, Fedora 21 and RHEL/CentOS 7](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL).
 
-An unofficial, experimental port to CentOS/RHEL 5 and 6 is available at https://github.com/daniviga/openquake-centos
+An unofficial, experimental port for CentOS/RHEL 5 and 6 is available at https://github.com/daniviga/openquake-centos.
 
 ### DatabaseError: invalid byte sequence for encoding "UTF8": 0x00
 
