@@ -9,6 +9,10 @@ RHEL/Fedora is not officially supported yet, but the current OpenQuake Engine co
 
 An unofficial, experimental port for CentOS/RHEL 5 and 6 is available at https://github.com/daniviga/openquake-centos.
 
+
+***
+
+
 ### DatabaseError: invalid byte sequence for encoding "UTF8": 0x00
 
 A more detailed stack trace:
@@ -61,6 +65,7 @@ See also:
 * [https://code.djangoproject.com/ticket/16778](https://code.djangoproject.com/ticket/16778)
 
 ***
+
 ### ConnectionError: Error 111 connecting localhost:6379. Connection refused.
 
 A more detailed stack trace:
