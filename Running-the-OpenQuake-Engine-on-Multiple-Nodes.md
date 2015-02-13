@@ -18,7 +18,7 @@ host   openquake   oq_job_superv   192.168.10.0/8 md5
 host   openquake   oq_reslt_writer 192.168.10.0/8 md5
 </pre>
 
-### OpenQuake 1.2
+### OpenQuake >= 1.2
 <pre>
 host   openquake2   oq_admin        192.168.10.0/8 md5
 host   openquake2   oq_job_init     192.168.10.0/8 md5
