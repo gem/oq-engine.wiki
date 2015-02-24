@@ -15,6 +15,7 @@ git clone -b release-1.3 https://github.com/gem/oq-engine.git
 git clone -b release-1.3 https://github.com/gem/oq-hazardlib.git
 git clone -b release-1.3 https://github.com/gem/oq-risklib.git
 ```
+The flag `-b` is used to get the `release-1.3` instead of the current master code.
 
 If you're planning on modifying your own copy of the code, you'll want to clone from your own fork instead.
 See [forking a repository](https://help.github.com/articles/fork-a-repo).
