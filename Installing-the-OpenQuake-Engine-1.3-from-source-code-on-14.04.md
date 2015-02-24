@@ -1,4 +1,3 @@
-# Running OpenQuake Engine from git repository on Ubuntu 14.04
 This page describes the additional steps necessary to run the current development version of the OpenQuake engine rather than the latest public package using Ubuntu Linux 14.04 LTS.
 
 ## Install primary dependencies
