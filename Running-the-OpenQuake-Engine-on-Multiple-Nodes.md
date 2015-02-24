@@ -161,9 +161,8 @@ environment=PYTHONPATH="/usr/local/openquake/oq-engine:/usr/local/openquake/oq-h
 The worker nodes should be isolated from the external network using either a dedicated internal network or a firewall.
 Additionally, access to the redis, rabbit, and postgres ports should be limited (again by internal LAN or firewall) so that external traffic is excluded.
 
-It is not recommended to run the Celery daemon as root (please see this 
-[FAQ entry](http://ask.github.com/celery/faq.html#is-it-safe-to-run-celeryd-as-root) )
-If using upstart (or similar) to execute celeryd at boot time please ensure that celery is not run as the root user.
+It is not recommended to run the Celery daemon as root.
+If using `supervisord` (or similar) to execute `celeryd` at boot time please ensure that celery is not run as the _root_ user.
 
 ## Storage requirements
 
