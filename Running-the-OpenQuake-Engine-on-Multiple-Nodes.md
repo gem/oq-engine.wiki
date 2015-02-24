@@ -115,7 +115,41 @@ port = 5432
 ```
 
 ## Running calculations
-Run celeryd on all of the worker nodes, and openquake on the control node.
+celeryd must run all of the worker nodes. We strongly suggest to use ```supervisord``` to manage the celery deamons.
+
+```supervisord``` can be installed with
+```bash
+sudo apt-get install supervisor
+```
+
+An example of configuration for the OpenQuake Engine is
+```openquake@node01:~$ sudo cat /etc/supervisor/conf.d/celeryd.conf 
+[program:celery]
+command=celeryd --purge
+directory=/usr/local/openquake/oq-engine
+user=celery
+group=celery
+#numprocs=1
+stdout_logfile=/var/log/celery/openquake.log
+stderr_logfile=/var/log/celery/openquake.log
+autostart=false
+autorestart=true
+startsecs=10
+
+; Need to wait for currently executing tasks to finish at shutdown.
+; Increase this if you have very long running tasks.
+stopwaitsecs = 600
+
+; When resorting to send SIGKILL to the program to terminate it
+; send SIGKILL to its whole process group instead,
+; taking care of its children as well.
+killasgroup=true
+```
+
+A custom `PYTHONPATH` can be also set
+```
+environment=PYTHONPATH="/usr/local/openquake/oq-engine:/usr/local/openquake/oq-hazardlib:/usr/local/openquake/oq-nrmllib:/usr/local/openquake/oq-risklib",DJANGO_SETTINGS_MODULE="openquake.engine.settings",OQ_LOCAL_CFG_PATH="openquake_worker.cfg" 
+```
 
 ## Network and security considerations
 The worker nodes should be isolated from the external network using either a dedicated internal network or a firewall.
