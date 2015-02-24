@@ -1,4 +1,4 @@
-This page describes the additional steps necessary to run the **release 1.3** of the OpenQuake engine using Ubuntu Linux 14.04 LTS.
+This page describes the additional steps necessary to run the **release 1.3** of the OpenQuake engine using **Ubuntu Linux 14.04 LTS**.
 
 ## Install primary dependencies
 
