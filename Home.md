@@ -10,7 +10,7 @@
 * [Issues profiler](https://github.com/gem/openquake-profiler)
 
 #### Release 1.3 (coming soon)
-You can already test new features using the _Current master_ code ([see below](#current-master))
+You can already test new features using the `release-1.3` branch or the _Current master_ code ([see below](#current-master))
 ##### What's new? 
 * [What's new in OpenQuake 1.3](https://github.com/gem/oq-engine/wiki/What's-new-in-OpenQuake-1.3)
 
