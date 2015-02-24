@@ -115,7 +115,10 @@ port = 5432
 ```
 
 ## Running calculations
-celeryd must run all of the worker nodes. We strongly suggest to use ```supervisord``` to manage the celery deamons.
+
+Jobs can be submitted through the master node using the `oq-engine` command line interface.
+
+`celeryd` must run all of the worker nodes. We strongly suggest to use `supervisord` to manage the celery deamons.
 
 ```supervisord``` can be installed with
 ```bash
@@ -123,7 +126,8 @@ sudo apt-get install supervisor
 ```
 
 An example of configuration for the OpenQuake Engine is
-```openquake@node01:~$ sudo cat /etc/supervisor/conf.d/celeryd.conf 
+```
+openquake@node01:~$ sudo cat /etc/supervisor/conf.d/celeryd.conf 
 [program:celery]
 command=celeryd --purge
 directory=/usr/local/openquake/oq-engine
@@ -150,6 +154,8 @@ A custom `PYTHONPATH` can be also set
 ```
 environment=PYTHONPATH="/usr/local/openquake/oq-engine:/usr/local/openquake/oq-hazardlib:/usr/local/openquake/oq-nrmllib:/usr/local/openquake/oq-risklib",DJANGO_SETTINGS_MODULE="openquake.engine.settings",OQ_LOCAL_CFG_PATH="openquake_worker.cfg" 
 ```
+
+
 
 ## Network and security considerations
 The worker nodes should be isolated from the external network using either a dedicated internal network or a firewall.
