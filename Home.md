@@ -22,6 +22,17 @@ You can already test new features using the `release-1.3` branch or the _Current
 
 ***
 
+#### Current master
+* [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly)
+* [Installation (Ubuntu 12.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code)
+* [Installation (Ubuntu 14.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code-on-14.04)
+* [Installation (Fedora and RHEL/CentOS 7, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL)
+* [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-master/)
+* [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-Nightly-using-LXC)
+* [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
+
+***
+
 #### Release 1.2 (old stable)
 ##### What's new? 
 * [What's new in OpenQuake 1.2](https://github.com/gem/oq-engine/wiki/What's-new-in-OpenQuake-1.2)
@@ -32,17 +43,6 @@ You can already test new features using the `release-1.3` branch or the _Current
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.2)
 * [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-1.2/)
 * [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-1.2-using-LXC)
-* [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
-
-***
-
-#### Current master
-* [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-Nightly)
-* [Installation (Ubuntu 12.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code)
-* [Installation (Ubuntu 14.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code-on-14.04)
-* [Installation (Fedora and RHEL/CentOS 7, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL)
-* [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-master/)
-* [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-Nightly-using-LXC)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
 
 ***
