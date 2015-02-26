@@ -33,6 +33,12 @@ You can already test new features using the `release-1.3` branch or the _Current
 
 ***
 
+#### Previous releases
+* [OpenQuake Engine 1.2 (old stable)](https://github.com/gem/oq-engine/wiki/Previous-releases#release-12-old-stable)
+* [OpenQuake Engine 1.0 (legacy)](https://github.com/gem/oq-engine/wiki/Previous-releases#release-10-legacy)
+***
+
+
 #### Multiple nodes installation
 * [Running OQ Engine on a cluster](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-on-Multiple-Nodes)
 * [Storage requirements](https://github.com/gem/oq-engine/wiki/Running-the-OpenQuake-Engine-on-Multiple-Nodes#storage-requirements)
