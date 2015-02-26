@@ -14,10 +14,15 @@ You can already test new features using the `release-1.3` branch or the _Current
 ##### What's new? 
 * [What's new in OpenQuake 1.3](https://github.com/gem/oq-engine/wiki/What's-new-in-OpenQuake-1.3)
 
+##### Installation
+* [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.3)
+* [VirtualBox (OVA) appliance]
+* [Linux Container (LXC) appliance]
+* [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
 
 ***
 
-#### Release 1.2 (current stable)
+#### Release 1.2 (old stable)
 ##### What's new? 
 * [What's new in OpenQuake 1.2](https://github.com/gem/oq-engine/wiki/What's-new-in-OpenQuake-1.2)
 * [Incompatible changes between OpenQuake 1.0 and 1.2](https://github.com/gem/oq-engine/wiki/Incompatible-changes-between-OpenQuake-1.0-and-1.2)
