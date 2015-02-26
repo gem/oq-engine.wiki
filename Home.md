@@ -16,8 +16,8 @@ You can already test new features using the `release-1.3` branch or the _Current
 
 ##### Installation
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.3)
-* [VirtualBox (OVA) appliance]
-* [Linux Container (LXC) appliance]
+* VirtualBox (OVA) appliance
+* Linux Container (LXC) appliance
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
 
 ***
