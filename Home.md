@@ -16,6 +16,7 @@
 
 ##### Installation
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.3)
+* [Installation (Ubuntu 14.04, from source)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.3-from-source-code-on-14.04)
 * VirtualBox (OVA) appliance
 * Linux Container (LXC) appliance
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
