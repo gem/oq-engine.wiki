@@ -19,6 +19,3 @@ Release 1.0 has been superseded by release 1.2.
 * [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-1.0/)
 * [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-1.0-using-LXC)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/OpenQuake-1.0-Technology-Stack)
-
-
-***
