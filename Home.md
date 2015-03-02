@@ -2,6 +2,7 @@
 * [FAQ](https://github.com/gem/oq-engine/wiki/FAQ)
 * [Source Code/API Documentation](http://docs.openquake.org/oq-engine/)
 * [Development Philosophy and Coding Guidelines](https://github.com/gem/oq-engine/wiki/Development-Philosophy-and-Coding-Guidelines)
+* [Developers Notes](Developers-Notes)
 * [Implementing a new calculator](https://github.com/gem/oq-engine/wiki/Implementing-a-new-calculator)
 * [Calculation Workflow](https://github.com/gem/oq-engine/wiki/Calculation-Workflow)
 * [Hardware Suggestions](https://github.com/gem/oq-engine/wiki/Hardware-Suggestions)
