@@ -1,6 +1,6 @@
 Here are the novelties of the new release of the OpenQuake Engine, as compared to the latest stable release, 1.2.
 
-0. This is the first engine release to be Ubuntu 14.04 ready. That means that even if we do provide
+0. This is the first engine release to be Ubuntu 14.04 ready. That means that even if we do not provide
 Ubuntu 14.04 packages (yet), the engine works with Ubuntu 14.04 and actually we developers
 have already switched to that version. Ubuntu 14.10 works too, as well as recent version of Fedora
 and probably other flavors of Linux. Ubuntu 12.04 is still the officially supported version and we will keep to support it for the foreseeable future. The only change which is needed for Ubuntu 12.04 users is to upgrade Django to the release 1.6.1, which is done automatically if you install from the debian packages.
