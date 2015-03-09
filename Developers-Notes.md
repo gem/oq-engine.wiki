@@ -19,7 +19,7 @@ _\<space\>\<space\>\<space\>\<space\>_**_\<optional description continuation\>_*
 
 _\<space\>\<space\>_\*_\<space\>_**_\<another feature-bugfix description of the same author\>_**_\<newline (without carriage return)\>_
 
-... new features-bugfix descriptions of the same author ...
+... other features-bugfix descriptions of the same author ...
 
 _\<newline (without carriage return)\>_
 
