@@ -38,6 +38,10 @@
 * [Linux Container (LXC) appliance](Deploy-the-OpenQuake-Engine-Nightly-using-LXC)
 * [Technology Stack](Technology-Stack)
 
+##### Documentation
+* [Source Code/API Documentation](http://docs.openquake.org/oq-engine/master)
+
+
 ***
 
 #### Previous releases
