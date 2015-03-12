@@ -1,6 +1,6 @@
 * [About](About)
 * [FAQ](FAQ)
-* [Documentation and manuals](http://www.globalquakemodel.org/openquake/support/documentation/engine/#manual-latest-stable)
+* [Manuals](http://www.globalquakemodel.org/openquake/support/documentation/engine/#manual-latest-stable)
 * [Source Code/API Documentation](http://docs.openquake.org/oq-engine/)
 * [Development Philosophy and Coding Guidelines](Development-Philosophy-and-Coding-Guidelines)
 * [Developers Notes](Developers-Notes)
