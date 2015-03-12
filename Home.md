@@ -23,6 +23,10 @@
 * Linux Container (LXC) appliance (coming soon)
 * [Technology Stack](Technology-Stack)
 
+##### Documentation
+* [Manual](http://www.globalquakemodel.org/media/cms_page_media/432/oq-manual-1_3.pdf)
+* [Source Code/API Documentation](http://docs.openquake.org/oq-engine/1.3)
+
 ***
 
 #### Current master
