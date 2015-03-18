@@ -11,17 +11,17 @@ New items must be added at the top of the file.
 ### debian/changelog items format
 
 ***
-_\<space\>\<space\>_[**_\<author name and surname\>_**]_\<newline (without carriage return)\>_
+_⎵⎵_[**_\<author name and surname\>_**]_\<newline (without carriage return)\>_
 
-_\<space\>\<space\>_\*_\<space\>_**_\<feature-bugfix description not exceeding 80 characters\>_**_\<newline (without carriage return)\>_
+_⎵⎵_\*_⎵_**_\<feature-bugfix description not exceeding 80 characters\>_**_\<newline (w.c.r.)\>_
 
-_\<space\>\<space\>\<space\>\<space\>_**_\<optional description continuation\>_**_\<newline (without carriage return)\>_
+_⎵⎵⎵⎵_**_\<optional description continuation\>_**_\<newline (w.c.r.)\>_
 
-_\<space\>\<space\>_\*_\<space\>_**_\<another feature-bugfix description of the same author\>_**_\<newline (without carriage return)\>_
+_⎵⎵_\*_⎵_**_\<another feature-bugfix description of the same author\>_**_\<newline (w.c.r.)\>_
 
 ... other features-bugfix descriptions of the same author ...
 
-_\<newline (without carriage return)\>_
+_\<newline (w.c.r.)\>_
 
 ***
 
