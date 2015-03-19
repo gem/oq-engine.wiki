@@ -11,24 +11,19 @@ New items must be added at the top of the file.
 ### debian/changelog items format
 
 ***
-_⎵⎵_[**_\<author name and surname\>_**]_\<newline (without carriage return)\>_
+__⎵⎵[__*\<author name and surname\>*__]\<newline (␤)\>__
 
-_⎵⎵_\*_⎵_**_\<feature-bugfix description not exceeding 80 characters\>_**_\<newline (w.c.r.)\>_
+__⎵⎵\*⎵__*\<feature-bugfix description not exceeding 80 characters\>*__<␤>__
 
-_⎵⎵⎵⎵_**_\<optional description continuation\>_**_\<newline (w.c.r.)\>_
+__⎵⎵⎵⎵__*\<optional description continuation\>*__\<␤\>__
 
-_⎵⎵_\*_⎵_**_\<another feature-bugfix description of the same author\>_**_\<newline (w.c.r.)\>_
+__⎵⎵\*⎵__*\<another feature-bugfix description of the same author\>*__\<␤\>__
 
-... other features-bugfix descriptions of the same author ...
+_... other features-bugfix descriptions of the same author ..._
 
-_\<newline (w.c.r.)\>_
+__\<␤\>__
 
 ***
-
-#### Notes
-  * a good item description length is between 1 and 3 or 4 lines
-  * no empty lines before a new item
-  * just one empty line after a new item
 
 ### Example
 
@@ -46,3 +41,8 @@ _\<newline (w.c.r.)\>_
     that allow us to have a more long comment
 
 ```
+#### Notes
+  * a good item description length is between 1 and 3 or 4 lines
+  * no empty lines before a new item
+  * just one empty line after a new item
+
