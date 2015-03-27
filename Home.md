@@ -21,7 +21,7 @@
 * [Installation (Ubuntu 14.04, from source)](Installing-the-OpenQuake-Engine-1.3-from-source-code-on-14.04)
 * [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-1.3/)
 * Linux Container (LXC) appliance (coming soon)
-* [Technology Stack](Technology-Stack)
+* [Technology Stack](Technology-stack-and-requirements)
 
 ##### Documentation
 * [Manual](http://www.globalquakemodel.org/media/cms_page_media/432/oq-manual-1_3.pdf)
@@ -36,7 +36,7 @@
 * [Installation (Fedora and RHEL/CentOS 7, from source)](Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL)
 * [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-master/)
 * [Linux Container (LXC) appliance](Deploy-the-OpenQuake-Engine-Nightly-using-LXC)
-* [Technology Stack](Technology-Stack)
+* [Technology Stack](Technology-stack-and-requirements)
 
 ##### Documentation
 * [Source Code/API Documentation](http://docs.openquake.org/oq-engine/master)
