@@ -20,7 +20,6 @@
 * [Installation (Ubuntu 12.04, from package)](Installing-the-OpenQuake-Engine-1.3)
 * [Installation (Ubuntu 14.04, from source)](Installing-the-OpenQuake-Engine-1.3-from-source-code-on-14.04)
 * [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-1.3/)
-* Linux Container (LXC) appliance (coming soon)
 * [Technology Stack](Technology-stack-and-requirements)
 
 ##### Documentation
