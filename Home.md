@@ -11,6 +11,11 @@
 * [Glossary of Terms](Glossary-of-Terms)
 * [Issues profiler](https://github.com/gem/openquake-profiler)
 
+#### Release 1.4 (coming soon)
+
+##### What's new? 
+* [What's new in OpenQuake 1.4](What's-new-in-OpenQuake-1.4)
+
 #### Release 1.3 (current stable)
 
 ##### What's new? 
