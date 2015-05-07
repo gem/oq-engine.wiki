@@ -8,7 +8,7 @@ sudo add-apt-repository -r ppa:openquake-automatic-team/latest-master
 
 The following commands add the official stable builds package repository:
 <pre>
-sudo add-apt-repository ppa:openquake/ppa
+sudo add-apt-repository ppa:openquake/release-1.3
 sudo apt-get update
 sudo apt-get install python-oq-engine
 </pre>
