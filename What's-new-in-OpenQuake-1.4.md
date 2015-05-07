@@ -25,7 +25,7 @@ exposures yet, but it will in the next release.
 
   `$ oq-engine --run job_haz.ini,job_risk.ini`
 
-Notice that there are no spaces around the comma.
+  Notice that there are no spaces around the comma.
 
 4. The procedure to associate hazard sites to the closest site parameters has
 been replaced with an equivalent one which does not rely on the existence
