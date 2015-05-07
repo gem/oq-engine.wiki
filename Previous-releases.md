@@ -6,7 +6,6 @@
 ##### Installation
 * [Installation (Ubuntu 12.04, from package)](Installing-the-OpenQuake-Engine-1.3)
 * [Installation (Ubuntu 14.04, from source)](Installing-the-OpenQuake-Engine-1.3-from-source-code-on-14.04)
-* [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-1.3/)
 * [Technology Stack](Technology-stack-and-requirements)
 
 ##### Documentation
@@ -23,8 +22,6 @@
 
 ##### Installation
 * [Installation (Ubuntu 12.04, from package)](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.2)
-* [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-1.2/)
-* [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/wiki/Deploy-the-OpenQuake-Engine-1.2-using-LXC)
 * [Technology Stack](https://github.com/gem/oq-engine/wiki/Technology-Stack)
 
 ***
