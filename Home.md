@@ -30,7 +30,7 @@
 ***
 
 #### Current master
-* [Installation (Ubuntu 12.04, from package)](Installing-the-OpenQuake-Engine-Nightly)
+* [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](Installing-the-OpenQuake-Engine-Nightly)
 * [Installation (Ubuntu 12.04, from source)](Installing-the-OpenQuake-Engine-from-source-code)
 * [Installation (Ubuntu 14.04, from source)](Installing-the-OpenQuake-Engine-from-source-code-on-14.04)
 * [Installation (Fedora and RHEL/CentOS 7, from source)](Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL)
