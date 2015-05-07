@@ -1,6 +1,6 @@
 ### Installing the OpenQuake Engine 1.4
 
-The OpenQuake Engine 1.4 supports Ubuntu 12.04 LTS (Precise) and Ubuntu 14.04 LTS (Trusty)
+The OpenQuake Engine 1.4 supports **Ubuntu 14.04** LTS (Trusty) and **Ubuntu 12.04** LTS (Precise). 
 
 If you were previously using a nightly release first remove the old packages and the repository:
 <pre>
