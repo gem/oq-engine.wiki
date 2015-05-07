@@ -18,7 +18,7 @@
 
 ##### Installation
 * [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](Installing-the-OpenQuake-Engine-1.4)
-* [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-1.4/)
+* [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/1.4/)
 * [Technology Stack](Technology-stack-and-requirements)
 
 ##### Documentation
