@@ -15,10 +15,10 @@ The documentation is still lacking, but we will add it shortly.
 
 3. A lot of minor improvements have been implemented, the engine has
 more validation checks and better error messages. In particular
-exposures containing assets with an attribute "number" are valid only
+exposures containing assets with an attribute `number` are valid only
 if the number is a positive integer larger than zero. If you have an
-exposure with `number="0"` you must remove the "number" attribute in
-the XML. For compatibily with the past the engine does not reject such
+exposure with `number="0"` you must remove the `number` attribute in
+the XML. For compatibility with the past the engine does not reject such
 exposures yet, but it will in the next release.
 
 3. There is a new ``--run`` command to run hazard and risk together:
@@ -39,17 +39,11 @@ parameter `maximum_distance` in the hazard configuration files. If you have an
 old job_risk.ini file using the name  `maximum_distance` you will get an error.
 The error message will clearly say that you must rename the parameter to
 `asset_hazard_distance`. Just to refresh your memory, here is the meaning of the two
-parameters:
-
- `maximum_distance` (hazard): if a site is outside this range from the sources, the hazard on that site is considered zero
- `asset_hazard_distance` (risk): if an asset is outside this range from the hazard sites, it is discarded in the risk computation and a warning is printed
+parameters. `maximum_distance`: if a site is outside this range from the sources, the hazard
+on that site is considered zero. `asset_hazard_distance`: if an asset is outside this range
+from the hazard sites, it is discarded in the risk computation and a warning is printed.
 
 5. The engine now supports GSIMs with a backarc param, i.e. Abrahamson et al. (2015).
-
-6. Some performance enhancements have been implemented; in particular
-hazardlib returns hazard curves and ground motion fields as 
-arrays of records and not as dictionaries of arrays. This is of interest only to
-people using directly hazardlib, the change is 
 
 8. A few new CSV exporters have been added, in particular one for the aggregated loss curves.
 
@@ -62,6 +56,9 @@ at the same time, by producting an output file for each GSIM. The
 documentation is still lacking.
 
 11. Several new features have been implemented in hazardlib, see the corresponding
-changelog:.
+changelog. In particular
+hazardlib returns hazard curves and ground motion fields as 
+arrays of records and not as dictionaries of arrays. This is of interest only to
+people using directly hazardlib, the change is invisible if you just use the engine.
 
-7. Overall in this release more than 160 bugs/feature requests were fixed/implemented.
+12. Overall in this release more than 160 bugs/feature requests were fixed/implemented.
