@@ -1,7 +1,7 @@
 ### Supported operating systems
 
 #### Ubuntu 
-[Ubuntu 12.04 LTS](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.2) and [Ubuntu 14.04 LTS](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-from-source-code-on-14.04), both 32 and 64 bit, are supported. Binary packages are currently available for **Ubuntu 12.04 LTS** only.
+[Ubuntu 12.04 LTS](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.4) and [Ubuntu 14.04 LTS](https://github.com/gem/oq-engine/wiki/Installing-the-OpenQuake-Engine-1.4), both 32 and 64 bit, are supported.
 
 #### RHEL/Fedora
 
