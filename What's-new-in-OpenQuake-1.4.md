@@ -52,13 +52,12 @@ made, which is now nearly feature-complete, but it is still marked as experiment
 In particular the `oq-lite info` command has been extended and can give
 information about the logic tree of a computation without running the
 computation. The scenario calculators are able to manage multiple GSIMs
-at the same time, by producting an output file for each GSIM. The
+at the same time, by producing an output file for each GSIM. The
 documentation is still lacking.
 
 11. Several new features have been implemented in hazardlib, see the corresponding
-changelog. In particular
-hazardlib returns hazard curves and ground motion fields as 
+changelog. In particular now hazardlib returns hazard curves and ground motion fields as 
 arrays of records and not as dictionaries of arrays. This is of interest only to
-people using directly hazardlib, the change is invisible if you just use the engine.
+people using directly hazardlib, the change is invisible for people using the engine.
 
 12. Overall in this release more than 160 bugs/feature requests were fixed/implemented.
