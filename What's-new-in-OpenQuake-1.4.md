@@ -53,7 +53,7 @@ hazardlib returns hazard curves and ground motion fields as
 arrays of records and not as dictionaries of arrays. This is of interest only to
 people using directly hazardlib, the change is 
 
-8. A few new CSV exporters have been added: for aggregated loss curves
+8. A few new CSV exporters have been added, in particular one for the aggregated loss curves.
 
 10. A lot of progress and bug fixing on the lite version of the engine has been
 made, which is now nearly feature-complete, but it is still marked as experimental.
