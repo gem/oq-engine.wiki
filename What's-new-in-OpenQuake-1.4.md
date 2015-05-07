@@ -58,7 +58,7 @@ at the same time, by producing an output file for each GSIM. The
 documentation is still lacking.
 
 11. Several new features have been implemented in hazardlib, see the corresponding
-changelog. In particular now hazardlib returns hazard curves and ground motion fields as 
+[changelog](https://github.com/gem/oq-hazardlib/releases/tag/v0.14.0). In particular now hazardlib returns hazard curves and ground motion fields as 
 arrays of records and not as dictionaries of arrays. This is of interest only to
 people using directly hazardlib, the change is invisible for people using the engine.
 
