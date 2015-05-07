@@ -16,6 +16,15 @@
 ##### What's new? 
 * [What's new in OpenQuake 1.4](What's-new-in-OpenQuake-1.4)
 
+##### Installation
+* [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](Installing-the-OpenQuake-Engine-1.4)
+* [VirtualBox (OVA) appliance](http://ftp.openquake.org/oq-1.4/)
+* [Technology Stack](Technology-stack-and-requirements)
+
+##### Documentation
+* [Manual](#)
+* [Source Code/API Documentation](http://docs.openquake.org/oq-engine/1.4/)
+
 #### Release 1.3 (current stable)
 
 ##### What's new? 
