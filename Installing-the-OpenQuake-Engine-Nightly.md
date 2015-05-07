@@ -1,6 +1,6 @@
 ### Installing the OpenQuake Engine
 
-Here's how to install the latest nightly engine package on Ubuntu 12.04:
+Here's how to install the latest nightly engine package on Ubuntu 12.04 and Ubuntu 14.04:
 
 If you were previously using an official release first remove the old packages and the repository:
 <pre>
