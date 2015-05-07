@@ -15,7 +15,7 @@
 
 ***
 
-#### Release 1.2
+#### Release 1.2 (legacy)
 ##### What's new? 
 * [What's new in OpenQuake 1.2](https://github.com/gem/oq-engine/wiki/What's-new-in-OpenQuake-1.2)
 * [Incompatible changes between OpenQuake 1.0 and 1.2](https://github.com/gem/oq-engine/wiki/Incompatible-changes-between-OpenQuake-1.0-and-1.2)
