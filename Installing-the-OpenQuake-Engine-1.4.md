@@ -157,6 +157,16 @@ oq-engine --run-hazard=/usr/openquake/engine/demos/hazard/SimpleFaultSourceClass
 ## More commands
 For a list of additional commands, type `oq-engine --help`.
 
+## Reset the database
+You can reset the OpenQuake Engine to start from a fresh installation:
+
+```bash
+killall celeryd
+sudo -u postgres dropdb openquake2
+sudo -u postgres oq_create_db
+oq-engine --upgrade-db --yes
+```
+
 ## Getting help
 If you need help or have questions/comments/feedback for us, you can:
   * Subscribe to the developer mailing list: https://groups.google.com/forum/?fromgroups#!forum/openquake-dev
