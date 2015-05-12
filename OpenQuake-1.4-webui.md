@@ -11,3 +11,5 @@ content
 content
 ## Remove a calculation
 content
+# Examples of use
+content
