@@ -34,4 +34,4 @@ AUTHENTICATION_BACKENDS = (
 ```
 
 ## Running with supervisord
-[OpenQuake-supervisord](OpenQuake-supervisord)
+[OpenQuake-supervisord](OpenQuake-supervisord#webui)
