@@ -13,7 +13,7 @@ content
 content
 # Advanced use
 ## Authentication support
-`local_settings.py`
+To `local_settings.py` add:
 ```python
 LOCKDOWN = True
 ```
@@ -22,8 +22,9 @@ LOCKDOWN = True
 DJANGO_SETTINGS_MODULE="openquake.server.settings" python manage.py syncdb --database=auth_db
 ```
 ### PAM
-Process owner must be member of the `shadow` group
-`local_settings.py`
+Process owner must be member of the `shadow` group.
+
+To `local_settings.py` add:
 
 ```python
 AUTHENTICATION_BACKENDS = (
