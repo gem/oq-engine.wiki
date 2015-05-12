@@ -32,3 +32,6 @@ AUTHENTICATION_BACKENDS = (
     'dpam.backends.PAMBackend',
 )
 ```
+
+## Running with supervisord
+[OpenQuake-supervisord](OpenQuake-supervisord)
