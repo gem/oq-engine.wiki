@@ -5,7 +5,7 @@ Supported releases: **Fedora 20**/**Fedora 21** and **RHEL/CentOS 7**.
 
 ## Dependencies
 
-### RHEL/CentOS 7
+### RHEL/CentOS 7 only
 
 Before installing dependencies on RHEL/CentOS 7 you need to add the _OpenQuake Packages for Enterprise Linux 7_ YUM repo:
 
