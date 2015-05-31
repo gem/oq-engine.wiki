@@ -20,6 +20,11 @@ Before installing the OpenQuake Engine you need to add the _OpenQuake Packages_ 
 
 ```bash
 $ curl -s http://ftp.openquake.org/rhel/7/openquake.repo | sudo tee /etc/yum.repos.d/openquake.repo
+```
+
+Now it's possible to install the OpenQuake Engine using YUM:
+
+```bash
 $ sudo yum install python-oq-engine
 ```
 
