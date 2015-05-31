@@ -55,7 +55,7 @@ $ sudo service rabbitmq-server start
 ```
 
 
-## Configure the Engine and bootstrap the DB
+## Bootstrap the DB
 ```bash
 $ sudo -u postgres oq_create_db
 $ oq-engine/bin/oq-engine --upgrade-db
