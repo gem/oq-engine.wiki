@@ -1,6 +1,6 @@
 **DRAFT, internal use only**
 
-Supported releases: **Fedora 20**/**Fedora 21** and **RHEL/CentOS 7**.  
+Supported releases: **RHEL/Scientific Linux/CentOS 7**.  
 **This setup is not tested by our CI, use at your own risk**.
 
 ## Dependencies
