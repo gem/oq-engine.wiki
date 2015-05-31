@@ -69,3 +69,43 @@ sudo -u postgres dropdb openquake2
 ```bash
 $ cd /usr/share/openquake/engine && celery worker --purge
 ```
+
+## Run a demo
+```bash
+$ oq-engine --rh=/usr/share/doc/python-oq-risklib/demos/AreaSourceClassicalPSHA/job.ini
+[2015-05-31 18:17:58,996 hazard job #407 - PROGRESS MainProcess/1562] **  pre_executing (hazard)
+[2015-05-31 18:17:59,088 hazard job #407 - PROGRESS MainProcess/1562] **  initializing sites
+[2015-05-31 18:17:59,660 hazard job #407 - PROGRESS MainProcess/1562] **  initializing site collection
+[2015-05-31 18:17:59,679 hazard job #407 - PROGRESS MainProcess/1562] **  initializing sources
+[2015-05-31 18:17:59,747 hazard job #407 - INFO MainProcess/1562] Processed <TrtModel #0 Active Shallow Crust, 205 source(s), 1640 rupture(s)>
+[2015-05-31 18:17:59,779 hazard job #407 - INFO MainProcess/1562] Total weight of the sources=41.0
+[2015-05-31 18:17:59,787 hazard job #407 - INFO MainProcess/1562] Expected output size=416064.0
+[2015-05-31 18:17:59,812 hazard job #407 - PROGRESS MainProcess/1562] **  executing (hazard)
+[2015-05-31 18:17:59,821 hazard job #407 - PROGRESS MainProcess/1562] **  Submitting task compute_hazard_curves #1
+[...]
+Calculation 407 completed in 50 seconds. Results:
+  id | output_type | name
+1485 | Hazard Curve | Hazard Curve rlz-356-PGA
+1486 | Hazard Curve | Hazard Curve rlz-356-PGV
+1487 | Hazard Curve | Hazard Curve rlz-356-SA(0.025)
+1488 | Hazard Curve | Hazard Curve rlz-356-SA(0.05)
+1489 | Hazard Curve | Hazard Curve rlz-356-SA(0.1)
+1490 | Hazard Curve | Hazard Curve rlz-356-SA(0.2)
+1491 | Hazard Curve | Hazard Curve rlz-356-SA(0.5)
+1492 | Hazard Curve | Hazard Curve rlz-356-SA(1.0)
+1493 | Hazard Curve | Hazard Curve rlz-356-SA(2.0)
+1484 | Hazard Curve (multiple imts) | hc-multi-imt-rlz-356
+1496 | Hazard Map | Hazard Map(0.02) PGA rlz-356
+1497 | Hazard Map | Hazard Map(0.02) PGV rlz-356
+1502 | Hazard Map | Hazard Map(0.02) SA(0.025) rlz-356
+1499 | Hazard Map | Hazard Map(0.02) SA(0.05) rlz-356
+1503 | Hazard Map | Hazard Map(0.02) SA(0.1) rlz-356
+1507 | Hazard Map | Hazard Map(0.02) SA(0.2) rlz-356
+1506 | Hazard Map | Hazard Map(0.02) SA(0.5) rlz-356
+1509 | Hazard Map | Hazard Map(0.02) SA(1.0) rlz-356
+1511 | Hazard Map | Hazard Map(0.02) SA(2.0) rlz-356
+1494 | Hazard Map | Hazard Map(0.1) PGA rlz-356
+ ... | Hazard Map | 8 additional output(s)
+1513 | Uniform Hazard Spectra | UHS (0.02) rlz-356
+1512 | Uniform Hazard Spectra | UHS (0.1) rlz-356
+```
