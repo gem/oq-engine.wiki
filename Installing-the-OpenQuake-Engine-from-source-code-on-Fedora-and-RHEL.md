@@ -72,5 +72,5 @@ $ oq-engine/bin/oq-engine --upgrade-db
 
 ## Start celery
 ```bash
-$ cd oq-engine/ && celery worker --purge
+$ cd oq-engine/ && celery worker --purge -Ofair
 ```
