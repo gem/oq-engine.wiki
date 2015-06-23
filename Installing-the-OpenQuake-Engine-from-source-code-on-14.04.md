@@ -142,7 +142,7 @@ Some outputs where not shown. You can see the full list with the command
 ## Run OQ Engine, with calculation parallelization
 From the root of the `oq-engine` directory, launch celery worker processes like so:
 ```bash
-celery worker --purge & #Run it in background
+celery worker --purge -Ofair & #Run it in background
 ```
 
 Then run `bin/oq-engine` without the `--no-distribute` option:
