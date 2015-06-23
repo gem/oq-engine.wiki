@@ -145,8 +145,14 @@ Some outputs where not shown. You can see the full list with the command
 
 ## Run OQ Engine, with calculation parallelization
 From the directory `/usr/openquake/engine`, launch celery worker processes like so:
+### Ubuntu 12.04
 <pre>
 celeryd --purge &
+</pre>
+
+### Ubuntu 14.04
+<pre>
+celery worker --purge -Ofair &
 </pre>
 
 Then run `openquake` without the `--no-distribute` option:
