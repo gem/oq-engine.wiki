@@ -13,12 +13,12 @@
 #### Release 1.4 (current stable)
 
 ##### What's new? 
-* [What's new in OpenQuake 1.4](What's-new-in-OpenQuake-1.4)
+* [What's new in OpenQuake 1.4](../blob/master/doc/engine/What's-new-in-OpenQuake-1.4.md)
 
 ##### Installation
-* [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](Installing-the-OpenQuake-Engine-1.4)
+* [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-1.4.md)
 * [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/1.4/)
-* [Technology Stack](Technology-stack-and-requirements)
+* [Technology Stack](../blob/master/doc/engine/Technology-stack-and-requirements.md)
 
 ##### Documentation
 * [Manual](#)
@@ -28,13 +28,13 @@
 ***
 
 #### Current master
-* [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](Installing-the-OpenQuake-Engine-Nightly)
-* [Installation (Ubuntu 12.04, from source)](Installing-the-OpenQuake-Engine-from-source-code)
-* [Installation (Ubuntu 14.04, from source)](Installing-the-OpenQuake-Engine-from-source-code-on-14.04)
-* [Installation (Fedora and RHEL/CentOS 7, from source)](Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL)
+* [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-Nightly.md)
+* [Installation (Ubuntu 12.04, from source)](https://github.com/gem/oq-engine/blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code.md)
+* [Installation (Ubuntu 14.04, from source)](https://github.com/gem/oq-engine/blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code-on-14.04.md)
+* [Installation (Fedora and RHEL/CentOS 7, from source)](https://github.com/gem/oq-engine/blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL.md)
 * [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/master/)
-* [Linux Container (LXC) appliance](Deploy-the-OpenQuake-Engine-Nightly-using-LXC)
-* [Technology Stack](Technology-stack-and-requirements)
+* [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/blob/master/doc/engine/Deploy-the-OpenQuake-Engine-Nightly-using-LXC.md)
+* [Technology Stack](../blob/master/doc/engine/Technology-stack-and-requirements.md)
 
 ##### Documentation
 * [Source Code/API Documentation](http://docs.openquake.org/oq-engine/master)
