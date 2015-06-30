@@ -28,5 +28,5 @@
 #### Release 1.0 (legacy)
 Release 1.0 has been superseded by release 1.2.
 
-* [Installation (Ubuntu 12.04, from package)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-1.0.md)
-* [Technology Stack](../blob/master/doc/engine/OpenQuake-1.0-Technology-Stack.md)
+* [Installation (Ubuntu 12.04, from package)](../blob/release-1.0/doc/engine/Installing-the-OpenQuake-Engine.md)
+* [Technology Stack](../blob/release-1.0/doc/engine/Technology-stack-and-requirements.md)
