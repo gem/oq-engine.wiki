@@ -57,4 +57,4 @@
 
 ### Science
 * Hazard Calculators:
-  * [Classical PSHA (cPSHA)](Classical-PSHA-Hazard-Calculator)
+  * [Classical PSHA (cPSHA)](../blob/master/doc/engine/Classical-PSHA-Hazard-Calculator.md)
