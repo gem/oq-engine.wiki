@@ -29,11 +29,11 @@
 
 #### Current master
 * [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-Nightly.md)
-* [Installation (Ubuntu 12.04, from source)](https://github.com/gem/oq-engine/blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code.md)
-* [Installation (Ubuntu 14.04, from source)](https://github.com/gem/oq-engine/blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code-on-14.04.md)
-* [Installation (Fedora and RHEL/CentOS 7, from source)](https://github.com/gem/oq-engine/blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL.md)
+* [Installation (Ubuntu 12.04, from source)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code.md)
+* [Installation (Ubuntu 14.04, from source)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code-on-14.04.md)
+* [Installation (Fedora and RHEL/CentOS 7, from source)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL.md)
 * [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/master/)
-* [Linux Container (LXC) appliance](https://github.com/gem/oq-engine/blob/master/doc/engine/Deploy-the-OpenQuake-Engine-Nightly-using-LXC.md)
+* [Linux Container (LXC) appliance](../blob/master/doc/engine/Deploy-the-OpenQuake-Engine-Nightly-using-LXC.md)
 * [Technology Stack](../blob/master/doc/engine/Technology-stack-and-requirements.md)
 
 ##### Documentation
