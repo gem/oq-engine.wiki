@@ -49,9 +49,9 @@
 ***
 
 #### Multiple nodes installation
-* [Running OQ Engine on a cluster](Running-the-OpenQuake-Engine-on-Multiple-Nodes)
-* [Storage requirements](Running-the-OpenQuake-Engine-on-Multiple-Nodes#storage-requirements)
-* [Hardware Suggestions](Hardware-Suggestions#wiki-large-scalemulti-node-configuration)
+* [Running OQ Engine on a cluster](../blob/master/doc/engine/Running-the-OpenQuake-Engine-on-Multiple-Nodes.md)
+* [Storage requirements](../blob/master/doc/engine/Running-the-OpenQuake-Engine-on-Multiple-Nodes.md#storage-requirements)
+* [Hardware Suggestions](../blob/master/doc/engine/Hardware-Suggestions.md#wiki-large-scalemulti-node-configuration)
 
 ***
 
