@@ -10,19 +10,19 @@
 * [Glossary of Terms](../blob/master/doc/engine/Glossary-of-Terms.md)
 * [Issues profiler](https://github.com/gem/openquake-profiler)
 
-#### Release 1.4 (current stable)
+#### Release 1.5 (current stable)
 
 ##### What's new? 
-* [What's new in OpenQuake 1.4](../blob/engine-1.4/doc/engine/What%27s-new.md)
+* [What's new in OpenQuake 1.4](../blob/engine-1.5/doc/engine/What%27s-new.md)
 
 ##### Installation
-* [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](../blob/engine-1.4/doc/engine/Installing-the-OpenQuake-Engine.md)
-* [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/1.4/)
+* [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](../blob/engine-1.5/doc/engine/Installing-the-OpenQuake-Engine.md)
+* [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/1.5/)
 * [Technology Stack](../blob/engine-1.4/doc/engine/Technology-stack-and-requirements.md)
 
 ##### Documentation
 * [Manual](#)
-* [Source Code/API Documentation](http://docs.openquake.org/oq-engine/1.4/)
+* [Source Code/API Documentation](http://docs.openquake.org/oq-engine/1.5/)
 
 
 ***
