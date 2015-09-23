@@ -12,6 +12,8 @@
 * [Manual](#)
 * [Source Code/API Documentation](http://docs.openquake.org/oq-engine/1.4/)
 
+***
+
 #### Release 1.3 (legacy)
 
 ##### What's new? 
