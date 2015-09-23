@@ -16,7 +16,7 @@
 * [What's new in OpenQuake 1.5](../blob/engine-1.5/doc/engine/What%27s-new.md)
 
 ##### Installation
-* [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](../blob/engine-1.5/doc/engine/Installing-the-OpenQuake-Engine.md)
+* [Installation (Ubuntu 14.04 and Ubuntu 12.04, from package)](../blob/engine-1.5/doc/engine/Installing-the-OpenQuake-Engine.md)
 * [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/1.5/)
 * [Technology Stack](../blob/engine-1.5/doc/engine/Technology-stack-and-requirements.md)
 
