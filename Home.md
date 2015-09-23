@@ -33,7 +33,6 @@
 * [Installation (Ubuntu 14.04, from source)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code-on-14.04.md)
 * [Installation (Fedora and RHEL/CentOS 7, from source)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL.md)
 * [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/master/)
-* [Linux Container (LXC) appliance](../blob/master/doc/engine/Deploy-the-OpenQuake-Engine-Nightly-using-LXC.md)
 * [Technology Stack](../blob/master/doc/engine/Technology-stack-and-requirements.md)
 
 ##### Documentation
