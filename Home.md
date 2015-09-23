@@ -13,7 +13,7 @@
 #### Release 1.5 (current stable)
 
 ##### What's new? 
-* [What's new in OpenQuake 1.4](../blob/engine-1.5/doc/engine/What%27s-new.md)
+* [What's new in OpenQuake 1.5](../blob/engine-1.5/doc/engine/What%27s-new.md)
 
 ##### Installation
 * [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](../blob/engine-1.5/doc/engine/Installing-the-OpenQuake-Engine.md)
