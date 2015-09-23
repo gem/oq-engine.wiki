@@ -18,7 +18,7 @@
 ##### Installation
 * [Installation (Ubuntu 12.04 and Ubuntu 14.04, from package)](../blob/engine-1.5/doc/engine/Installing-the-OpenQuake-Engine.md)
 * [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/1.5/)
-* [Technology Stack](../blob/engine-1.4/doc/engine/Technology-stack-and-requirements.md)
+* [Technology Stack](../blob/engine-1.5/doc/engine/Technology-stack-and-requirements.md)
 
 ##### Documentation
 * [Manual](#)
@@ -42,7 +42,8 @@
 ***
 
 #### Previous releases
-* [OpenQuake Engine 1.3 (old stable)](Previous-releases#release-13-old-stable)
+* [OpenQuake Engine 1.4 (old-stable)](Previous-releases#release-14-old-stable)
+* [OpenQuake Engine 1.3 (legacy)](Previous-releases#release-13-legacy)
 * [OpenQuake Engine 1.2 (legacy)](Previous-releases#release-12-legacy)
 * [OpenQuake Engine 1.0 (legacy)](Previous-releases#release-10-legacy)
 
