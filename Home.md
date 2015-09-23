@@ -30,8 +30,8 @@
 #### Current master
 * [Installation (Ubuntu 14.04 and Ubuntu 12.04, from package)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-Nightly.md)
 * [Installation (Ubuntu 14.04 and Ubuntu 12.04, from source)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code.md)
-* [Installation (Fedora and RHEL/CentOS 7, from package)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-on-RHEL-and-clones.md)
-* [Installation (Fedora and RHEL/CentOS 7, from source)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL.md)
+* [Installation (RHEL/CentOS 7, from package)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-on-RHEL-and-clones.md)
+* [Installation (RHEL/CentOS 7, from source)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL.md)
 * [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/master/)
 * [Technology Stack](../blob/master/doc/engine/Technology-stack-and-requirements.md)
 
