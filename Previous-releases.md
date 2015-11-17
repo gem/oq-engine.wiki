@@ -1,4 +1,21 @@
-#### Release 1.4 (old stable)
+#### Release 1.5 (old stable)
+
+##### What's new? 
+* [What's new in OpenQuake 1.5](../blob/engine-1.5/doc/engine/What%27s-new.md)
+
+##### Installation
+* [Installation (Ubuntu 14.04 and Ubuntu 12.04, from package)](../blob/engine-1.5/doc/engine/Installing-the-OpenQuake-Engine.md)
+* [Installation (RHEL/CentOS 7, from package)](../blob/engine-1.5/doc/engine/Installing-the-OpenQuake-Engine-on-RHEL-and-clones.md)
+* [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/1.5/)
+* [Technology Stack](../blob/engine-1.5/doc/engine/Technology-stack-and-requirements.md)
+
+##### Documentation
+* [Manual](#)
+* [Source Code/API Documentation](http://docs.openquake.org/oq-engine/1.5/)
+
+***
+
+#### Release 1.4 (legacy)
 
 ##### What's new? 
 * [What's new in OpenQuake 1.5](../blob/engine-1.4/doc/engine/What%27s-new.md)
