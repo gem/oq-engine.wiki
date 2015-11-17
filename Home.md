@@ -10,20 +10,20 @@
 * [Glossary of Terms](../blob/master/doc/engine/Glossary-of-Terms.md)
 * [Issues profiler](https://github.com/gem/openquake-profiler)
 
-#### Release 1.5 (current stable)
+#### Release 1.6 (current stable)
 
 ##### What's new? 
-* [What's new in OpenQuake 1.5](../blob/engine-1.5/doc/engine/What%27s-new.md)
+* [What's new in OpenQuake 1.6](../blob/engine-1.6/doc/engine/What%27s-new.md)
 
 ##### Installation
-* [Installation (Ubuntu 14.04 and Ubuntu 12.04, from package)](../blob/engine-1.5/doc/engine/Installing-the-OpenQuake-Engine.md)
-* [Installation (RHEL/CentOS 7, from package)](../blob/engine-1.5/doc/engine/Installing-the-OpenQuake-Engine-on-RHEL-and-clones.md)
-* [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/1.5/)
-* [Technology Stack](../blob/engine-1.5/doc/engine/Technology-stack-and-requirements.md)
+* [Installation (Ubuntu 14.04 and Ubuntu 12.04, from package)](../blob/engine-1.6/doc/engine/Installing-the-OpenQuake-Engine.md)
+* [Installation (RHEL/CentOS 7, from package)](../blob/engine-1.6/doc/engine/Installing-the-OpenQuake-Engine-on-RHEL-and-clones.md)
+* [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/stable/)
+* [Technology Stack](../blob/engine-1.6/doc/engine/Technology-stack-and-requirements.md)
 
 ##### Documentation
-* [Manual](#)
-* [Source Code/API Documentation](http://docs.openquake.org/oq-engine/1.5/)
+* [Manual](http://www.globalquakemodel.org/openquake/support/documentation/engine/#manual-latest-stable)
+* [Source Code/API Documentation](http://docs.openquake.org/oq-engine/1.6/)
 
 
 ***
