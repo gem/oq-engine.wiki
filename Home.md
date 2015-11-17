@@ -43,7 +43,8 @@
 ***
 
 #### Previous releases
-* [OpenQuake Engine 1.4 (old-stable)](Previous-releases#release-14-old-stable)
+* [OpenQuake Engine 1.5 (old-stable)](Previous-releases#release-15-old-stable)
+* [OpenQuake Engine 1.4 (legacy)](Previous-releases#release-14-legacy)
 * [OpenQuake Engine 1.3 (legacy)](Previous-releases#release-13-legacy)
 * [OpenQuake Engine 1.2 (legacy)](Previous-releases#release-12-legacy)
 * [OpenQuake Engine 1.0 (legacy)](Previous-releases#release-10-legacy)
