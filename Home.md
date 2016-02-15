@@ -17,7 +17,9 @@
 
 ##### Installation
 * [Installation (Ubuntu 14.04 and Ubuntu 12.04, from package)](../blob/engine-1.8/doc/engine/Installing-the-OpenQuake-Engine.md)
-* [Installation (RHEL/CentOS 7, from package)](../blob/engine-1.8/doc/engine/Installing-the-OpenQuake-Engine-on-RHEL-and-clones.md)
+* [Installation on multiple nodes (Ubuntu)](../blob/engine-1.8/doc/engine/Installing-the-OpenQuake-Engine-on-ubuntu-and-clones.md)
+* [Installation (RHEL 7 and clones, from package)](../blob/engine-1.8/doc/engine/Installing-the-OpenQuake-Engine-on-RHEL-and-clones.md)
+* [Installation on multiple nodes (RHEL and clones)](../blob/engine-1.8/doc/engine/Running-the-OpenQuake-Engine-on-multiple-Ubuntu-nodes.md)
 * [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/stable/)
 * [Technology Stack](../blob/engine-1.8/doc/engine/Technology-stack-and-requirements.md)
 
