@@ -20,7 +20,7 @@
 * [Running on multiple nodes (Ubuntu)](../blob/engine-1.8/doc/engine/Running-the-OpenQuake-Engine-on-multiple-Ubuntu-nodes.md)
 * [Installation (RHEL 7 and clones, from package)](../blob/engine-1.8/doc/engine/Installing-the-OpenQuake-Engine-on-RHEL-and-clones.md)
 * [Running on multiple nodes (RHEL and clones)](../blob/engine-1.8/doc/engine/Running-the-OpenQuake-Engine-on-multiple-RHEL-nodes.md)
-* VirtualBox (OVA) appliance(Coming soon)
+* VirtualBox (OVA) appliance _(Coming soon)_
 * [Technology Stack](../blob/engine-1.8/doc/engine/Technology-stack-and-requirements.md)
 
 ##### Documentation
