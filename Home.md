@@ -16,12 +16,12 @@
 * [What's new in OpenQuake 1.9](../blob/engine-1.9/doc/engine/What%27s-new.md)
 
 ##### Installation
-* [Installation (Ubuntu 14.04 and Ubuntu 12.04, from package)](../blob/engine-1.8/doc/engine/Installing-the-OpenQuake-Engine.md)
-* [Running on multiple nodes (Ubuntu)](../blob/engine-1.8/doc/engine/Running-the-OpenQuake-Engine-on-multiple-Ubuntu-nodes.md)
-* [Installation (RHEL 7 and clones, from package)](../blob/engine-1.8/doc/engine/Installing-the-OpenQuake-Engine-on-RHEL-and-clones.md)
-* [Running on multiple nodes (RHEL and clones)](../blob/engine-1.8/doc/engine/Running-the-OpenQuake-Engine-on-multiple-RHEL-nodes.md)
+* [Installation (Ubuntu 14.04 and Ubuntu 12.04, from package)](../blob/engine-1.9/doc/engine/Installing-the-OpenQuake-Engine.md)
+* [Running on multiple nodes (Ubuntu)](../blob/engine-1.9/doc/engine/Running-the-OpenQuake-Engine-on-multiple-Ubuntu-nodes.md)
+* [Installation (RHEL 7 and clones, from package)](../blob/engine-1.9/doc/engine/Installing-the-OpenQuake-Engine-on-RHEL-and-clones.md)
+* [Running on multiple nodes (RHEL and clones)](../blob/engine-1.9/doc/engine/Running-the-OpenQuake-Engine-on-multiple-RHEL-nodes.md)
 * VirtualBox (OVA) appliance _(Coming soon)_
-* [Technology Stack](../blob/engine-1.8/doc/engine/Technology-stack-and-requirements.md)
+* [Technology Stack](../blob/engine-1.9/doc/engine/Technology-stack-and-requirements.md)
 
 ##### Documentation
 * [Full documentation](../blob/engine-1.9/doc/engine/)
