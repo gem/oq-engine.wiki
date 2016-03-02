@@ -1,4 +1,25 @@
-#### Release 1.7 (old stable)
+#### Release 1.8 (old stable)
+
+##### What's new? 
+* [What's new in OpenQuake 1.8](../blob/engine-1.8/doc/engine/What%27s-new.md)
+
+##### Installation
+* [Installation (Ubuntu 14.04 and Ubuntu 12.04, from package)](../blob/engine-1.8/doc/engine/Installing-the-OpenQuake-Engine.md)
+* [Running on multiple nodes (Ubuntu)](../blob/engine-1.8/doc/engine/Running-the-OpenQuake-Engine-on-multiple-Ubuntu-nodes.md)
+* [Installation (RHEL 7 and clones, from package)](../blob/engine-1.8/doc/engine/Installing-the-OpenQuake-Engine-on-RHEL-and-clones.md)
+* [Running on multiple nodes (RHEL and clones)](../blob/engine-1.8/doc/engine/Running-the-OpenQuake-Engine-on-multiple-RHEL-nodes.md)
+* VirtualBox (OVA) appliance _(Coming soon)_
+* [Technology Stack](../blob/engine-1.8/doc/engine/Technology-stack-and-requirements.md)
+
+##### Documentation
+* [Full documentation](../blob/engine-1.8/doc/engine/)
+* [Manual](http://www.globalquakemodel.org/openquake/support/documentation/engine/#manual-latest-stable)
+* [WebUI documentation](../blob/engine-1.8/doc/server/OpenQuake-engine-webui.md)
+* [Source Code/API Documentation](http://docs.openquake.org/oq-engine/1.8/)
+
+***
+
+#### Release 1.7 (legacy)
 
 ##### What's new? 
 * [What's new in OpenQuake 1.7](../blob/engine-1.7/doc/engine/What%27s-new.md)
