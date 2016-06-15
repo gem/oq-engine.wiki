@@ -1,15 +1,7 @@
-* [About](../blob/master/doc/engine/About.md)
-* [FAQ](../blob/master/doc/engine/FAQ.md)
-* [Manuals](http://www.globalquakemodel.org/openquake/support/documentation/engine/#manual-latest-stable)
-* [Source Code/API Documentation](http://docs.openquake.org/oq-engine/)
-* [Development Philosophy and Coding Guidelines](../blob/master/doc/engine/Development-Philosophy-and-Coding-Guidelines.md)
-* [Developers Notes](../blob/master/doc/engine/Developers-Notes.md)
-* [Calculation Workflow](../blob/master/doc/engine/Calculation-Workflow.md)
-* [Hardware Suggestions](../blob/master/doc/engine/Hardware-Suggestions.md)
-* [Continuous integration and test](../blob/master/doc/engine/Continuous-integration-environment.md)
-* [Glossary of Terms](../blob/master/doc/engine/Glossary-of-Terms.md)
-* [Issues profiler](https://github.com/gem/openquake-profiler)
+#### Current master
+* [Have a look at the README](../blob/master/README.md)
 
+***
 #### Release 1.9 (current stable)
 
 ##### What's new? 
@@ -32,19 +24,7 @@
 
 ***
 
-#### Current master
-* [Installation (Ubuntu 14.04 and Ubuntu 12.04, from package)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-Nightly.md)
-* [Installation (Ubuntu 14.04 and Ubuntu 12.04, from source)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code.md)
-* [Installation (RHEL/CentOS 7, from package)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-on-RHEL-and-clones.md)
-* [Installation (RHEL/CentOS 7, from source)](../blob/master/doc/engine/Installing-the-OpenQuake-Engine-from-source-code-on-Fedora-and-RHEL.md)
-* [VirtualBox (OVA) appliance](http://www.globalquakemodel.org/ova/master/)
-* [Technology Stack](../blob/master/doc/engine/Technology-stack-and-requirements.md)
 
-##### Documentation
-* [WebUI documentation](../blob/master/doc/server/OpenQuake-engine-webui.md)
-* [Source Code/API Documentation](http://docs.openquake.org/oq-engine/master)
-
-***
 
 #### Previous releases
 * [OpenQuake Engine 1.8 (old-stable)](Previous-releases#release-18-old-stable)
