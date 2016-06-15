@@ -37,14 +37,3 @@
 * [OpenQuake Engine 1.0 (legacy)](Previous-releases#release-10-legacy)
 
 ***
-
-#### Multiple nodes installation
-* [Running OQ Engine on a cluster](../blob/master/doc/engine/Running-the-OpenQuake-Engine-on-Multiple-Nodes.md)
-* [Storage requirements](../blob/master/doc/engine/Running-the-OpenQuake-Engine-on-Multiple-Nodes.md#storage-requirements)
-* [Hardware Suggestions](../blob/master/doc/engine/Hardware-Suggestions.md#wiki-large-scalemulti-node-configuration)
-
-***
-
-### Science
-* Hazard Calculators:
-  * [Classical PSHA (cPSHA)](../blob/master/doc/engine/Classical-PSHA-Hazard-Calculator.md)
