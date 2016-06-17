@@ -2,8 +2,13 @@
 * [Have a look at the README](../blob/master/README.md)
 
 ***
+#### OpenQuake Engine, version 2.0
 
-#### OpenQuake, version 1
+The OpenQuake Engine version 2.0 will be out soon.
+
+***
+
+#### OpenQuake Engine, version 1
 * [OpenQuake Engine 1.9 (old-stable)](Previous-releases#release-19-old-stable)
 * [OpenQuake Engine 1.8 (lecagy)](Previous-releases#release-18-legacy)
 * [OpenQuake Engine 1.7 (legacy)](Previous-releases#release-17-legacy)
