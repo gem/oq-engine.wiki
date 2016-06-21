@@ -4,7 +4,7 @@
 ***
 #### OpenQuake Engine, version 2.0
 
-The OpenQuake Engine version 2.0 will be out soon.
+* [OpenQuake Engine 2.0 (stable)](../blob/engine-2.0/README.md)
 
 ***
 
