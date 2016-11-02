@@ -4,7 +4,7 @@
 ***
 #### OpenQuake Engine, version 2
 
-* [OpenQuake Engine 2.1.0 (stable)](../blob/engine-2.1/README.md#openquake-engine)
+* [OpenQuake Engine 2.1.1 (stable)](../blob/engine-2.1/README.md#openquake-engine)
 * [OpenQuake Engine 2.0.1 (old-stable)](../blob/engine-2.0/README.md#openquake-engine)
 
 ***
