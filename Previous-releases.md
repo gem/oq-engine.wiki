@@ -1,4 +1,4 @@
-#### Release 1.9 (old-stable)
+#### Release 1.9 (legacy)
 
 ##### What's new? 
 * [What's new in OpenQuake 1.9](../blob/engine-1.9/doc/engine/What%27s-new.md)
