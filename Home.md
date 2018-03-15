@@ -20,7 +20,7 @@
 
 #### OpenQuake Engine, version 1
 * [OpenQuake Engine 1.9.1 (legacy)](Previous-releases#release-19-legacy)
-* [OpenQuake Engine 1.8.0 (lecagy)](Previous-releases#release-18-legacy)
+* [OpenQuake Engine 1.8.0 (lecacy)](Previous-releases#release-18-legacy)
 * [OpenQuake Engine 1.7.0 (legacy)](Previous-releases#release-17-legacy)
 * [OpenQuake Engine 1.6.0 (legacy)](Previous-releases#release-16-legacy)
 * [OpenQuake Engine 1.5.1 (legacy)](Previous-releases#release-15-legacy)
