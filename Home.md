@@ -4,7 +4,7 @@
 ***
 #### OpenQuake Engine, version 3
 
-* [OpenQuake Engine 3.7.0 (stable)](../blob/engine-3.6/README.md#openquake-engine)
+* [OpenQuake Engine 3.7.1 (stable)](../blob/engine-3.7.1/README.md#openquake-engine)
 * [OpenQuake Engine 3.6.0 (old-stable)](../blob/engine-3.6/README.md#openquake-engine)
 * [OpenQuake Engine 3.5.2 (legacy)](../blob/engine-3.5/README.md#openquake-engine)
 * [OpenQuake Engine 3.4.0 (legacy)](../blob/engine-3.4/README.md#openquake-engine)
